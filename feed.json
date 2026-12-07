@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-07T07-00-pt-post-open.json",
+    "brief_id": "2026-12-07T07-00-pt-post-open",
+    "generated_at_pt": "2026-12-07T07:00:00-08:00",
+    "type": "post-open"
+  },
+  {
+    "file": "2026-12-07T06-00-pt-premarket.v1.json",
+    "brief_id": "2026-12-07T06-00-pt-premarket",
+    "generated_at_pt": "2026-12-07T06:00:00-08:00",
+    "type": "premarket"
+  },
+  {
     "file": "2026-12-07T06-00-pt-premarket.json",
     "brief_id": "2026-12-07T06-00-pt-premarket",
     "generated_at_pt": "2026-12-07T06:00:00-08:00",
@@ -18,13 +30,13 @@
     "type": "premarket"
   },
   {
-    "file": "2026-12-04T09-00-pt-post-open.json",
+    "file": "2026-12-04T09-00-pt-post-open.v1.json",
     "brief_id": "2026-12-04T09-00-pt-post-open",
     "generated_at_pt": "2026-12-04T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T09-00-pt-post-open.v1.json",
+    "file": "2026-12-04T09-00-pt-post-open.json",
     "brief_id": "2026-12-04T09-00-pt-post-open",
     "generated_at_pt": "2026-12-04T09:00:00-08:00",
     "type": "post-open"
@@ -36,25 +48,25 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T07-00-pt-post-open.json",
-    "brief_id": "2026-12-04T07-00-pt-post-open",
-    "generated_at_pt": "2026-12-04T07:00:00-08:00",
-    "type": "post-open"
-  },
-  {
     "file": "2026-12-04T07-00-pt-post-open.v1.json",
     "brief_id": "2026-12-04T07-00-pt-post-open",
     "generated_at_pt": "2026-12-04T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T06-00-pt-premarket.json",
+    "file": "2026-12-04T07-00-pt-post-open.json",
+    "brief_id": "2026-12-04T07-00-pt-post-open",
+    "generated_at_pt": "2026-12-04T07:00:00-08:00",
+    "type": "post-open"
+  },
+  {
+    "file": "2026-12-04T06-00-pt-premarket.v1.json",
     "brief_id": "2026-12-04T06-00-pt-premarket",
     "generated_at_pt": "2026-12-04T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-04T06-00-pt-premarket.v1.json",
+    "file": "2026-12-04T06-00-pt-premarket.json",
     "brief_id": "2026-12-04T06-00-pt-premarket",
     "generated_at_pt": "2026-12-04T06:00:00-08:00",
     "type": "premarket"
@@ -90,21 +102,15 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-03T06-00-pt-premarket.json",
-    "brief_id": "2026-12-03T06-00-pt-premarket",
-    "generated_at_pt": "2026-12-03T06:00:00-08:00",
-    "type": "premarket"
-  },
-  {
     "file": "2026-12-03T06-00-pt-premarket.v1.json",
     "brief_id": "2026-12-03T06-00-pt-premarket",
     "generated_at_pt": "2026-12-03T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-03T05-00-pt-premarket.json",
-    "brief_id": "2026-12-03T05-00-pt-premarket",
-    "generated_at_pt": "2026-12-03T05:00:00-08:00",
+    "file": "2026-12-03T06-00-pt-premarket.json",
+    "brief_id": "2026-12-03T06-00-pt-premarket",
+    "generated_at_pt": "2026-12-03T06:00:00-08:00",
     "type": "premarket"
   },
   {
@@ -114,13 +120,19 @@
     "type": "premarket"
   },
   {
-    "file": "2026-12-03T04-00-pt-premarket.json",
+    "file": "2026-12-03T05-00-pt-premarket.json",
+    "brief_id": "2026-12-03T05-00-pt-premarket",
+    "generated_at_pt": "2026-12-03T05:00:00-08:00",
+    "type": "premarket"
+  },
+  {
+    "file": "2026-12-03T04-00-pt-premarket.v1.json",
     "brief_id": "2026-12-03T04-00-pt-premarket",
     "generated_at_pt": "2026-12-03T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-03T04-00-pt-premarket.v1.json",
+    "file": "2026-12-03T04-00-pt-premarket.json",
     "brief_id": "2026-12-03T04-00-pt-premarket",
     "generated_at_pt": "2026-12-03T04:00:00-08:00",
     "type": "premarket"
@@ -132,22 +144,22 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-02T08-00-pt-post-open.json",
-    "brief_id": "2026-12-02T08-00-pt-post-open",
-    "generated_at_pt": "2026-12-02T08:00:00-08:00",
-    "type": "post-open"
-  },
-  {
     "file": "2026-12-02T08-00-pt-post-open.v1.json",
     "brief_id": "2026-12-02T08-00-pt-post-open",
     "generated_at_pt": "2026-12-02T08:00:00-08:00",
     "type": "post-open"
   },
   {
+    "file": "2026-12-02T08-00-pt-post-open.json",
+    "brief_id": "2026-12-02T08-00-pt-post-open",
+    "generated_at_pt": "2026-12-02T08:00:00-08:00",
+    "type": "post-open"
+  },
+  {
     "file": "2026-12-02T07-00-pt-post-open.v1.json",
-    "brief_id": "2026-12-02T07-00-pt-post-open.v1",
-    "generated_at_pt": null,
-    "type": null
+    "brief_id": "2026-12-02T07-00-pt-post-open",
+    "generated_at_pt": "2026-12-02T07:00:00-08:00",
+    "type": "post-open"
   },
   {
     "file": "2026-12-02T07-00-pt-post-open.json",
@@ -156,13 +168,13 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-02T06-00-pt-premarket.json",
+    "file": "2026-12-02T06-00-pt-premarket.v1.json",
     "brief_id": "2026-12-02T06-00-pt-premarket",
     "generated_at_pt": "2026-12-02T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-02T06-00-pt-premarket.v1.json",
+    "file": "2026-12-02T06-00-pt-premarket.json",
     "brief_id": "2026-12-02T06-00-pt-premarket",
     "generated_at_pt": "2026-12-02T06:00:00-08:00",
     "type": "premarket"
@@ -180,25 +192,25 @@
     "type": "premarket"
   },
   {
-    "file": "2026-12-01T09-00-pt-post-open.json",
-    "brief_id": "2026-12-01T09-00-pt-post-open",
-    "generated_at_pt": "2026-12-01T09:00:00-08:00",
-    "type": "post-open"
-  },
-  {
     "file": "2026-12-01T09-00-pt-post-open.v1.json",
     "brief_id": "2026-12-01T09-00-pt-post-open",
     "generated_at_pt": "2026-12-01T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-01T08-00-pt-post-open.json",
+    "file": "2026-12-01T09-00-pt-post-open.json",
+    "brief_id": "2026-12-01T09-00-pt-post-open",
+    "generated_at_pt": "2026-12-01T09:00:00-08:00",
+    "type": "post-open"
+  },
+  {
+    "file": "2026-12-01T08-00-pt-post-open.v1.json",
     "brief_id": "2026-12-01T08-00-pt-post-open",
     "generated_at_pt": "2026-12-01T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-01T08-00-pt-post-open.v1.json",
+    "file": "2026-12-01T08-00-pt-post-open.json",
     "brief_id": "2026-12-01T08-00-pt-post-open",
     "generated_at_pt": "2026-12-01T08:00:00-08:00",
     "type": "post-open"
@@ -210,22 +222,22 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-01T06-00-pt-premarket.json",
-    "brief_id": "2026-12-01T06-00-pt-premarket",
-    "generated_at_pt": "2026-12-01T06:00:00-08:00",
-    "type": "premarket"
-  },
-  {
     "file": "2026-12-01T06-00-pt-premarket.v1.json",
     "brief_id": "2026-12-01T06-00-pt-premarket",
     "generated_at_pt": "2026-12-01T06:00:00-08:00",
     "type": "premarket"
   },
   {
+    "file": "2026-12-01T06-00-pt-premarket.json",
+    "brief_id": "2026-12-01T06-00-pt-premarket",
+    "generated_at_pt": "2026-12-01T06:00:00-08:00",
+    "type": "premarket"
+  },
+  {
     "file": "2026-12-01T05-00-pt-premarket.v1.json",
-    "brief_id": "2026-12-01T05-00-pt-premarket.v1",
-    "generated_at_pt": null,
-    "type": null
+    "brief_id": "2026-12-01T05-00-pt-premarket",
+    "generated_at_pt": "2026-12-01T05:00:00-08:00",
+    "type": "premarket"
   },
   {
     "file": "2026-12-01T05-00-pt-premarket.json",
@@ -312,13 +324,13 @@
     "type": "premarket"
   },
   {
-    "file": "2026-11-26T09-00-pt-post-open.json",
+    "file": "2026-11-26T09-00-pt-post-open.v1.json",
     "brief_id": "2026-11-26T09-00-pt-post-open",
     "generated_at_pt": "2026-11-26T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-11-26T09-00-pt-post-open.v1.json",
+    "file": "2026-11-26T09-00-pt-post-open.json",
     "brief_id": "2026-11-26T09-00-pt-post-open",
     "generated_at_pt": "2026-11-26T09:00:00-08:00",
     "type": "post-open"
@@ -346,17 +358,5 @@
     "brief_id": "2026-11-26T05-00-pt-premarket",
     "generated_at_pt": "2026-11-26T05:00:00-08:00",
     "type": "premarket"
-  },
-  {
-    "file": "2026-11-26T04-00-pt-premarket.json",
-    "brief_id": "2026-11-26T04-00-pt-premarket",
-    "generated_at_pt": "2026-11-26T04:00:00-08:00",
-    "type": "premarket"
-  },
-  {
-    "file": "2026-11-25T09-00-pt-post-open.json",
-    "brief_id": "2026-11-25T09-00-pt-post-open",
-    "generated_at_pt": "2026-11-25T09:00:00-08:00",
-    "type": "post-open"
   }
 ]
