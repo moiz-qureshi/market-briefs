@@ -1,0 +1,116 @@
+{
+  "analysis": "The in-line CPI bought nothing \u2014 the selloff deepened from -0.72% at the open to -1.25% by 10:45 ET, with the Dow breaking below 50,000 and only 37 of 503 S&P stocks up. Nvidia is now the day's biggest dollar loser (-3.45%, -$110B) as the 10-Q relief trade fully unwound ahead of Huang's closed-door House Intelligence hearing; the financing-chain scare (Nscale pause, memory/neocloud slide) is still the tape's dominant leg, with SOXX -1.5% and Intel -4%+. Broadcom (+4.4%, +$65B) is the lone demand-side counterweight and its gain is holding into mid-morning, which keeps the AVGO-vs-financing-chain tension from resolving one way yet. Fresh corporate news \u2014 IBM's $30B quantum revenue outlook, Amazon's 70+ Relativity satellite launches, DeepSeek weighing a $250B IPO \u2014 is real but not moving the tape today; the market is pricing rates and AI-capex risk, not product news. Tesla (+1.25% at 10:55 ET) is rebounding into its 11 a.m. ET Miami Cybercab launch. Breadth is the cleanest signal: all 11 sectors lower, materials -2.30% and industrials -1.95% leading, so this is a broad de-risking day, not a single-stock story. Signal: the post-CPI fade plus terrible breadth says the hawkish-Fed repricing is still working through. Noise: megacap prints disagree across feeds by timestamp (TSLA +1.25% vs ~+3% flashes; AVGO +4.4% vs +7% in WSJ's watchlist), so treat any single quote as a moment in time.",
+  "brief_id": "2026-12-10T08-00-pt-post-open",
+  "community_signals": [
+    {
+      "platform": "hackernews",
+      "takeaway": "HN readers are still dissecting the filing itself rather than the headlines \u2014 focus on the Taiwan-delivery export-control review, the possible material fines, and the government investigations \u2014 as Huang heads into today's closed-door House Intelligence hearing.",
+      "title": "Nvidia 10Q",
+      "url": "https://news.ycombinator.com/item?id=50829695"
+    }
+  ],
+  "disclaimer": "Not financial advice \u2014 for informational purposes only.",
+  "generated_at_pt": "2026-12-10T08:00:00-08:00",
+  "headlines": [
+    {
+      "confirmation": "confirmed",
+      "headline": "The selloff deepened into mid-morning: at 10:45 ET the S&P 500 was at 7,167.43 (-1.25%), the Nasdaq at 23,802.32 (-1.08%) and the Dow at 49,874.12 (-1.70%), below 50,000. Only 37 of 503 S&P 500 stocks were up while 466 were down, and all 11 sectors were lower \u2014 materials -2.30%, industrials -1.95%, communication services best at -0.49%.",
+      "sentiment": "negative",
+      "source": "http://wiseview.ai/news/stock-market-today-2026-12-10",
+      "ticker": "SPY",
+      "why_it_matters": "The open's dip did not hold \u2014 the S&P broke below the 7,200 put wall and breadth collapsed, confirming a broad de-risking day rather than a tech-only wobble."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Nvidia fell 3.45% by 10:45 ET, the S&P 500's biggest dollar loser (-$110.38B of market value), as CEO Jensen Huang heads into today's closed-door House Intelligence Committee hearing on export controls and his relationship with an alleged Chinese spy. The semiconductor ETF (SOXX) was down 1.5%, Intel down more than 4%, AMD and Marvell also lower.",
+      "sentiment": "negative",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12102026-12363209",
+      "ticker": "NVDA",
+      "why_it_matters": "The premarket 10-Q relief rally has fully unwound \u2014 the market is pricing the investigations, possible material export fines and the data-center financing warning, with the classified hearing as the next variable."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Broadcom rose 4.39% to $330.27 by 10:45 ET (+$65.45B of market value), the largest dollar gain in the index, after its Q4 beat and raised FY27 AI semiconductor revenue forecast to $125B (from $115B) on Q4 AI chip revenue of $22.3B, +245% y/y.",
+      "sentiment": "positive",
+      "source": "http://wiseview.ai/news/stock-market-today-2026-12-10",
+      "ticker": "AVGO",
+      "why_it_matters": "The demand-side counterweight is holding its gain into mid-morning \u2014 the one megacap-scale print arguing AI spending is supply-constrained, not demand-constrained."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "IBM projects its quantum business could generate $30 billion in annual revenue within a decade, per PRNewswire at 10:38 ET.",
+      "sentiment": "positive",
+      "source": "http://wiseview.ai/news/stock-market-today-2026-12-10",
+      "ticker": "IBM",
+      "why_it_matters": "A fresh long-horizon quantum revenue target \u2014 a sentiment tailwind for the quantum theme, though a decade out, so it is not moving the broad tape today."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Amazon has booked more than 70 satellite launches with Relativity Space, a multibillion-dollar commitment, per CNBC at 10:18 ET. Amazon shares were down less than 1% in the broad selloff.",
+      "sentiment": "positive",
+      "source": "http://wiseview.ai/news/stock-market-today-2026-12-10",
+      "ticker": "AMZN",
+      "why_it_matters": "A large Project Kuiper capacity commitment \u2014 a real capex signal for Amazon's satellite broadband buildout, drowned out today by the market-wide fade."
+    },
+    {
+      "confirmation": "single-source",
+      "headline": "DeepSeek, the Chinese AI startup, is weighing an IPO in early 2027 at a target valuation of $250 billion, with a filing by early February, according to Reuters, citing people familiar with the matter.",
+      "sentiment": "neutral",
+      "source": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "ticker": "NONE",
+      "why_it_matters": "A $250B DeepSeek listing would put a price tag on the open-weight AI challenger \u2014 a competition read for the US AI leaders, though the report is single-source via unnamed people, so treat it as fragile until confirmed."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Ciena was the S&P 500's steepest faller, down 9.67% after its fiscal Q4 adjusted EPS of $1.89 missed estimates of about $2.08 on an inventory charge, though revenue of $1.80B beat. Caterpillar fell 5.33-6% to pace Dow decliners; Coinbase -5.50% as bitcoin retreated to about $47,800 from Wednesday's high near $51,000.",
+      "sentiment": "negative",
+      "source": "http://wiseview.ai/news/stock-market-today-2026-12-10",
+      "ticker": "CIEN",
+      "why_it_matters": "Ciena's miss keeps the AI-capex-chain question open even where revenue beat, and Caterpillar leading the Dow down says the industrial leg of the selloff is real."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Tesla traded at $353.37 (+1.25%) as of 10:55 ET, rebounding after Wednesday's 4.3% slide, ahead of Cybercab rides starting in Miami at 11 a.m. ET today \u2014 the third Cybercab city and the first outside Texas.",
+      "sentiment": "positive",
+      "source": "https://finnhub.io/?q=%22TSLA%22",
+      "ticker": "TSLA",
+      "why_it_matters": "The day's only fresh positive megacap catalyst is about to go live \u2014 the 11 a.m. ET Miami launch is the first read on the robotaxi rollout beyond Texas."
+    }
+  ],
+  "market_snapshot": {
+    "breadth_notes": "10:45 ET: only 37 of 503 S&P 500 stocks up, 466 down; all 11 sectors lower \u2014 materials -2.30%, industrials -1.95%, communication services best at -0.49%.",
+    "btc_day_pct": null,
+    "btc_usd": 47800.0,
+    "dow_futures_pct": null,
+    "gold_day_pct": null,
+    "gold_usd": 3800.0,
+    "nasdaq100_futures_pct": null,
+    "notes": "Mid-morning snapshot ~10:45 ET (WiseView) with Investopedia ~10:21 ET cross-check; prints differ by timestamp, treat as a moment in time. S&P below the 7,200 put wall; Dow below 50,000. November CPI 3.7% y/y, in line with expectations; weekly jobless claims 193,000. WTI $82.80 (+1%) per Investopedia.",
+    "sp500_advance_decline": "0.08:1",
+    "sp500_futures_pct": null,
+    "sp500_vs_record_pct": null,
+    "treasury_10y_change_bps": 0.2,
+    "treasury_10y_pct": 4.952,
+    "vix": 22.36,
+    "vix_change": 1.63,
+    "volume_vs_20d_avg_pct": null,
+    "wti_day_pct": 1.0,
+    "wti_usd": 82.8
+  },
+  "opinion": null,
+  "type": "post-open",
+  "usac": {
+    "headline": null,
+    "sentiment": "neutral",
+    "source": "https://finnhub.io/?q=%22USAC%22",
+    "why_it_matters": "No fresh USAC news this morning. Trading at $23.98 (-0.68%) as of 10:43 ET vs Wednesday's $24.14 close (+1.09%). Carry-forward: Stage 4 downtrend week 7 since Oct 23, ~18.7% below its 52-week high of $29.70 and 7.7% below its falling 200-day average ($26.16). Q3 2026 (Nov 3) revenue $357.2M (+43% y/y) beat the ~$345M Zacks consensus, EPS $0.33 beat the $0.26 consensus by 26.9%; FY26 adjusted EBITDA guidance narrowed to $770-780M; the ~$860M J-W Power acquisition is complete (fleet ~4.4M active horsepower, total fleet ~5M); next earnings Feb 16, 2027; $0.525/unit quarterly distribution. Goldman Sachs lifted its stake 2.4% in Q3 to 4.05M shares (~2.79%); director Bradford Whitehurst bought 5,000 shares at $23.98 on Nov 30. WTI ~$82.80 (+1%) is modest energy-tape support, though the energy sector is down 1.08% today."
+  },
+  "watch_next": [
+    "Tesla Cybercab rides in Miami start at 11 a.m. ET \u2014 first live read on the rollout beyond Texas.",
+    "Nvidia CEO Jensen Huang's closed-door House Intelligence Committee hearing today \u2014 any post-hearing statements are the next variable in the 10-Q overhang.",
+    "Costco reports after the close today (EPS consensus $4.90; expected ~$74.57B revenue per Visible Alpha).",
+    "Government shutdown risk: funding runs out at midnight on December 11 after a Senate vote failed on Wednesday.",
+    "Federal Budget Balance at 2:00 p.m. ET.",
+    "Whether the S&P reclaims 7,200 or the slide extends, whether Broadcom's gain holds, and whether the neocloud/memory slide stabilizes."
+  ]
+}
