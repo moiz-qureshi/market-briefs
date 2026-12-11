@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-11T06-00-pt-premarket",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's premarket stabilization is fragile after the reported broad prior-session selloff, while external sources confirm that the Fed lifted its target range to 4.00%-4.25% and that AI-financing concerns remain central to the risk-off narrative. Costco's strong reported quarter and lower oil offer offsets, but they do not yet outweigh higher-rate and financing-risk signals; wait for follow-through after the Fed speakers rather than chase the opening.",
+    "catalyst": "A dovish shift in Fed-speaker tone or a sustained oil-led easing in rate expectations could support a broad rebound.",
+    "risk": "Renewed AI-financing stress, rising yields, or a break below Thursday's lows would invalidate the stabilization case.",
+    "generated_at_pt": "2026-12-11T06:13:20-08:00"
+  }
+}
