@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-11T06-00-pt-premarket",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-11T06:27:04-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "USAC",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data places USAC in a seven-week Stage 4 downtrend, below both its 52-week high and a falling 200-day average, with no fresh company catalyst. The latest brief also has WTI down about 5%, adding a near-term energy-tape headwind while the broader market remains fragile.",
+      "catalyst": "Further oil weakness or a break below Thursday's broad-market lows could extend relative pressure on energy-linked shares.",
+      "risk": "An Iran/Israel headline reversal that lifts crude, or a company-specific positive update, could quickly negate the oil-driven setup."
+    },
+    {
+      "action": "watch",
+      "symbol": "COST",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Costco reported fiscal Q1 total revenue of $75.767 billion and diluted EPS of $5.66, confirming the brief's relative-strength consumer signal. That fundamental support is real, but the stock was only modestly higher premarket while volatility, yields, and Fed-speaker risk remain elevated, so confirmation after the open is preferable to chasing.",
+      "catalyst": "Sustained relative strength after the open and a calmer rates response to Fed speakers could validate a defensive consumer rotation.",
+      "risk": "A renewed market-wide selloff or a reversal in rates could overwhelm the earnings-driven relative-strength signal."
+    }
+  ]
+}
