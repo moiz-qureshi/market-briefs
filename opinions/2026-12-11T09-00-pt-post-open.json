@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-11T09-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The synthetic brief reports a broad midday rebound led by chips, Meta, Amazon, and airlines as oil fell, but VIX near 25, lingering megacap dispersion, and a still-weak crypto complex argue that the move remains a fragile relief rally. External primary sources confirm both Nvidia's exceptionally strong Q3 FY27 revenue of $115.8 billion and the Fed's December 9 unanimous hike to 4.00%-4.25% amid elevated inflation, leaving valuation-sensitive risk assets exposed to any further hawkish repricing.",
+    "catalyst": "A sustained oil decline plus dovish afternoon voter remarks could extend the semiconductor and cyclical rebound.",
+    "risk": "Hawkish Fed messaging, a rebound in oil, or failure of the afternoon rally would invalidate the stabilization thesis.",
+    "generated_at_pt": "2026-12-11T09:17:14-08:00"
+  }
+}
