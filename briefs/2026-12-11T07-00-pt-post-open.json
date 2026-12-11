@@ -1,0 +1,107 @@
+{
+  "brief_id": "2026-12-11T07-00-pt-post-open",
+  "generated_at_pt": "2026-12-11T07:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": -0.12,
+    "sp500_futures_pct": -0.07,
+    "nasdaq100_futures_pct": 0.11,
+    "sp500_vs_record_pct": -9.9,
+    "vix": 26.1,
+    "vix_change": 0.8,
+    "treasury_10y_pct": 4.89,
+    "treasury_10y_change_bps": -4.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Futures/VIX/yields/oil/gold/BTC at ~9:05 a.m. ET pre-open (Closing Print); cash at 9:55 a.m. ET: SPY $704.04 +0.08%, QQQ $635.37 +0.44% (Finnhub). VIX 26.10 was -0.50% vs Thu 26.23 close; vix_change +0.8 is vs 6 a.m. PT brief (25.3). 10Y change -4bp vs 6 a.m. brief (4.93%). Prior session Thu: S&P -2.91% to 7,046.57, all 11 sectors lower, 474/500 lower. Asia Fri: KOSPI -5.36%, Taiwan -4.71%, Nikkei -3.76%; Europe ~-1.7%. No sourced advance/decline or volume-vs-20d for first 30 min.",
+    "wti_usd": 77.8,
+    "wti_day_pct": -5.02,
+    "gold_usd": 3743.0,
+    "gold_day_pct": 0.55,
+    "btc_usd": 46361.0,
+    "notes": "Flat open held into first ~25 min: SPY opened 702.84, ranged 702.31-706.20, +0.08% at 9:55 a.m. ET; QQQ +0.44%. S&P 9.9% below record. No major US data Fri; Goolsbee/Barkin 9:40 a.m. ET (no sourced remarks yet at writing), Waller 2 p.m., Cook 2:15 p.m. ET; Senate funding vote evening, deadline midnight."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Cash open held flat after Thursday's rout: SPY $704.04 (+0.08%) and QQQ $635.37 (+0.44%) at 9:55 a.m. ET, after futures at ~9:05 a.m. ET were S&P -0.07%, Nasdaq-100 +0.11%, Dow -0.12%.",
+      "why_it_matters": "No second leg down in the first ~25 minutes, but also no real bounce after -2.91% Thursday \u2014 stabilization, not reversal, so far.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22SPY%22"
+    },
+    {
+      "ticker": "META",
+      "headline": "Meta led megacaps early: $673.27 (+3.69%) at 9:55 a.m. ET vs $649.34 Thursday close, extending its +1.8% premarket reversal. Most recent earnings Q3 2026 (Oct 21): EPS $7.40, revenue $64.601B.",
+      "why_it_matters": "A heavyweight green name is propping up QQQ/SPY \u2014 index calm is partly single-name strength, not broad buying.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia faded back to $125.34 (-0.18%) at 9:55 a.m. ET after +0.3% premarket, near Thursday's $125.57 close (-5.46% Thu). CEO Huang told lawmakers Thu Nvidia will stop selling chips to overseas cloud providers, lease systems instead, and require end-user identification to curb smuggling to China; House Intel chair said he was disappointed some questions went unanswered. Q3 FY27 (Nov 17): EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "Export-control overhang is not clearing on the new leasing plan \u2014 the AI bellwether is not confirming the chip bounce.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Alphabet (-1.7% premarket) and Dell (-6% premarket, no confirmed company reason reported) remained the laggards into the open while Micron (+~3%) and Broadcom (+1.4%) steadied.",
+      "why_it_matters": "Dispersion persists: AI-financing de-risking is narrowing to specific names rather than ending \u2014 watch whether laggards drag chips back down.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.theclosingprint.net/2026/12/pre-market-summary-2026-12-11/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil stayed down ~5%: WTI $77.80 (-5.02%), Brent $83.73 (-5.04%) at ~9:05 a.m. ET, lowest since August, after House passed Iran war-powers resolution 213-208 and Israel's government changed; StoneX cautions it is bearish the geopolitical premium, not yet the physical supply premium until Hormuz shipping normalizes.",
+      "why_it_matters": "Cheaper oil eases the inflation input behind Fed hike bets (tailwind broad tape, headwind energy/USAC), but politics-driven and reversible.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-11-2026-12-11/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Yields slipped, VIX stayed elevated: 10Y ~4.89% (about 4bp below Thu close), 2Y ~4.71%, VIX 26.10 (-0.50% vs Thu) at ~9:05 a.m. ET; gold $3,743 (+0.55%), BTC $46,361 (-1.10%).",
+      "why_it_matters": "Falling yields help growth valuations at the margin, but VIX near 26 says hedging demand has not normalized.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.theclosingprint.net/2026/12/pre-market-summary-2026-12-11/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Fed speakers are today's catalyst with no major data: Goolsbee/Barkin 9:40 a.m. ET (first remarks since Wed hike to 4.00-4.25% and Thu Nov CPI +3.7% y/y, core 2.9%; no sourced remarks yet at writing), Waller 2 p.m. ET, Cook 2:15 p.m. ET.",
+      "why_it_matters": "Speaker tone on January/2027 hikes can move yields and tech more than usual into a fragile, flat tape.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.tipranks.com/news/four-fed-speakers-face-wall-street-on-friday-after-rate-hike-and-3-7-cpi-as-oil-rig-and-cftc-data-arrive"
+    },
+    {
+      "ticker": "GME",
+      "headline": "GameStop down about 14% premarket on plan to sell up to 600M new shares (SEC filing Thu), RH down about 7% after Q3 miss; Airbnb +~4% and Roblox +~3% after J.P. Morgan upgrades.",
+      "why_it_matters": "Stock-specific dilution/earnings punishment and upgrade buying are both being priced normally \u2014 idiosyncratic, not macro signal.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267"
+    }
+  ],
+  "usac": {
+    "headline": "No fresh USAC company news; shares fell early to $23.085 (-3.37%) at 9:54 a.m. ET vs $23.89 Thu close (open $23.64, low $23.07).",
+    "why_it_matters": "Energy-tape drag from WTI -5% is hitting USAC harder than the flat index. Carry-forward: Q3 2026 (Nov 3) revenue $357.2M, EPS $0.34, $0.525/unit distribution; Stage 4 downtrend week 7, below falling 200-day $26.14.",
+    "sentiment": "negative",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Goolsbee/Barkin remarks from 9:40 a.m. ET, then Waller 2 p.m. / Cook 2:15 p.m. ET: pushback or confirmation on January/2027 hike pricing?",
+    "Does SPY hold above Thursday's 703.50 close / S&P 7,046.57, and does Meta's +3.7% leadership broaden to NVDA/GOOGL?",
+    "Alphabet/Dell laggards vs Micron/Broadcom: does megacap dispersion narrow or spread?",
+    "Oil follow-through near WTI $77.80; Baker Hughes rig count 1 p.m. ET; any Iran/Israel headline reversal.",
+    "Senate funding vote this evening (deadline midnight); Nasdaq-100 reconstitution after hours; Oracle earnings Monday."
+  ],
+  "analysis": "What changed since the 6 a.m. PT brief: the flat futures open translated into a flat cash open (SPY +0.08%, QQQ +0.44% at 9:55 a.m. ET) rather than a rollover, yields eased to ~4.89% from the 4.93% print in the prior brief, and Meta strengthened from +1.8% premarket to +3.69% early \u2014 that single name explains much of QQQ's green. The unresolved legs are unchanged: Nvidia faded to -0.18% despite Huang's anti-smuggling leasing plan, Alphabet/Dell lagged premarket with no confirmed Dell catalyst, VIX held near 26, Asia closed down 3.8-5.4%, and USAC fell -3.37% with oil. Signal: fragile stabilization led by narrow megacap strength, not broad dip-buying; no advance/decline or volume data sourced yet to confirm breadth. Noise: Brent prints differ by feed ($83.73 vs $85.40) and premarket percentages are timestamp-sensitive. No qualifying HN/Reddit thread added new signal this window (Reddit search returned none).",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
