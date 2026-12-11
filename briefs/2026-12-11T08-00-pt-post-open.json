@@ -1,0 +1,99 @@
+{
+  "brief_id": "2026-12-11T08-00-pt-post-open",
+  "generated_at_pt": "2026-12-11T08:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": null,
+    "sp500_futures_pct": null,
+    "nasdaq100_futures_pct": null,
+    "sp500_vs_record_pct": -9.3,
+    "vix": 25.05,
+    "vix_change": -1.05,
+    "treasury_10y_pct": 4.88,
+    "treasury_10y_change_bps": -1.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Cash ~10:56 a.m. ET: SPY $708.29 +0.68%, QQQ $640.59 +1.26% (Finnhub); PANews 10:31 a.m. ET had Dow +0.48%, Nasdaq +1.22%, S&P +0.57%. Earlier ~10:11 a.m. ET print was still slightly red, so the bounce built late morning. Energy was the laggard (EOG -5.54%, ConocoPhillips -4.99%, Chevron -4.68% in that earlier print) while Micron/Broadcom led. VIX 25.05 at 15:38 UTC (CondorEdge), -1.05 vs 7 a.m. brief's 26.10; other feeds showed ~26.0, treat as fast-moving. No sourced advance/decline or volume-vs-20d.",
+    "wti_usd": 76.8,
+    "wti_day_pct": -6.2,
+    "gold_usd": 3740.0,
+    "gold_day_pct": null,
+    "btc_usd": 45900.0,
+    "notes": "Bounce broadened after flat open: SPY from +0.08% at 9:55 a.m. ET to +0.68% at 10:56 a.m. ET; QQQ +0.44% to +1.26%. 10Y 4.88% (Investopedia), -1bp vs 7 a.m. brief. WTI $76.80 -6.2%, gold $3,740 slightly lower, BTC $45,900 (Investopedia). Indexes still down >3% on week. Waller 2 p.m. / Cook 2:15 p.m. ET ahead; Senate funding deadline midnight."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Late-morning bounce: SPY $708.29 (+0.68%) and QQQ $640.59 (+1.26%) at 10:56 a.m. ET, up from +0.08%/+0.44% at 9:55 a.m.; PANews at 10:31 a.m. ET had Dow +0.48%, Nasdaq +1.22%, S&P 500 +0.57%.",
+      "why_it_matters": "Stabilization turned into a real intraday recovery after Thursday's -2.91% S&P rout, though indexes remain down more than 3% this week.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22SPY%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Fed's Goolsbee backed Wednesday's hike to 4.00-4.25%, saying inflation has 'at best stalled out, maybe going the wrong way,' earlier favorable readings were a blip, services inflation points to excess-demand overheating, and more aggressiveness may be warranted; Barkin called labor balanced/'odd,' with resilient spending and AI investment, no obvious pullback.",
+      "why_it_matters": "Hawkish first post-hike remarks keep January/2027 hike risk alive — yet stocks rose through them, suggesting positioning/oil/yields mattered more this morning.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.fxstreet.com/NEWS/feds-goolsbee-inflation-at-best-stalled-out-maybe-going-wrong-way-202612111459"
+    },
+    {
+      "ticker": "META",
+      "headline": "Meta stayed the megacap leader, up about 3-3.9% in morning prints ($673.99-$674.76) vs $649.34 Thursday close, after rising as much as 4.3% early to a high since Oct. 22. Most recent earnings Q3 2026 (Oct 21): EPS $7.40, revenue $64.601B.",
+      "why_it_matters": "Single-name strength still props up QQQ/SPY, but chips joining in makes the bounce less narrow than at the open.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia was little-changed in morning trading after -5.46% Thursday (prints $124.81-$125.49, about -0.6% to -0.1%), even as SOXX rose >1% and Broadcom/Micron climbed about 3.6-4%; StoneX lowered its NVDA outlook on Dec 11 (rating action reported by MarketBeat). Q3 FY27 (Nov 17): EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "Chip bounce is bypassing the bellwether — export-control/AI-financing overhang on NVDA itself has not cleared.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Alphabet remained the laggard, down about 2-2.9% in morning prints ($264.08-$266.02), while Amazon rose about 0.7-1.4% and Apple/Microsoft/Tesla were little-changed to slightly lower; Wells Fargo initiated Tesla at Equal Weight Dec 11.",
+      "why_it_matters": "Dispersion inside megacaps persists: the recovery is selective, not a blanket AI/megacap bid.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://news.webindia123.com/news/Articles/Business/20261211/4531518.html"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil extended lower: WTI $76.80 (-6.2%), lowest since August (Investopedia), after House Iran war-powers vote 213-208 and Israel's government change; energy names were S&P laggards (EOG -5.54%, ConocoPhillips -4.99%).",
+      "why_it_matters": "Cheaper oil eases the inflation input behind Fed hike bets for the broad tape, but is a direct headwind for energy/USAC and is politics-driven/reversible.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Yields/VIX eased as stocks bounced: 10Y 4.88% (down from 4.91% Thursday close per Investopedia; -1bp vs 7 a.m. brief), VIX 25.05 at 15:38 UTC vs 26.10 in prior brief (other feeds ~26.0); gold $3,740 slightly lower, BTC $45,900, down more than a third in a month.",
+      "why_it_matters": "Falling yields and VIX support the equity bounce at the margin, but VIX near 25 and BTC weakness say risk appetite has not normalized.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://condoredge.com/index-options/vix"
+    }
+  ],
+  "usac": {
+    "headline": "No fresh USAC company news; shares recovered part of early drop to $23.41 (-2.01%) at 10:56 a.m. ET vs $23.89 Thursday close (low $23.07).",
+    "why_it_matters": "Still lagging the green index on WTI -6.2% energy drag, but off the -3.37% early print. Carry-forward: Q3 2026 (Nov 3) revenue $357.2M, EPS $0.34, $0.525/unit distribution; Stage 4 downtrend week 7, below falling 200-day $26.14.",
+    "sentiment": "negative",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Waller 2 p.m. / Cook 2:15 p.m. ET: do permanent voters echo Goolsbee's 'more aggressiveness' or push back on 2027 hike pricing?",
+    "Does the SPY/QQQ bounce hold into the close, and does NVDA/GOOGL join Meta/chips or keep lagging?",
+    "Oil follow-through near WTI $76.80; Baker Hughes rig count 1 p.m. ET; any Iran/Israel headline reversal.",
+    "VIX holding below ~25-26 and 10Y near 4.88% as confirmation, or a fade back toward flat.",
+    "Senate funding vote this evening (deadline midnight); Nasdaq-100 reconstitution after hours; Oracle earnings Monday."
+  ],
+  "analysis": "What changed since the 7 a.m. PT brief: flat stabilization became a late-morning bounce (SPY +0.08% to +0.68%, QQQ +0.44% to +1.26% by 10:56 a.m. ET), VIX eased from 26.10 to about 25.05 on one feed, and USAC recovered from -3.37% to -2.01%. That happened despite Goolsbee's hawkish first post-hike remarks and Barkin's resilient-economy read, which on their own argue for more tightening — so the morning move looks more like oversold/positioning relief helped by oil -6.2% and 10Y slipping to 4.88% than a dovish repricing. Signal: breadth improved from single-name Meta to chips (Broadcom/Micron ~+4%, SOXX >+1%). Noise/unresolved: NVDA little-changed and Alphabet -2%+ still lag, energy drags, BTC $45,900 stays weak, VIX feeds disagree (~25.05 vs ~26.0), and no sourced advance/decline or volume-vs-20d to confirm breadth quality. No qualifying HN/Reddit thread added new signal this window (Reddit search returned none; HN hits were older).",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
