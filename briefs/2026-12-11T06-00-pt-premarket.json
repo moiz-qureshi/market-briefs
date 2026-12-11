@@ -1,0 +1,107 @@
+{
+  "brief_id": "2026-12-11T06-00-pt-premarket",
+  "generated_at_pt": "2026-12-11T06:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": -0.09,
+    "sp500_futures_pct": 0.0,
+    "nasdaq100_futures_pct": 0.24,
+    "sp500_vs_record_pct": null,
+    "vix": 25.3,
+    "vix_change": 0.03,
+    "treasury_10y_pct": 4.93,
+    "treasury_10y_change_bps": 4.3,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Thu Dec 10): S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%, Dow -3.13%; all 11 sectors lower, 474 of 500 S&P stocks lower, VIX closed +26.5% at 26.23. Futures are 8:14 a.m. ET Reuters; VIX ~25.3 at 7:29 a.m. ET and 10Y ~4.93% at 7:34 a.m. ET per MTC/Yahoo (another feed showed 4.887% earlier); vix_change/10Y change vs 5 a.m. PT brief (25.27 / 4.887%).",
+    "wti_usd": 77.6,
+    "wti_day_pct": -5.0,
+    "gold_usd": 3752.0,
+    "gold_day_pct": null,
+    "btc_usd": 46700.0,
+    "notes": "Bounce faded into the open: futures were S&P +0.39%/Nasdaq-100 +0.62%/Dow +0.24% at ~6:55 a.m. ET in the 5 a.m. PT brief, but by 8:14 a.m. ET Reuters had Dow -0.09%, S&P flat, Nasdaq-100 +0.24%. SPY ~703.6 premarket at 7:45 a.m. ET, about flat vs Thursday close. No major US data Friday; Fed Goolsbee/Barkin 9:40 a.m. ET, Waller/Cook 2 p.m. ET; Senate funding vote expected evening, deadline midnight."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures faded from the early bounce to a flat open: at 8:14 a.m. ET Dow E-minis -0.09%, S&P 500 E-minis flat, Nasdaq-100 +0.24% (Reuters), down from S&P +0.39%/Nasdaq-100 +0.62% around 6:55 a.m. ET, after Thursday's ~3% rout.",
+      "why_it_matters": "The stabilization bid is not holding pre-open — a flat open after a -2.91% day leaves Thursday's lows as the first test, not a confirmed bounce.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://wtbx.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Chips inched up premarket (Micron +2.9%, Broadcom +1.4%, Nvidia +0.3% per Reuters; neoclouds CoreWeave/IREN/Nebius +1% to 2%) after Thursday's AI-financing rout, with Nvidia -5.46% Thursday to $125.57 (Q3 FY27 Nov 17: EPS $2.68, revenue $115.844B).",
+      "why_it_matters": "Semis stabilizing helps the index, but gains are small versus Thursday's drop and the Nscale pause / Nvidia filing overhang is unresolved.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://wtbx.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+    },
+    {
+      "ticker": "META",
+      "headline": "Hyperscalers split: Meta reversed to +1.8% premarket while Alphabet lagged -1.7% and Dell lost about 6% with no confirmed company reason reported.",
+      "why_it_matters": "Dispersion inside megacaps, not uniform buying, says AI-financing de-risking is narrowing to specific names rather than ending.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://wtbx.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil stayed down more than 5% to lowest since August: WTI about $77.6 and Brent about $85.6 Friday morning after House Iran war-powers vote and Israel government change; IEA cut 2027 supply forecast by 1.3M bpd to 106.9M and sees 2027 surplus ~2.5M bpd.",
+      "why_it_matters": "Cheaper oil eases the inflation input behind Fed hike bets — tailwind for broad tape, headwind for energy; politics-driven, so reversible on headlines.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.metatradingclub.com/premarket-brief-dec-11-2026-futures-steady-oil-sinks/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Fund flows confirm de-risking into the selloff: global equity funds -$7.31B in week to Dec 9, US equity funds -$20.92B, money-market funds +$33.56B (LSEG Lipper via Reuters); Goldman Sachs AM said global AI capex on track to exceed $1.8T in 2027, outstripping cash flow.",
+      "why_it_matters": "Money already left US equities before Thursday — positioning is lighter, but the AI funding-gap framing is now the consensus worry to disprove.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/"
+    },
+    {
+      "ticker": "GME",
+      "headline": "GameStop tumbled about 13.8-15% premarket on plan to sell up to 600M new shares, more than doubling share count, potentially to fund its non-binding eBay proposal; RH fell about 6.9-9.7% after Q3 miss/outlook cut, Planet Labs about -13.6% on weak Q4 guide.",
+      "why_it_matters": "Idiosyncratic dilution/earnings punishment, not macro signal — stock-specific news is still being priced normally.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.metatradingclub.com/premarket-brief-dec-11-2026-futures-steady-oil-sinks/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "No major US data Friday; Fed speakers are the catalyst: Goolsbee and Barkin 9:40 a.m. ET, Waller and Cook 2 p.m. ET, after Wednesday's hike to 4.00-4.25%, Warsh calling inflation too high, Thursday Nov CPI +3.7% y/y (core 2.9%), and CME FedWatch about 71% odds of another January hike early Friday.",
+      "why_it_matters": "With no data, speaker tone on 2027 hikes can move yields and tech more than usual into a fragile open.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.metatradingclub.com/premarket-brief-dec-11-2026-futures-steady-oil-sinks/"
+    },
+    {
+      "ticker": "COST",
+      "headline": "Costco about +0.3% premarket after fiscal Q1 Thursday: revenue $75.77B vs ~$74.5B expected, EPS $5.66 including one-time tax/tariff items; Airbnb +4.2% and Roblox +3.4% after J.P. Morgan upgrades to overweight, Cloudflare +4% after Jefferies buy upgrade.",
+      "why_it_matters": "Consumer and analyst-upgrade names holding green is breadth color that not everything is being sold indiscriminately.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://wtbx.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news overnight. Closed Thursday $23.89 (-1.04% vs $24.14 Wed). Carry-forward: Stage 4 downtrend week 7 since Oct 23, 19.6% below 52-week high $29.70, 8.6% below falling 200-day $26.14. Q3 2026 (Nov 3) revenue $357.2M, $0.525/unit distribution, next earnings Feb 16, 2027. WTI about -5% to $77.6 is an energy-tape headwind.",
+    "sentiment": "neutral",
+    "source": "https://us.stage2stocks.com/stocks/USAC"
+  },
+  "watch_next": [
+    "Cash open 6:30 a.m. PT: does flat futures hold Thursday lows (S&P 7,046.57 close) or does the faded bounce roll over?",
+    "Fed Goolsbee/Barkin 9:40 a.m. ET (6:40 a.m. PT) and Waller/Cook 2 p.m. ET for pushback or confirmation on January/2027 hike pricing.",
+    "Alphabet (-1.7%) and Dell (-6%) vs Meta (+1.8%)/chips: does megacap dispersion narrow or spread?",
+    "Oil follow-through near WTI $77.6 / Brent $85.6; any Iran/Israel headline reversal.",
+    "Senate funding vote this evening; deadline midnight Friday. Nasdaq-100 reconstitution after hours; Oracle earnings Monday."
+  ],
+  "analysis": "What changed since the 5 a.m. PT brief is that the bounce faded: S&P futures went from +0.39% to flat and Nasdaq-100 from +0.62% to +0.24% by 8:14 a.m. ET, VIX held around 25.3, and one feed put the 10-year back near 4.93% versus 4.887% earlier. That weakens the stabilization read without breaking it — chips and Meta are green, oil down ~5% still eases the inflation leg, and Costco/upgrades show selective buying. The unresolved leg is AI financing: Alphabet and Dell still lag with no confirmed Dell catalyst, fund-flow data shows $20.92B left US equity funds in the week to Dec 9, and the $1.8T 2027 AI capex framing keeps the funding-gap question live. Signal: fragile, narrowing de-risking. Noise: premarket percentages vary by timestamp (RH -6.9% to -9.7%, GME -13.8% to -15% across snapshots) and yield prints differ by feed. No qualifying HN/Reddit thread added new signal this window.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
