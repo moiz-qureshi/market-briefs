@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-11T08-00-pt-post-open",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-11T08:34:32-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "USAC",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show USAC lagging a green broad market while WTI is down 6.2%, and the company remains in a seven-week Stage 4 downtrend below a falling 200-day average. With no fresh company catalyst in the brief, the oil-sensitive tape is the clearer near-term driver despite the partial intraday recovery.",
+      "catalyst": "Further crude weakness or failure of the broad-market bounce would likely sustain relative pressure on energy-linked shares.",
+      "risk": "An Iran or Israel headline that sharply reverses crude, or a positive company-specific update, could invalidate the setup."
+    },
+    {
+      "action": "watch",
+      "symbol": "COST",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Costco's reported fiscal Q1 revenue of $75.767 billion and diluted EPS of $5.66 confirm a strong fundamental backdrop, and the earlier synthetic brief identified it as a relative-strength consumer name. The latest brief still has VIX near 25 and uneven mega-cap participation, so wait for the stock to confirm strength rather than chase a broad rebound.",
+      "catalyst": "A sustained close above the opening range while volatility and Treasury yields remain contained could validate a defensive consumer rotation.",
+      "risk": "A renewed market-wide selloff, higher yields, or a reversal in Costco's post-earnings relative strength could overwhelm the setup."
+    }
+  ]
+}
