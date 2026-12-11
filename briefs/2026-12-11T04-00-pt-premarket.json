@@ -1,0 +1,99 @@
+{
+  "brief_id": "2026-12-11T04-00-pt-premarket",
+  "generated_at_pt": "2026-12-11T04:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": -0.42,
+    "sp500_futures_pct": -0.43,
+    "nasdaq100_futures_pct": -0.48,
+    "sp500_vs_record_pct": null,
+    "vix": 26.79,
+    "vix_change": 0.56,
+    "treasury_10y_pct": 4.9,
+    "treasury_10y_change_bps": -1.4,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Thu Dec 10): S&P 500 -2.91% to 7,046.57, Nasdaq -3.03% to 23,334.34, Dow -3.13% to 49,148.59; all 11 sectors lower and 474 of 500 S&P stocks lower per one market digest; VIX closed +26.5% at 26.23. Futures/VIX/yield/commodity figures are early-Friday (~5 a.m. ET) readings.",
+    "wti_usd": 78.04,
+    "wti_day_pct": -4.72,
+    "gold_usd": 3753.6,
+    "gold_day_pct": 0.21,
+    "btc_usd": 46787.0,
+    "notes": "At 5:07 a.m. ET Dow E-minis -0.42%, S&P 500 E-minis -0.43%, Nasdaq 100 E-minis -0.48% (Reuters via SRN). At 5 a.m. ET VIX 26.79 (+2.13%), 10Y 4.90%, WTI $78.04 (-4.72%), gold $3,753.60 (+0.21%), bitcoin $46,787 (-1.27%). Thursday context: November CPI +3.7% y/y, in line, a day after the Fed hiked to 4.00-4.25% and signaled more tightening; no major US data release scheduled Friday."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "US futures point lower again Friday after Thursday's broad selloff: at 5:07 a.m. ET Dow E-minis were down 0.42%, S&P 500 E-minis down 0.43% and Nasdaq 100 E-minis down 0.48%, following Thursday closes of S&P 500 -2.91% to 7,046.57, Nasdaq -3.03% and Dow -3.13%, with all 11 sectors lower.",
+      "why_it_matters": "No stabilization bid yet after the year's broadest selloff — the S&P sits just above the 7,000 handle traders are watching into the open.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://srnnews.com/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+    },
+    {
+      "ticker": "SPY",
+      "headline": "Asia caught the rout overnight: South Korea's Kospi fell about 4.95% (Korea Exchange briefly suspended trade on Kospi constituents after index futures dropped more than 5%), Taiwan's Taiex shed 5.3%, Japan's Nikkei fell 3.35%, Hang Seng -1.0% and Shanghai Composite -0.9%, led by chip makers Samsung Electronics and SK Hynix.",
+      "why_it_matters": "The AI-financing and hawkish-Fed de-risking is global, not US-only — chip-heavy Asia falling hardest keeps pressure on US semis into the open.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.morningstar.com/news/dow-jones/20261211452/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-update"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia CEO Jensen Huang's nearly three-hour closed-door House Intelligence session Thursday ended with bipartisan criticism: in his opening statement he acknowledged 'Nvidia chips have been diverted to China' and proposed retaining ownership / renting chips to some overseas cloud customers starting with Vera Rubin, while Rep. Jim Himes called the diversion a 'catastrophic failure of counterintelligence.' Nvidia fell 5.5% Thursday and was down about 1.7% in early premarket indications.",
+      "why_it_matters": "The hearing produced an admission and a compliance plan, not closure — export-control, fine and investigation risk stays priced into the stock.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil fell to its lowest since August Friday: WTI was down about 4.7% to $78.04 at 5 a.m. ET after the House voted 213-208 Thursday to curb the Iran war unless Congress authorizes hostilities, and Israel's parliament approved Gadi Eisenkot's minority government 58-50, ousting Benjamin Netanyahu.",
+      "why_it_matters": "Geopolitical risk premium is coming out of crude fast — a headwind for energy names, a modest disinflation tailwind for the broader tape if it holds.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+    },
+    {
+      "ticker": "COST",
+      "headline": "Costco's fiscal Q1 (12 weeks to Nov 22, reported after Thursday's close) beat on sales: revenue $75.77B (+12.6% y/y) vs about $75.04B LSEG consensus, comparable sales +11.0% (7.7% ex-gas/FX), reported diluted EPS $5.66 including $0.73 of one-time tax benefits and tariff refunds; EPS ex-items was $4.93, essentially in line. Shares were roughly flat after hours.",
+      "why_it_matters": "A clean consumer read with no guidance raise — supportive for staples sentiment, but the one-time items mean the headline EPS beat overstates underlying momentum.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.zacks.com/stock/news/3044223/costco-cost-q1-earnings-and-revenues-surpass-estimates"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Government funding deadline is tonight: the Senate is expected to hold a procedural (cloture) vote around 11:45 a.m. ET Friday on the House-passed stopgap (344-74) funding most agencies through March 19, 2027; funding expires at midnight Friday, with a lapse starting Saturday Dec 12 if not enacted. Prediction markets priced a shutdown at only about 8-9% early Friday.",
+      "why_it_matters": "Low priced odds, but a failed or delayed vote into the weekend would add a headline tail risk on top of an already fragile tape.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.tapeandodds.com/senate-shutdown-vote-december-11/"
+    },
+    {
+      "ticker": "AAPL",
+      "headline": "Megacaps closed broadly lower Thursday and indicated lower again early Friday: Thursday Nvidia -5.46%, Alphabet -3.74%, Microsoft -3.56%, Apple -3.08%, Amazon -2.97%, Tesla -0.33% and Meta -0.28%; one early premarket snapshot showed all seven down, led by Tesla -2.15%, Alphabet -1.75%, Nvidia -1.71% and Meta -1.62%, with Broadcom -1.97% giving back part of Thursday's gain.",
+      "why_it_matters": "No megacap is acting as a shelter — even Thursday's relative holds (Meta, Tesla) and the Broadcom counterweight are slipping premarket.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.kucoin.com/news/flash/marsbit-major-u-s-tech-and-semiconductor-stocks-drop-ahead-of-market-open"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news overnight. Closed Thursday at $23.89 (-1.04%) vs Wednesday's $24.14 close, on volume of 193,965. Carry-forward: Stage 4 downtrend week 7 since Oct 23, 19.6% below its 52-week high of $29.70 and 8.6% below its falling 200-day average ($26.14). Q3 2026 (Nov 3) revenue $357.2M, EPS $0.33, FY26 adjusted EBITDA guidance narrowed to $770-780M, $0.525/unit quarterly distribution, next earnings Feb 16, 2027. WTI down ~4.7% to ~$78 this morning is an energy-tape headwind into the open.",
+    "sentiment": "neutral",
+    "source": "https://StockAnalysis.com/stocks/usac/history/"
+  },
+  "watch_next": [
+    "Whether S&P 500 futures / the cash index hold above 7,000 at the 6:30 a.m. PT open, and whether megacap and semiconductor premarket losses narrow or widen.",
+    "Senate cloture vote on the House stopgap around 11:45 a.m. ET (8:45 a.m. PT); funding expires midnight Friday.",
+    "Oil follow-through after the ~5% drop, and any response from Iran/Israel headlines; IEA oil report also due today per one market digest.",
+    "Nasdaq-100 reconstitution after hours Friday; no major US data release or covered earnings scheduled today.",
+    "Nvidia follow-through after the Huang hearing, and any update on Nscale Monarch financing (expected Q1 2027) or an Nvidia credit backstop."
+  ],
+  "analysis": "What changed since Thursday's 9 a.m. PT brief: the intraday selloff became a full rout by the close (S&P -2.91% to 7,046.57, all 11 sectors down, 474 of 500 stocks lower, VIX +26.5% to 26.23), and it propagated globally overnight — Kospi about -5% with a sidecar halt, Taiex -5.3%, Nikkei -3.35%. Two fresh overnight facts matter most. First, the Huang hearing ended without closure: an admission that chips were diverted to China plus a rent-don't-sell proposal drew bipartisan criticism, so the export-control overhang remains a live pricing factor rather than a resolved event. Second, oil dropped roughly 5% to its lowest since August on the House Iran war-powers vote (213-208) and Netanyahu's ouster — that cuts both ways, pressuring energy while easing one inflation input. Against that, Costco's sales beat (revenue $75.77B, comps +11%) with in-line underlying EPS ($4.93 ex one-time items) shows the consumer leg is not cracking, and the 10-year yield actually eased to about 4.90% early Friday, so this remains an equity/AI-financing de-risking rather than a fresh rates spike. The Nscale Monarch pause (financing now expected Q1 2027, Anthropic able to exit if capacity is late) is the concrete AI-capex financing datapoint behind the narrative; Broadcom's raised AI outlook Thursday is the demand-side counterweight, but its shares indicated lower premarket. Signal: breadth, Asia follow-through and futures all say de-risking is unfinished. Noise: premarket megacap prints vary by feed and timestamp, and the shutdown is priced at only ~8-9% — a tail risk, not the base case. No major US data today, so the open, the 7,000 level and the Senate vote are the day's catalysts.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
