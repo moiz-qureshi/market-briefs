@@ -1,0 +1,99 @@
+{
+  "brief_id": "2026-12-11T09-00-pt-post-open",
+  "generated_at_pt": "2026-12-11T09:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": null,
+    "sp500_futures_pct": null,
+    "nasdaq100_futures_pct": null,
+    "sp500_vs_record_pct": null,
+    "vix": 25.11,
+    "vix_change": 0.06,
+    "treasury_10y_pct": 4.88,
+    "treasury_10y_change_bps": 0.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Cash late morning: SPY $709.12 +0.80% at 11:53 a.m. ET, QQQ $641.73 +1.44% at 11:54 a.m. ET (Finnhub); 11:31 a.m. ET flash had S&P 500 +1.01% at 7,117.98, Nasdaq +1.59%, Dow +0.63%, semiconductor index about +4% at 11:24 a.m. Airlines led S&P advancers (UAL +10%, LUV +9%, DAL +7% per Investopedia) as oil plunged; SOXX +2.5%. No sourced advance/decline ratio or volume-vs-20d average. VIX 25.11 at 15:13 UTC (Pantessa), roughly flat vs 8 a.m. brief's 25.05; feeds still disagree in the 25-26 range.",
+    "wti_usd": 76.8,
+    "wti_day_pct": -6.2,
+    "gold_usd": 3715.0,
+    "gold_day_pct": -0.8,
+    "btc_usd": 46700.0,
+    "notes": "Bounce extended into midday: SPY +0.68% at 10:56 a.m. ET to +0.80% at 11:53 a.m.; QQQ +1.26% to +1.44%. 10Y 4.88% (Investopedia), unchanged vs 8 a.m. brief, down from 4.91% Thursday close. WTI $76.80 -6.2% lowest since August, gold futures $3,715 -0.8%, BTC $46,700. Indexes entered Friday down >3% on week. Waller 2 p.m. / Cook 2:15 p.m. ET ahead; Senate funding deadline midnight."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Midday extension: SPY $709.12 (+0.80%) at 11:53 a.m. ET and QQQ $641.73 (+1.44%) at 11:54 a.m.; an 11:31 a.m. ET flash had S&P 500 +1.01% at 7,117.98, Nasdaq +1.59%, Dow +0.63%, with semiconductors about +4%.",
+      "why_it_matters": "The late-morning bounce held and broadened toward midday after Thursday's -2.91% S&P rout, though indexes entered Friday down more than 3% for the week.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22SPY%22"
+    },
+    {
+      "ticker": "META",
+      "headline": "Meta extended its lead to about +5% (Investopedia; a later MarketBeat print showed $680.28, +4.8%) and Amazon added about +2% ($254.85, +2.0% in that print), while Anthropic rose nearly 3%. Most recent Meta earnings Q3 2026 (Oct 21): EPS $7.40, revenue $64.601B.",
+      "why_it_matters": "Megacap leadership widened beyond Meta to Amazon, making the recovery less single-name dependent than at the open.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia turned green, up 0.2% recently per Investopedia (later prints +0.6% at $126.32, and one late-morning wrap about +1.4%) after -5.46% Thursday, as SOXX rose 2.5% and Broadcom/Micron climbed about 6%. Q3 FY27 (Nov 17): EPS $2.68, revenue $115.844B vs $109.28B expected.",
+      "why_it_matters": "The bellwether finally joining the chip bounce is a breadth improvement, but it is recovering only a fraction of Thursday's drop and remains nearly half its early-October record.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Alphabet stayed the megacap laggard, down about 2% (later print $267.08, -1.8%), with Apple slightly lower (-0.3% in that print), Microsoft about flat (+0.1%) and Tesla -0.8%.",
+      "why_it_matters": "Dispersion persists inside megacaps: the bounce is led by Meta/Amazon/chips/airlines, not a blanket megacap bid.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.marketbeat.com/compare-stocks/?Symbols=NASDAQ:TSLA,NASDAQ:AAPL,NASDAQ:MSFT,NASDAQ:META,NASDAQ:GOOGL,NASDAQ:AMZN,NYSE:AMC,NYSE:NIO,NASDAQ:AMD,NASDAQ:NVDA"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil plunge powered airlines: WTI $76.80 (-6.2%), lowest since August, on hopes of Middle East de-escalation after the House Iran war-powers vote and Israel government change; United +10%, Southwest +9%, Delta +7% led S&P advancers.",
+      "why_it_matters": "Cheaper oil is now visibly lifting fuel-sensitive names and easing the inflation input behind Fed hike bets, but the driver is politics and reversible; it remains a headwind for energy/USAC.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Yields steady, fear easing only slightly: 10Y 4.88% (down from 4.91% Thursday close, unchanged vs 8 a.m. brief), VIX 25.11 at 15:13 UTC vs 25.05 in prior brief; gold futures $3,715 (-0.8%), BTC $46,700, down more than a third in a month, with Strategy -4% and Coinbase/Robinhood nearly -2%.",
+      "why_it_matters": "Stable yields support the bounce at the margin, but VIX near 25 and crypto weakness say risk appetite has not normalized.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.pantessa.com/t/VIX?tab=news"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Carried forward: Fed's Goolsbee backed Wednesday's hike to 4.00-4.25% this morning, warning inflation has at best stalled; Barkin called labor balanced with resilient spending. Waller (2 p.m. ET) and Cook (2:15 p.m. ET), both permanent voters, speak this afternoon.",
+      "why_it_matters": "Hawkish morning remarks did not stop the bounce, so the afternoon voter remarks are the next real test of 2027 hike pricing.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://deskterminal.com/news/fed-s-goolsbee-backs-december-rate-hike-warns-inflation-may-be-going-w-rz3ea"
+    }
+  ],
+  "usac": {
+    "headline": "No fresh USAC company news; shares recovered further to $23.67 (-0.92%) at 11:52 a.m. ET vs $23.89 Thursday close (low $23.07).",
+    "why_it_matters": "Still lagging the green index on WTI -6.2% energy drag, but well off the early -3.37% print. Carry-forward: Q3 2026 (Nov 3) revenue $357.2M, EPS $0.34, $0.525/unit distribution.",
+    "sentiment": "negative",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Waller 2 p.m. / Cook 2:15 p.m. ET: do permanent voters echo Goolsbee's hawkish read or soften 2027 hike pricing?",
+    "Baker Hughes rig count 1 p.m. ET and oil follow-through near WTI $76.80; any Iran/Israel headline reversal.",
+    "Does the midday bounce hold into the close, and does Alphabet join Meta/Amazon/NVDA or keep lagging?",
+    "VIX holding near 25 and 10Y near 4.88% as confirmation, or a fade back toward flat.",
+    "Senate funding vote this evening (deadline midnight); Nasdaq-100 reconstitution after hours; Oracle earnings Monday."
+  ],
+  "analysis": "What changed since the 8 a.m. PT brief: the bounce extended and broadened into midday (SPY +0.68% to +0.80%, QQQ +1.26% to +1.44% by ~11:53 a.m. ET; S&P flash +1.01% at 11:31 a.m.), NVDA flipped from little-changed to green, Meta pushed to about +5%, Amazon to about +2%, and airlines became the visible S&P leaders on WTI -6.2%. USAC recovered from -2.01% to -0.92%. That happened despite Goolsbee's hawkish post-hike remarks, with 10Y steady at 4.88% and VIX roughly flat near 25.1, so the move still reads as oversold/positioning relief powered by cheaper oil and a chip snapback rather than a dovish repricing. Signal: breadth improved across chips, airlines, Meta and Amazon. Noise/unresolved: Alphabet about -2% and Apple/Tesla slightly lower still lag, BTC $46,700 and crypto names stay weak, VIX feeds disagree in the 25-26 range, and no sourced advance/decline or volume-vs-20d confirms breadth quality. No qualifying HN/Reddit thread added new signal this window (Reddit search returned none; HN hits were older).",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
