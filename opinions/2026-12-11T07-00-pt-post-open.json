@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-11T07-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The synthetic brief shows an early, narrow stabilization after Thursday's rout: Meta led while Nvidia, Alphabet and Dell remained weak, VIX was near 26, and breadth data were unavailable. External checks confirm the Fed raised its target range to four to four-and-a-quarter percent on December 9 and that Nvidia's proposed lease-and-compliance model addresses export-control risk but does not remove it, so the lower yields and cheaper oil do not yet establish a durable risk-on turn.",
+    "catalyst": "Broader megacap participation and less-hawkish Fed speakers could turn the stabilization into a tradable rebound.",
+    "risk": "Renewed rate-hike repricing, export-control headlines, or an oil/geopolitical reversal could restart the selloff.",
+    "generated_at_pt": "2026-12-11T07:19:09-08:00"
+  }
+}
