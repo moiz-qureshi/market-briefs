@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-11T08-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief reports a late-morning SPY/QQQ rebound as oil and Treasury yields fell, but it also shows elevated volatility, weak bitcoin, and continued dispersion in Nvidia and Alphabet, so the move does not yet establish durable risk-on breadth. External checks confirm that the Fed raised its target range to 4.00%-4.25% on December 9 while Meta and Nvidia retain strong reported Q3 revenue growth; nevertheless, the recent broad selloff and still-hawkish rate backdrop favor confirmation over chasing the bounce.",
+    "catalyst": "A close that sustains the rebound with lower VIX and yields, plus participation from Nvidia and Alphabet, could turn stabilization into a tradable recovery.",
+    "risk": "A renewed rise in yields or oil, further hawkish Fed repricing, or another AI-financing shock could quickly invalidate the rebound.",
+    "generated_at_pt": "2026-12-11T08:19:53-08:00"
+  }
+}
