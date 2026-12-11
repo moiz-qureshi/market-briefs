@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-11T09-00-pt-post-open",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-11T09:30:00-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "USAC",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "The synthetic latest brief has USAC still down 0.92% while SPY gains 0.80% and WTI falls 6.2%, leaving the oil-linked name in clear relative weakness despite its intraday recovery. The prior same-day brief also places it in a seven-week Stage 4 downtrend below a falling 200-day average, and the latest brief contains no fresh company catalyst to offset that setup.",
+      "catalyst": "Further crude weakness or a failed afternoon equity rebound would likely extend relative pressure on energy-linked shares.",
+      "risk": "A geopolitical reversal that lifts crude sharply, or a positive USAC-specific update, could invalidate the setup."
+    },
+    {
+      "action": "watch",
+      "symbol": "COST",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic context identifies Costco as a relative-strength consumer name after a reported fiscal Q1 with $75.767 billion in total revenue and $5.66 diluted EPS, figures externally confirmed in the company's release. The latest brief's recovery is broader but still fragile, with VIX near 25, weak crypto, and lingering mega-cap dispersion, so confirmation is preferable to chasing the broader bounce.",
+      "catalyst": "Sustained post-earnings relative strength while volatility and Treasury yields remain contained could validate a defensive consumer rotation.",
+      "risk": "A renewed market-wide selloff, higher yields, or a reversal in Costco's post-earnings relative strength could overwhelm the setup."
+    }
+  ]
+}
