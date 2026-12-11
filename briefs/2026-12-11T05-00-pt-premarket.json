@@ -1,0 +1,107 @@
+{
+  "brief_id": "2026-12-11T05-00-pt-premarket",
+  "generated_at_pt": "2026-12-11T05:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.24,
+    "sp500_futures_pct": 0.39,
+    "nasdaq100_futures_pct": 0.62,
+    "sp500_vs_record_pct": null,
+    "vix": 25.27,
+    "vix_change": -1.52,
+    "treasury_10y_pct": 4.887,
+    "treasury_10y_change_bps": -1.3,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Thu Dec 10): S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%, Dow -3.13%; all 11 sectors lower and 474 of 500 S&P stocks lower per prior digest; VIX closed +26.5% at 26.23. Futures/VIX/yield/commodity figures are ~6:55-7:05 a.m. ET Friday readings; vix_change and 10Y change are vs the 4 a.m. PT brief (VIX 26.79, 10Y 4.90%).",
+    "wti_usd": 77.81,
+    "wti_day_pct": -5.0,
+    "gold_usd": 3761.2,
+    "gold_day_pct": 0.41,
+    "btc_usd": 46831.0,
+    "notes": "Reversal since 4 a.m. PT brief: at 6:55 a.m. ET S&P futures +0.39% at 7,080.25 (overnight low 6,990.50), Nasdaq-100 +0.62%, Dow +0.24%; VIX 25.27 (-3.66% on day), 10Y 4.887% (down >4bp vs Thu close, two-week low), 2Y 4.710% (-6bp), WTI $77.81 (-5.0%), Brent $85.88 (-4.7%), gold futures $3,761.20 (+0.41%), BTC $46,831 at 7:05 a.m. ET. No major US data scheduled Friday; Fed Gov. Waller speaks later; Senate funding vote expected evening, deadline midnight."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures erased overnight losses and turned green: S&P 500 futures were +0.39% at 7,080.25 at 6:55 a.m. ET after an overnight low of 6,990.50, with Nasdaq-100 futures +0.62% and Dow futures +0.24%, versus -0.43%/-0.48%/-0.42% at 5:07 a.m. ET in the prior brief.",
+      "why_it_matters": "First stabilization signal after Thursday's rout \u2014 buyers stepped in below 7,000, though the implied open is still well under levels that would erase Thursday's break.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-11-morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil extended its drop to the lowest since August: WTI -5.0% to $77.81 and Brent -4.7% to $85.88 (trading under $85 intraday) after the House Iran war-powers vote and Netanyahu's ouster, even though the IEA cut its 2027 supply forecast by 1.3M bpd to 106.9M.",
+      "why_it_matters": "Cheaper oil eases the inflation input keeping the Fed hawkish \u2014 a tailwind for the broad tape, headwind for energy; the move rests on politics, not extra supply, so it can reverse on headlines.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-11-morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Yields fell with oil: 10-year Treasury down more than 4bp to 4.887% (two-week low) and 2-year down 6bp to 4.710% Friday morning, after Thursday's November CPI +3.7% y/y (core 2.9%) a day after the Fed hiked to 4.00-4.25%.",
+      "why_it_matters": "The 2-year falling most means traders are trimming 2027 hike bets \u2014 easing one of Thursday's two selloff drivers; Fed Gov. Waller's comments later are the check on that repricing.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-11-morning"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Megacaps were mixed premarket, not uniformly green: Nvidia +0.5% to +0.7% and Broadcom -0.3% per Reuters/early quotes after Thursday's -5.46% Nvidia close ($125.57, Q3 FY27 reported Nov 17: EPS $2.68, revenue $115.844B), while Meta and Alphabet each lost over 1% and Dell slid about 5.8-6.2% with no company news reported.",
+      "why_it_matters": "Index futures green while hyperscalers and Dell lag says AI-financing de-risking is narrowing, not over \u2014 single-name dispersion is the tell into the open.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "AI buildout hit a power constraint on top of financing: Texas grid operator disqualified 18 proposed data centers from its connection process and Rowan Digital paused a 300MW project for lack of a grid connection, while judging 234 other projects viable.",
+      "why_it_matters": "A second, physical bottleneck for AI capex timelines \u2014 but 234 viable projects means this reads as a limit on pace, not customer cancellations.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-11-morning"
+    },
+    {
+      "ticker": "COST",
+      "headline": "Costco edged up about 0.3-0.35% premarket after fiscal Q1 reported Thursday: revenue $75.77B (+12.6%), comps +11.0% (7.7% ex-gas/FX), reported EPS $5.66 including $0.73 one-time tax/tariff items, underlying EPS about $4.93 essentially in line.",
+      "why_it_matters": "Consumer spending holding up while the Fed hikes supports the soft-landing leg; headline EPS overstates underlying momentum due to one-time items.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.sharecast.com/news/market-report-us-pre-open/us-stock-markets-wall-street-dow-jones-nasdaq-sp-500-federal-reserve-inflation-costco--24447322.html"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Asia closed deep red (Kospi -5.36%, Nikkei -3.76%, SK Hynix -7.02%, Samsung -5.03%) and Europe was lower early (Stoxx 600 -1.6%), while US futures recovered \u2014 Asia was catching up to Thursday's US fall rather than adding new information.",
+      "why_it_matters": "US futures decoupling from Asia/Europe suggests Thursday's news is largely priced in the US; a renewed slide at the cash open would contradict that.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://buy-side-briefings.vercel.app/briefings/markets/2026-12-11-morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Other premarket movers: RH fell about 9.6-11.7% after Q3 profit/revenue missed; Airbnb and Roblox rose about 2-3% after J.P. Morgan upgraded both to overweight from neutral.",
+      "why_it_matters": "Idiosyncratic earnings/analyst moves, not macro signal \u2014 useful breadth color that stock-specific news is being rewarded/punished normally.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news overnight. Closed Thursday $23.89 (-1.04% vs $24.14 Wed). Carry-forward: Stage 4 downtrend week 7 since Oct 23, 19.6% below 52-week high $29.70, 8.6% below falling 200-day $26.14. Q3 2026 (Nov 3) revenue $357.2M, EPS about $0.33-0.35 vs estimates, $0.525/unit distribution, next earnings Feb 16, 2027. WTI -5% to $77.81 is an energy-tape headwind even as broad futures recover.",
+    "sentiment": "neutral",
+    "source": "https://us.stage2stocks.com/stocks/USAC"
+  },
+  "watch_next": [
+    "Cash open at 6:30 a.m. PT: does S&P hold the futures bounce above ~7,080, and do Meta/Alphabet/Dell narrow losses or drag semis back down?",
+    "Fed Gov. Christopher Waller comments later Friday for pushback on trimmed 2027 hike bets (2Y at 4.710%).",
+    "Senate vote this evening on House stopgap funding government to Mar 19, 2027; funding lapses midnight Friday, any amendment sends it back to House.",
+    "Oil follow-through: Brent under $86 / WTI near $77.81; IEA report context and any Iran/Israel headline reversal.",
+    "Nasdaq-100 reconstitution after hours Friday; Oracle earnings Monday as next AI-financing datapoint; no major US data today."
+  ],
+  "analysis": "What changed since the 4 a.m. PT brief is direction, not the underlying story. Futures swung from about -0.45% to S&P +0.39%/Nasdaq-100 +0.62%/Dow +0.24% by 6:55 a.m. ET, VIX eased from 26.79 to 25.27, and the 10-year fell to 4.887%. The driver chain is coherent: oil down ~5% to August lows on Iran/Israel politics (despite IEA cutting 2027 supply) eased inflation fears, yields fell (2-year most, signaling trimmed hike bets), and equity buyers defended S&P 7,000 after the overnight low at 6,990.50. That addresses Thursday's rates driver. It does not address the AI-financing driver: Meta/Alphabet still down >1% premarket, Dell down ~6% with no company news, Texas grid disqualifications add a power bottleneck, Asia's chip rout (Kospi -5.36%) is catch-up rather than new info, and Nvidia's small bounce follows a -5.46% close with the Huang hearing overhang unresolved. Costco's sales beat is the consumer counterweight. Signal: stabilization attempt with narrowing leadership. Noise: premarket percentages vary by timestamp/feed (RH -9.6% to -11.7% across snapshots), and green futures after a -2.91% day with VIX still >25 is a fragile bounce until the cash session confirms breadth.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
