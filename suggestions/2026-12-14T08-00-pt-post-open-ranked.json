@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-14T08-00-pt-post-open",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-14T08:30:40-08:00",
+  "suggestions": [
+    {
+      "action": "watch",
+      "symbol": "ORCL",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic inputs show Oracle up about 6% before its after-close Q2 release, which raises the hurdle for cloud growth, RPO conversion, capex, and financing commentary. The paired opinion is also a medium-confidence watch, and the externally confirmed 4.00%-4.25% federal-funds target reinforces sensitivity to higher-rate AI-financing risk.",
+      "catalyst": "After-close results that substantiate cloud demand and backlog conversion without worsening financing concerns could support a follow-through move.",
+      "risk": "A guidance, capital-spending, or funding disappointment could reverse the pre-event gain sharply."
+    },
+    {
+      "action": "watch",
+      "symbol": "MSFT",
+      "position": "shares",
+      "confidence": "low",
+      "reasoning": "The synthetic brief flags a new Microsoft 365 network issue soon after a weekend Azure outage, but the reported scope and duration remain single-source and unconfirmed. The broader tape is improving, so this is an event-risk watch rather than a bearish trade until Microsoft provides confirmation and service-status detail.",
+      "catalyst": "An official all-clear with limited customer impact would remove a near-term cloud-services headline overhang.",
+      "risk": "Confirmation of a broad or prolonged outage could pressure Microsoft and cloud-software sentiment."
+    }
+  ]
+}
