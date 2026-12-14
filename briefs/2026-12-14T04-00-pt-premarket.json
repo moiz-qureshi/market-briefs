@@ -1,0 +1,124 @@
+{
+  "brief_id": "2026-12-14T04-00-pt-premarket",
+  "generated_at_pt": "2026-12-14T04:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.29,
+    "sp500_futures_pct": 0.19,
+    "nasdaq100_futures_pct": -0.08,
+    "sp500_vs_record_pct": null,
+    "vix": 23.25,
+    "vix_change": -2.98,
+    "treasury_10y_pct": 4.9,
+    "treasury_10y_change_bps": 2.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Friday Dec 11 close): S&P 500 +0.28% to 7,066.17, Nasdaq +1.09% to 23,587.96, Dow -0.31% to 48,993.88; week: S&P -3.2%, Dow -3.5%, Nasdaq 14.5% below its Oct 6 record. Philadelphia Semiconductor Index +4.2% Friday, Meta +5.9%, Alphabet -1.2%. VIX 23.25 Friday close, down 2.98 points from Thursday's 26.23. No sourced advance/decline ratio or volume-vs-20d average. Futures faded Monday: Dow +0.55%/S&P +0.6%/Nasdaq +0.5% at 4:35 a.m. ET (Dow Jones) to Dow +0.29%/S&P +0.19%/Nasdaq-100 -0.08% at 5:30 a.m. ET (Reuters).",
+    "wti_usd": 77.67,
+    "wti_day_pct": 0.6,
+    "gold_usd": 3725.9,
+    "gold_day_pct": -0.5,
+    "btc_usd": 47460.6,
+    "notes": "Monday premarket, last full trading week of the year. WTI $77.67 +0.6% and Brent $85.27 +0.6% early Monday after both shed about 7% last week (WTI settled $77.20 Friday, -5.8%); gold futures $3,725.90 -0.5%; BTC about $47,460. 10Y hovering around 4.90% Monday vs 4.88% Friday close (about +2 bps vs prior brief). Dollar index steady at 105.519 near a 21-month high. Asia higher (Nikkei +1.9%, Kospi +1.3%); Europe mostly green, FTSE -0.1%."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures faded into the morning: at 5:30 a.m. ET Dow E-minis +0.29%, S&P 500 E-minis +0.19%, Nasdaq-100 E-minis -0.08% (Reuters), down from Dow +0.55%, S&P +0.6%, Nasdaq +0.5% at 4:35 a.m. ET. Friday close: S&P +0.28% to 7,066.17, Nasdaq +1.09%, Dow -0.31%; S&P still -3.2% on the week.",
+      "why_it_matters": "The early bounce attempt is already losing steam with tech lagging, so Friday's pause in the rout is not yet a confirmed turn.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle reports fiscal Q2 2027 after today's close (call 5 p.m. ET); consensus about $1.89 EPS on about $21.32B revenue vs company guidance of +30% to +34% revenue growth. Shares +2.25% premarket to $99.37 at 6:47 a.m. ET after closing Friday at $97.18, down about 50% in 2026; $664B RPO backlog at end-August. Most recent earnings Q1 FY27 (Sep 10): EPS $1.92, revenue $19.345B.",
+      "why_it_matters": "First big test of AI-spending financing fears since last week's selloff; options have priced an unusually large move, so the print can swing the whole AI complex either way.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://admiralmarkets.com/analytics/traders-blog/oracle-earnings-preview-14-december-2026"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia roughly flat premarket (+0.35% to $127.97 at 6:50 a.m. ET) after -8.1% last week; Reuters notes export-control scrutiny over CEO Jensen Huang's ties and a delayed filing raising AI-financing concerns for the first time. Commerce Secretary Lutnick expected to testify Thursday on the China-chip probe. Q3 FY27 (Nov 17): EPS $2.68 vs $2.47 expected, revenue $115.844B vs $109.28B expected.",
+      "why_it_matters": "The bellwether is stabilizing but not leading; Thursday's testimony and Oracle/Micron prints are the next catalysts for the AI-financing narrative.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla +1.82% premarket to $355.52 at 6:51 a.m. ET after falling about 15% last week to $349.17 following the Dec 7 collapse of Tesla-SpaceX merger talks over valuation (SEC filing); SpaceX rose about 10% on the week. Q3 2026 (Oct 21): EPS $0.48, revenue $28.046B.",
+      "why_it_matters": "Early stabilization after the merger-premium unwind, but the stock remains well below its early-December levels and retail sentiment was reported bearish.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22TSLA%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic fell 3.1% premarket (about -3.5% in one print) despite largely bullish initiations from Morgan Stanley, Jefferies and others as its post-IPO quiet period ended; Nasdaq annual reconstitution adds Anthropic to the Nasdaq-100 effective before the Dec 21 open, removing CoreWeave. CoreWeave -1% premarket, Intel -0.8%, AMD -1%, Micron -0.4% in the Reuters snapshot (Micron later +1.04% in a 6:50 a.m. ET print).",
+      "why_it_matters": "Bullish analyst initiations are not offsetting AI-financing and lockup-supply worries, a sign of how fragile AI-name sentiment remains.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Alphabet lagged Friday (-1.2% while Meta rose 5.9%, flow described as long Meta/short Google); Piper Sandler trimmed its Alphabet target Dec 11. One report says Q4 search monetization is soft as AI Overviews divert paid clicks, with agencies seeing about 300 bps deceleration.",
+      "why_it_matters": "Single-source, unconfirmed on the search-softness claim — treat as fragile; the confirmed part is continued megacap dispersion with Meta leading and Alphabet lagging.",
+      "sentiment": "negative",
+      "confirmation": "single-source",
+      "source": "https://longbridge.com/en/dolphin/post/45759890"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Fed hawkishness carried over the weekend: Friday, Waller said December plus January hikes equal a 50 bp December move and Cook said two or three more hikes are needed, after Wednesday's hike to 4.00-4.25%; traders price about 80% odds of a January hike. St. Louis Fed President Musalem speaks later today; no U.S. economic data scheduled Monday. PPI Tuesday, retail sales Wednesday.",
+      "why_it_matters": "January hike pricing is now the base case, keeping a rates headwind on multiples; Musalem is today's only Fed test.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Shutdown averted: Senate passed the stopgap funding bill 82-14 late Friday, funding most of government through March 19 (VA/military construction/legislative branch through fiscal 2027); bill headed to the president's desk.",
+      "why_it_matters": "Removes a holiday shutdown tail risk that was hanging over Friday's session; the fight moves to March.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.wsj.com/politics/policy/senate-hits-speed-bump-in-passing-funding-bill-to-avert-shutdown-4b3a01c5"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "G20 summit opens today in Miami (Dec 14-15); Trump-Xi bilateral dinner set for Tuesday night, their fourth meeting this year, with the U.S.-China tariff truce expiring Jan 10 and Trump saying he expects to extend it. No announcement expected after the dinner, per the White House.",
+      "why_it_matters": "Trade-truce extension language would ease a tariff tail for megacaps/chips; silence keeps Jan 10 as an overhang.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil rebounded modestly Monday (WTI $77.67 +0.6%, Brent $85.27 +0.6%) after Friday's plunge to August lows, amid Gulf escalation headlines and an IEA cut to its 2027 surplus forecast; gold -0.5% to $3,725.90. Central-bank week: ECB and Bank of England Thursday, Bank of Japan Friday, each expected to hike 25 bps.",
+      "why_it_matters": "Oil stabilizing removes Friday's disinflation tailwind for airlines/consumers and is a modest offset for energy names; global hikes keep the rates backdrop tight.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.morningstar.com/news/dow-jones/202612141226/us-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news. Shares closed Friday at $23.11 (-3.26%) vs $23.89 Thursday, lagging the green index on the oil plunge, with after-hours $23.32 (+0.91%). Monday's modest oil rebound (+0.6% WTI) is a small offset if it holds. Carry-forward: Q3 2026 (Nov 3) revenue $357.2M, EPS $0.34, $0.525/unit distribution.",
+    "sentiment": "neutral",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Do futures hold green into the 6:30 a.m. PT open, or does the early fade (Nasdaq-100 already -0.08% at 5:30 a.m. ET) extend?",
+    "Oracle after the close: RPO/backlog, cloud growth, capex and financing language vs $1.89 EPS / ~$21.32B revenue consensus; Micron Thursday is the follow-up AI test.",
+    "Musalem remarks today for any pushback on ~80% January hike pricing; PPI Tuesday and retail sales Wednesday.",
+    "G20 headlines and any Trump-Xi truce-extension signals ahead of Tuesday's dinner; Jan 10 truce expiry.",
+    "Anthropic lockup supply and AI-name follow-through (CoreWeave, Nebius, IREN) vs chip stabilization; Lutnick testimony Thursday.",
+    "Oil follow-through after Friday's plunge (WTI $77.67) and USAC/energy response; VIX 23.25 Friday close as the fear gauge to beat."
+  ],
+  "analysis": "What changed since Friday's 9 a.m. PT brief: Friday closed mixed-green (S&P +0.28%, Nasdaq +1.09%, Dow -0.31%) with VIX easing to 23.25 from 26.23, Waller and Cook both sounding hawkish Friday afternoon (December+January framed as one 50 bp move; two or three more hikes), and the Senate passing stopgap funding 82-14, removing the shutdown tail. Monday's early futures bounce (+0.5-0.6%) has already faded to Dow +0.29%/S&P +0.19%/Nasdaq-100 -0.08% by 5:30 a.m. ET, with Anthropic down ~3% despite bullish initiations and chips subdued, while Oracle (+2.25% premarket) and Tesla (+1.82% after last week's ~15% merger-collapse drop) firm. Signal: stabilization, not reversal — the AI-financing question now hinges on Oracle tonight and Micron Thursday, rates pricing (~80% January hike) remains a headwind, and oil's modest rebound removes Friday's disinflation help. Noise/unresolved: Alphabet search-softness is single-source; no sourced advance/decline or volume-vs-20d for Friday; premarket prints for Micron conflict by timestamp (-0.4% Reuters vs +1.04% at 6:50 a.m. ET). No qualifying HN/Reddit threads added new signal (HN hits were 9+ days old; Reddit search returned none).",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
