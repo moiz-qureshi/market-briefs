@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-14T06-00-pt-premarket",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-14T06:34:37-08:00",
+  "suggestions": [
+    {
+      "action": "watch",
+      "symbol": "ORCL",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "The synthetic brief identifies Oracle's after-close Q2 report as the immediate test of AI-financing concerns, with the stock still down roughly 50% this year despite a firmer premarket. The paired opinion also rates the broader setup as a medium-confidence watch because elevated rates and volatility leave the market sensitive to cloud growth, RPO conversion, capex, and funding commentary.",
+      "catalyst": "A credible Oracle report on cloud growth, backlog conversion, and funding could improve AI-sector risk appetite after the close.",
+      "risk": "Weak guidance, higher capex or funding concerns, or firmer rate expectations could extend the AI selloff."
+    },
+    {
+      "action": "watch",
+      "symbol": "USAC",
+      "position": "shares",
+      "confidence": "low",
+      "reasoning": "The synthetic brief shows WTI up 1.42%, oil services leading premarket breadth, and a Baker Hughes–Expro transaction supporting sector tone, while USAC has no fresh company-specific catalyst. This is only a watch because the oil move follows a sharp prior-session decline and the alleged Kuwait damage underpinning geopolitical risk remains unconfirmed.",
+      "catalyst": "Sustained crude strength and continued leadership from oil-services peers could improve the sector backdrop.",
+      "risk": "A reversal in crude, de-escalating geopolitical headlines, or renewed broad-market risk aversion would undermine the setup."
+    }
+  ]
+}
