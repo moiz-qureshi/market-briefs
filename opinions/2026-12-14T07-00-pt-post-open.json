@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-14T07-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's early tech-led rebound and lower VIX are encouraging, but the leadership remains concentrated and its intraday prints are synthetic rather than independently confirmed market data. Primary sources confirm Oracle will report second-quarter fiscal results after the close, making its cloud, backlog, capex, and financing commentary the immediate test of AI-spending sentiment. The Fed's December 9 statement also confirms a four-to-four-and-a-quarter percent target range and elevated inflation, leaving a higher-for-longer valuation headwind if the earnings message disappoints.",
+    "catalyst": "Oracle's after-close results and guidance could validate AI-cloud demand and extend the technology rebound.",
+    "risk": "Weak Oracle backlog or financing commentary, or further rate-hike repricing, could reverse the narrow risk-on move.",
+    "generated_at_pt": "2026-12-14T07:13:32-08:00"
+  }
+}
