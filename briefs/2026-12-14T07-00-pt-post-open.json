@@ -1,0 +1,116 @@
+{
+  "brief_id": "2026-12-14T07-00-pt-post-open",
+  "generated_at_pt": "2026-12-14T07:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.2,
+    "sp500_futures_pct": 0.2,
+    "nasdaq100_futures_pct": 0.1,
+    "sp500_vs_record_pct": -9.1,
+    "vix": 22.67,
+    "vix_change": -0.79,
+    "treasury_10y_pct": 4.888,
+    "treasury_10y_change_bps": -1.1,
+    "sp500_advance_decline": "1.5:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Cash at 9:45 a.m. ET: S&P 500 +0.67% to 7,113.70, Nasdaq +1.18% to 23,866.55, Dow +0.09%, Russell 2000 +0.78%. Breadth 300 of 503 S&P 500 stocks higher vs 201 lower (about 1.5:1); 8 of 11 sectors higher, technology +1.59% leading, health care -0.59% weakest, energy +0.37%. Futures fields are the pre-open prints from the 6 a.m. PT brief (about +0.2/+0.2/+0.1). VIX 22.67 at 9:45 a.m. ET (-2.49% on day; vix_change -0.79 vs 23.46 in prior brief). 10Y 4.888% (-1.1 bps vs 4.899% prior brief). No sourced volume-vs-20d average for the first 30 minutes. S&P was 9.1% below its Oct 6 record close at 9:37 a.m. ET.",
+    "wti_usd": 78.12,
+    "wti_day_pct": 1.19,
+    "gold_usd": 3709.8,
+    "gold_day_pct": -0.91,
+    "btc_usd": 46845.0,
+    "notes": "Monday post-open, first 15-25 minutes. WTI $78.12 +1.19% and gold $3,709.80 -0.91% are 7:50-8:00 a.m. ET morning prints; BTC $46,845 at 9:37 a.m. ET (-2.2% in 24h). No major US data today; Musalem spoke hawkishly on CNBC; Oracle after close, PPI Tuesday, retail sales Wednesday."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Stocks opened higher and extended: at 9:45 a.m. ET S&P 500 +0.67% to 7,113.70, Nasdaq +1.18% to 23,866.55, Dow +0.09%, Russell 2000 +0.78%, after a second straight weekly loss (S&P -3.2% last week). Breadth 300 advancers vs 201 decliners, 8 of 11 sectors green, technology +1.59% leading. VIX fell to 22.67 (-2.49%).",
+      "why_it_matters": "Follow-through is real so far, not just futures: tech-led breadth with falling VIX is a stabilization signal, though the S&P is still about 9% below its October record.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://wiseview.ai/news/stock-market-today-2026-12-14"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla was the standout megacap early, +5.39% at 9:45 a.m. ET (about +5% to $367.68 at 9:37 a.m. ET), and Alphabet GOOGL +2.13%; chips also led (Marvell +6.26%, Micron +4.74%, Broadcom +3.59% at 9:45 a.m. ET). Other megacaps were modest around 9:53 a.m. ET: NVDA +0.70%, META +0.35%, AAPL +0.19%, MSFT +0.06%. Recent earnings: NVDA Q3 FY27 EPS $2.68, revenue $115.844B; AAPL Q4 FY26 EPS $2.10, revenue $114.477B; META Q3 EPS $7.40, revenue $64.601B; MSFT Q1 FY27 EPS $4.89, revenue $92.279B; TSLA Q3 EPS $0.48, revenue $28.046B.",
+      "why_it_matters": "Leadership narrowed to Tesla/Alphabet/chips rather than broad megacap strength; that still carries the index, but AAPL/MSFT near flat is a softer tell.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://wiseview.ai/news/stock-market-today-2026-12-14"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla's China FSD (Supervised) subscription story remains unresolved: its global support page lists China as eligible, but Tesla's China site still shows only the 64,000 yuan outright purchase with no monthly price or launch date, and a Tesla China rep reportedly had no notice. An EU FSD vote was also reported for today.",
+      "why_it_matters": "A China subscription would add recurring software revenue, but with no pricing or launch confirmation this is single-source, unconfirmed — treat as fragile; the +5% move is running ahead of confirmation.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262347859-tesla-tsla-fsd-china-robotaxi-tradingkey"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle rose about +4.5% to $101.59 at 9:37 a.m. ET ahead of fiscal Q2 results after today's close; consensus about $1.89 EPS on about $21.3B revenue, options pricing roughly a 15% swing. Q1 FY27 (Sep 10): EPS $1.92, revenue $19.345B, $664B RPO backlog; stock is down about 50% this year amid AI-financing fears, with FT tallying about $232B of chip-backed AI debt.",
+      "why_it_matters": "Early buying says positioning is leaning into the print, but tonight's RPO, cloud growth, capex and financing language remain the real test for AI-spending sentiment.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://launchkudos.com/news/stock-market-today-december-14-2026-oracle-boeing-anthropic"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic recovered sharply from premarket: down only 0.4% to $121.10 at 9:37 a.m. ET after falling about 4% premarket (it was -3.77% in the 6 a.m. PT brief), despite mostly bullish new Buy ratings as its quiet period ended and Tuesday's lockup expiry making up to 303M shares eligible for sale. Nasdaq-100 addition is effective Dec 21.",
+      "why_it_matters": "The premarket supply fear did not follow through at the open, a better AI-sentiment tell; Tuesday's actual unlock is still the event to watch.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://launchkudos.com/news/stock-market-today-december-14-2026-oracle-boeing-anthropic"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "St. Louis Fed President Alberto Musalem told CNBC Monday the Fed needs 'a few more rate increases' through the spring, calling policy accommodative with core inflation near 3.5% and well above the 2% target; he is not a voter in 2026 or 2027. Investors price quarter-point hikes in January and March after last week's hike to 4.00-4.25%.",
+      "why_it_matters": "Hawkish first Fed voice since the hike reinforces January/March hike pricing, a headwind for multiples even as stocks rally early.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Microsoft's Azure storage outage (about 11 hours from Sunday, multiple regions, tied to Host Agent/RDAgent memory corruption possibly from a recent change) was broadly mitigated by 04:30 UTC Monday with no evidence of a cyberattack; Meta's overnight social outage was likewise confirmed resolved and internal. MSFT was only +0.06% around 9:53 a.m. ET; Q1 FY27 EPS $4.89, revenue $92.279B.",
+      "why_it_matters": "Two weekend outage overhangs cleared before the open, removing headline risk; neither is driving price action so far.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Single-name drags held: Bristol Myers -8.15% at 9:45 a.m. ET after the Phase 3 LIBREXIA Stroke trial of milvexian (with JNJ) missed its primary endpoint; Boeing -4.95% after GE Aerospace's GE9X seal fix for the 777X failed validation testing. Health care was the weakest sector (-0.59%).",
+      "why_it_matters": "Pipeline/timeline setbacks are capping the Dow and health care, but they are idiosyncratic, not a macro signal.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://wiseview.ai/news/stock-market-today-2026-12-14"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Iran's Revolutionary Guard claimed a missile/drone strike on a US drone communications center at Kuwait's Ali Al Salem air base; Kuwait said air defenses intercepted hostile drones, but neither Kuwait nor the US has confirmed damage. WTI was $78.12, +1.19%, in a morning print; gold $3,709.80, -0.91%; energy sector +0.37% early.",
+      "why_it_matters": "Oil's rebound supports energy and removes Friday's disinflation help; base-damage claims are unconfirmed — treat escalation headlines as fragile until Kuwait/US confirm.",
+      "sentiment": "negative",
+      "confirmation": "unconfirmed",
+      "source": "https://www.huffmanwrites.org/posts/sitrep/sitrep-2026-12-14/"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found this morning. Shares closed Friday at $23.11 (-3.26%). Carry-forward: Q3 2026 revenue $357.2M, EPS about $0.33-0.34, 2026 adjusted EBITDA guidance narrowed to $770-780M. Sector tone is firmer: energy +0.37% early, WTI +1.19% to $78.12 in a morning print, and the Baker Hughes/Expro $3.5B deal adds an energy-services consolidation headline.",
+    "sentiment": "neutral",
+    "source": "https://www.marketbeat.com/stocks/TXSE/USAC/"
+  },
+  "watch_next": [
+    "Does tech-led breadth hold into midday, with VIX at 22.67 and AAPL/MSFT near flat?",
+    "Oracle after the close: RPO/backlog, cloud growth, capex and financing language vs about $1.89 EPS / $21.3B revenue consensus; Micron Thursday is the follow-up AI test.",
+    "Anthropic lockup Tuesday: up to 303M shares eligible; PPI Tuesday 8:30 a.m. ET, retail sales Wednesday.",
+    "Tesla China FSD confirmation (pricing/launch date) and any EU FSD vote result; the +5% move is ahead of confirmation.",
+    "G20 headlines and Trump-Xi truce signals ahead of Tuesday's dinner; Jan 10 truce expiry. Any Kuwait/US confirmation on Ali Al Salem damage.",
+    "BMY/JNJ and BA/GE follow-through; oil and USAC/energy response with WTI near $78."
+  ],
+  "analysis": "What changed since the 6 a.m. PT brief: the open delivered more than futures promised — S&P +0.67% and Nasdaq +1.18% at 9:45 a.m. ET vs about +0.2% futures, breadth 300 vs 201, 8 of 11 sectors green, VIX down to 22.67 from 23.46. Leadership is concentrated though: Tesla +5.39%, GOOGL +2.13% and chips (Marvell/Micron/Broadcom +3.6% to +6.3%) carried it while AAPL/MSFT were near flat. Two premarket fears faded at the open: Anthropic recovered from -3.77% premarket to -0.4%, and Oracle extended to about +4.5% into tonight's print. Against that, Musalem's 'few more hikes through spring' keeps January/March hike pricing alive, BMY/BA remain heavy idiosyncratic drags, and Tesla's move rests on unconfirmed China FSD subscription reports. Signal: genuine early stabilization with better breadth and falling volatility. Noise/unresolved: Tesla FSD pricing, Iran/Kuwait damage claims, and exact intraday percentages, which move minute to minute. No qualifying fresh HN/Reddit threads added signal (HN hits were days old, Reddit search returned none), so community_signals is empty. The week's verdict still hinges on Oracle tonight, Anthropic supply plus PPI Tuesday, and Micron Thursday.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
