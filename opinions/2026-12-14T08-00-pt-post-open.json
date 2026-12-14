@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-14T08-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's intraday index and breadth readings are synthetic inputs, but its core setup is externally supported: the Federal Reserve raised its target range to 4.00%-4.25% while saying inflation remains elevated, and AP reported an AI-led rebound after last week's rate-and-AI-economy selloff. Nvidia's primary release confirms unusually strong AI demand, but Oracle's after-close Q2 FY27 report is the immediate test of whether cloud/backlog conversion and financing can justify that optimism under higher rates, so the risk/reward is not yet directional.",
+    "catalyst": "Oracle's Q2 FY27 cloud growth, RPO conversion, capex and financing commentary could validate or disrupt the AI rebound.",
+    "risk": "A hot inflation print, higher yields, weak Oracle guidance, or tighter China chip-export rules could quickly reverse AI-led gains.",
+    "generated_at_pt": "2026-12-14T08:13:31-08:00"
+  }
+}
