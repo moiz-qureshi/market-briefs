@@ -1,0 +1,131 @@
+{
+  "brief_id": "2026-12-14T09-00-pt-post-open",
+  "generated_at_pt": "2026-12-14T09:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.2,
+    "sp500_futures_pct": 0.2,
+    "nasdaq100_futures_pct": 0.1,
+    "sp500_vs_record_pct": null,
+    "vix": 22.38,
+    "vix_change": 0.13,
+    "treasury_10y_pct": 4.868,
+    "treasury_10y_change_bps": -2.8,
+    "sp500_advance_decline": "1.2:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Cash at 11:30 a.m. ET: S&P 500 +0.27% to 7,085.24, Nasdaq +0.58% to 23,724.57, Dow -0.05%, Russell 2000 +0.18% \u2014 gains narrowed from 10:30 a.m. ET (+0.64%/+1.02%). Breadth thinned to 272 advancers vs 230 decliners (about 1.2:1) from 306 vs 196; 7 of 11 sectors higher, utilities +1.20% leading, technology +0.78%, energy -0.72% lagging. VIX 22.38 (-3.74% on day; +0.13 vs 22.25 prior brief). 10Y 4.868% (-2.8 bps vs 4.896% prior brief). Futures fields are pre-open prints carried forward. No sourced volume-vs-20d average. S&P still about 9% below its October record.",
+    "wti_usd": 77.9,
+    "wti_day_pct": 0.9,
+    "gold_usd": 3695.0,
+    "gold_day_pct": -1.3,
+    "btc_usd": 47200.0,
+    "notes": "Monday post-open, 2.5 hours in. WTI $77.90 +0.9%, gold $3,695 -1.3%, BTC $47,200 are late-morning Investopedia prints (page crawled 11:36 a.m. ET). No major US data today; Oracle after close, PPI Tuesday, retail sales Wednesday, Micron Thursday."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Morning gains narrowed into midday: at 11:30 a.m. ET S&P 500 +0.27% to 7,085.24, Nasdaq +0.58% to 23,724.57, Dow -0.05%, Russell 2000 +0.18%, down from +0.64%/+1.02% at 10:30 a.m. ET. Breadth thinned to 272 advancers vs 230 decliners, 7 of 11 sectors green, utilities +1.20% leading and energy -0.72% lagging; VIX 22.38.",
+      "why_it_matters": "The rebound is holding above water but fading, with defensive utilities leading \u2014 consolidation after two weekly losses, not a fresh breakout.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://wiseview.ai/news/stock-market-today-2026-12-14"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Microsoft confirmed the 365 issue flagged in the 8 a.m. PT brief: a network-level issue in West Europe (incident MO1591835, posted 15:15 UTC) affecting SharePoint Online, OneDrive for Business, Teams and the Microsoft 365 admin center, with scope still under investigation and failover options under review; Neowin reported Microsoft later tied it to the Azure Front Door networking routing layer in West Europe. It follows Sunday's Azure Storage outage, mitigated Monday morning. MSFT was losing ground late morning. Recent earnings: Q1 FY27 EPS $4.89, revenue $92.279B.",
+      "why_it_matters": "Now confirmed rather than single-source: a second disruption in under 24 hours is a reliability headline overhang for MSFT/cloud sentiment until scope and fix are clear.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.neowin.net/news/following-azure-microsoft-confirms-sharepoint-teams-onedrive-outage/"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps split by late morning (11:54-11:55 a.m. ET prints): META -2.33% to $671.31, AAPL -1.51% to $333.55 and NVDA -1.30% to $125.87, while TSLA held +3.68% to $362.03, AMZN +0.53% and GOOGL faded to +0.30%. Recent earnings: META Q3 EPS $7.40, revenue $64.601B; AAPL Q4 FY26 EPS $2.10, revenue $114.477B; NVDA Q3 FY27 EPS $2.68, revenue $115.844B; AMZN Q3 EPS $1.89, revenue $201.944B; GOOGL Q3 EPS $2.67, revenue $127.577B.",
+      "why_it_matters": "Leadership narrowed further to Tesla/Amazon as Apple, Meta and Nvidia rolled over \u2014 that split explains the index fade better than any macro headline.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla remained the top megacap contributor, +4.24% at 11:30 a.m. ET and +3.68% at 11:54 a.m. ET, recovering from last week's plunge of more than 14% after scrapping the proposed SpaceX merger; the China FSD (Supervised) subscription story is still unconfirmed, with no monthly price or launch date on Tesla's China site. Q3 EPS $0.48, revenue $28.046B.",
+      "why_it_matters": "Tesla is carrying consumer discretionary and much of the index gain, but the China FSD leg remains single-source, unconfirmed \u2014 treat as fragile.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://wiseview.ai/news/stock-market-today-2026-12-14"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia turned negative by late morning, -1.30% at 11:54 a.m. ET after being up about 0.5-1% earlier, as Bank of America cut its price target to $180 from $280 (Buy maintained) and export-control pressure built ahead of Commerce Secretary Lutnick's Thursday Senate Banking testimony. Stock is down roughly 45% from its early-October record. Q3 FY27 EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "Target cuts plus export scrutiny are capping NVDA even as other chips (Marvell, Micron, Broadcom) stay green \u2014 a stock-specific drag, not a chip-sector reversal.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle faded from about +6% earlier to +3.47% at 11:54 a.m. ET ($100.55) ahead of fiscal Q2 results after today's close (call 5 p.m. ET); consensus about $1.89 EPS on about $21.3B revenue, options pricing roughly a 15% swing. Q1 FY27 (Sep 10): EPS $1.92, revenue $19.345B, $664B RPO backlog; stock down about 50% this year amid AI-financing fears.",
+      "why_it_matters": "Some pre-print enthusiasm is coming off into the close, which lowers the bar slightly; tonight's RPO conversion, cloud growth, capex and financing language remain the week's first AI-spending verdict.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ORCL%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic extended its recovery to +3.88% at 11:54 a.m. ET ($126.36) after falling about 4% premarket, as mostly bullish new Buy ratings landed at quiet-period end; Tuesday's lockup expiry makes up to 303M shares eligible for sale, and Nasdaq-100 addition is effective Dec 21.",
+      "why_it_matters": "Buyers are absorbing the stock ahead of the unlock, a constructive AI-sentiment tell; Tuesday's actual supply remains the real test.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ANT%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Carried forward: St. Louis Fed President Alberto Musalem told CNBC the Fed needs 'a few more rate increases' through the spring, calling policy accommodative with core inflation near 3.5%; he is not a 2026/2027 voter. 10Y yield eased to 4.868% at 11:30 a.m. ET. Investors price quarter-point hikes in January and March after last week's hike to 4.00-4.25%.",
+      "why_it_matters": "Yields easing despite hawkish rhetoric is helping utilities/real estate lead; January/March hike pricing remains a multiple headwind if PPI Tuesday runs hot.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Idiosyncratic drags persisted at 11:30 a.m. ET: Bristol Myers -8.16% after the Phase 3 LIBREXIA Stroke trial of milvexian (with JNJ) missed its primary endpoint, Chipotle -6.94%, Aflac -5.05%; Datadog +9.24% and Skydance +10.34% led gainers with no reported reason. Health care was +0.08% as a sector.",
+      "why_it_matters": "Single-name setbacks cap the Dow but are not contagion; unexplained gainers are noise until a reason is reported.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://wiseview.ai/news/stock-market-today-2026-12-14"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil held its rebound at $77.90, +0.9%, after Friday's plunge to the lowest since August, yet the energy sector lagged at -0.72% at 11:30 a.m. ET; gold $3,695, -1.3%; BTC $47,200, down from a $48,700 weekend high. Iran/Kuwait base-damage claims remain unconfirmed by Kuwait or the US.",
+      "why_it_matters": "Energy not following oil higher is a soft tell for the sector; unconfirmed strike claims stay fragile until official confirmation.",
+      "sentiment": "neutral",
+      "confirmation": "unconfirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found this morning, but the units rose +2.64% to $23.72 at 11:00 a.m. ET (delayed quote) from Friday's $23.11 close, outperforming a lagging energy sector (-0.72% at 11:30 a.m. ET) with WTI +0.9% to $77.90. Carry-forward: Q3 2026 revenue $357.2M, EPS $0.33 (beat 26-cent consensus), adjusted EBITDA $197.3M, 2026 adjusted EBITDA guidance narrowed to $770-780M.",
+    "sentiment": "positive",
+    "source": "https://investor.wedbush.com/wedbush/quote?Symbol=321%3A20434352"
+  },
+  "watch_next": [
+    "Whether the midday fade (S&P +0.27%, breadth 272 vs 230) stabilizes or deepens into the close; VIX 22.38.",
+    "Microsoft 365 West Europe issue (MO1591835): scope, root cause and mitigation after the weekend Azure outage.",
+    "Oracle after the close (call 5 p.m. ET): RPO/backlog conversion, cloud growth vs 65-71% guide, capex and financing language vs about $1.89 EPS / $21.3B revenue consensus; Micron Thursday follows.",
+    "Anthropic lockup Tuesday: up to 303M shares eligible; PPI Tuesday 8:30 a.m. ET, retail sales Wednesday.",
+    "Tesla China FSD confirmation (pricing/launch date); NVDA export-control headlines ahead of Lutnick's Thursday testimony and the G20 Trump-Xi meeting.",
+    "USAC follow-through after +2.64% late morning against a lagging energy sector; oil near $78."
+  ],
+  "analysis": "What changed since the 8 a.m. PT brief: the rally faded rather than consolidated \u2014 S&P +0.27% and Nasdaq +0.58% at 11:30 a.m. ET vs +0.64%/+1.02% at 10:30, breadth thinned from 306 vs 196 to 272 vs 230, sectors green fell from 9 to 7, and leadership rotated defensive (utilities +1.20% leading, technology down to +0.78%). The megacap split is the mechanism: META -2.33%, AAPL -1.51% and NVDA -1.30% by 11:54 a.m. ET against TSLA +3.68% and AMZN +0.53%. Two fresh confirmations matter: Microsoft's 365 network issue is now officially a West Europe/Azure Front Door problem (MO1591835), no longer single-source, and NVDA's early gain fully reversed under the BofA target cut and export-control pressure. Oracle faded from about +6% to +3.47% into tonight's print while Anthropic extended to +3.88% ahead of Tuesday's unlock \u2014 AI sentiment is selective, not uniformly risk-on. USAC quietly outperformed, +2.64% against a -0.72% energy sector. Signal: a tired rebound with narrowing breadth. Noise/unresolved: Tesla China FSD pricing, Iran/Kuwait damage claims, unexplained Datadog/Skydance/Chipotle moves. HN surfaced Microsoft's own status update and practitioner frustration, confirming the outage's operational bite; Reddit search returned no qualifying threads. The week's verdict still hinges on Oracle tonight, Anthropic supply plus PPI Tuesday, and Micron plus the Lutnick hearing Thursday.",
+  "community_signals": [
+    {
+      "platform": "hackernews",
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://news.ycombinator.com/item?id=50891222",
+      "takeaway": "Thread carries Microsoft's own 15:15 UTC status update (West Europe network-level issue, scope under investigation) and practitioner reaction to a second disruption in under 24 hours \u2014 confirms operational impact beyond the Sky News headline flagged at 8 a.m. PT."
+    }
+  ],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
