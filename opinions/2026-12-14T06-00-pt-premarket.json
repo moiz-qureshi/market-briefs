@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-14T06-00-pt-premarket",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's thin premarket rebound and exact index moves are time-stamped snapshots, but its central setup is externally supported: the Fed raised its target range to 4.00%-4.25% on December 9 while saying inflation remains elevated, keeping valuation and financing pressure high. NVIDIA's $115.844 billion fiscal-Q3 revenue validates robust AI demand, while Oracle's after-close results are a near-term test of whether cloud backlog can translate into growth without worsening capital and funding concerns.",
+    "catalyst": "Oracle's Q2 results and guidance could restore risk appetite if cloud growth, RPO conversion, and funding commentary are credible.",
+    "risk": "A weak Oracle print, firmer rate expectations, or renewed oil/geopolitical pressure could extend the high-multiple selloff.",
+    "generated_at_pt": "2026-12-14T06:17:01-08:00"
+  }
+}
