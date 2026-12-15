@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-15T09-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "avoid",
+    "confidence": "medium",
+    "reasoning": "The brief's midday tape is weak and narrow—rising implied volatility, poor breadth, and a still-red Nvidia—while the externally confirmed December 9 Fed hike to 4 to 4¼ percent leaves financial conditions restrictive. Oracle's roughly $22 billion quarter and 146 percent IaaS growth, alongside Nvidia's nearly $116 billion Q3 revenue, validate AI demand but do not remove the execution and capital-intensity risk behind a broad risk-on allocation.",
+    "catalyst": "A durable SPY reclaim of Monday's close alongside easing volatility and sustained AI-leader breadth could improve the setup.",
+    "risk": "A sharper-than-expected disinflation turn or continued Oracle-led AI upside could make the defensive stance too cautious.",
+    "generated_at_pt": "2026-12-15T09:17:42-08:00"
+  }
+}
