@@ -1,0 +1,117 @@
+{
+  "brief_id": "2026-12-15T05-00-pt-premarket",
+  "generated_at_pt": "2026-12-15T05:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.46,
+    "sp500_futures_pct": 0.57,
+    "nasdaq100_futures_pct": 0.64,
+    "sp500_vs_record_pct": -10.67,
+    "vix": 23.95,
+    "vix_change": -0.66,
+    "treasury_10y_pct": 4.874,
+    "treasury_10y_change_bps": 1.4,
+    "sp500_advance_decline": "0.4:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Monday): S&P 500 -1.15% to 6,984.58, below 7,000 first time since Nov 20 and 10.67% below October record; Nasdaq -1.18%, Dow -1.01%, SOX -3.07%. Breadth weak: 142 advancers vs 359 decliners (about 0.4:1), 9 of 11 sectors down, utilities +0.81% main green sector. VIX closed Monday 24.61, marked 23.95 early Tuesday (-0.66), though VIX futures were +3.04% in Barron's later print. 10Y 4.874%, +1.4 bps vs 4.86% in prior brief. No sourced volume-vs-20d average.",
+    "wti_usd": 77.03,
+    "wti_day_pct": -0.5,
+    "gold_usd": 3718.9,
+    "gold_day_pct": 0.8,
+    "btc_usd": 45416.0,
+    "notes": "Tuesday 5am PT premarket, PPI 5:30am PT. Futures trimmed from early highs: S&P +0.57% (Barron's, ~7:33am ET), Nasdaq100 +0.64% (7:21am ET), Dow +0.46%. Europe down (Stoxx600 -0.71%, FTSE -0.73%), Asia down. BTC recovered to $45,416 (-2.3%) from $43,691 Asia low; Brent -1.0%, gold +0.8-0.87%."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures hold a trimmed bounce into PPI: S&P 500 futures +0.57%, Dow +0.46% (Barron's about 7:33 a.m. ET), Nasdaq-100 +0.64% at 7:21 a.m. ET, off overnight highs near +1.0% for ES/NQ. Europe is down (Stoxx Europe 600 -0.71%, FTSE 100 -0.73%) after Asia fell (Nikkei -0.83%, Kospi -2.36% earlier). VIX spot marked 23.95 vs Monday close 24.61, but VIX futures +3.04%.",
+      "why_it_matters": "Bounce is intact but fading from highs and not confirmed by Europe/Asia \u2014 PPI at 5:30 a.m. PT decides whether it holds.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/articles/s-p-500-futures-rise-in-premarket-trading-tutor-perini-kodiak-sciences-lead-3d566bee"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "FT reports Nvidia gave Amazon up to 364 days to pay for tens of billions of dollars of advanced AI chips under a contract signed earlier this year, and Meta 90 days in a separate deal, citing people familiar. Reuters could not immediately verify; Nvidia/Amazon/Meta did not immediately comment. Nvidia's filings since July disclose 90-days-to-one-year terms for some investment-grade customers; receivables more than doubled Jan-Oct, DSO 64 days vs 51. NVDA +0.78% premarket at 7:47 a.m. ET to $124.58 after Monday -3.07% to $123.62. Q3 FY27 EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "Single-source, unconfirmed on the named terms \u2014 treat as fragile, but it lands directly on the AI-financing question driving the selloff: revenue booked now, cash collected later.",
+      "sentiment": "negative",
+      "confirmation": "single-source",
+      "source": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle firmed premarket: +3.96% at $102.53 at 7:21 a.m. ET and +4.27% to $102.81 at 7:47 a.m. ET (Finnhub), after earlier prints near +1.5-1.8%, following fiscal Q2 revenue $22.1B +38% vs $21.32B expected, adjusted EPS $2.04 vs $1.89 expected, cloud +80% to $14.3B, OCI +146% to $10.0B. Caveats carried: RPO $638B down from $664B, FCF -$24.4B, FY27 capex guide $90-95B held. Prior quarter Q1 FY27 EPS $1.92, revenue $19.345B.",
+      "why_it_matters": "Strengthening Oracle bid is the clearest sign demand beat is outweighing cash-burn worries this morning, at least pre-PPI.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://swingfolio.com/daily/us/2026-12-15/morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "November PPI due 5:30 a.m. PT / 8:30 a.m. ET: consensus -0.1% to -0.2% m/m, +5.8% to +6.0% y/y, core +0.2% m/m, vs October +0.3% m/m and +6.5% y/y. January Fed hike odds about 80.4% (CME FedWatch via Benzinga) to 85% in other prints after Dec 9 hike to 4.00-4.25%. Fed Vice Chair for Supervision Bowman before Senate 10 a.m. ET.",
+      "why_it_matters": "First inflation test since the hike; a hot core print pressures multiples, a soft one supports the futures bounce.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://swingfolio.com/daily/us/2026-12-15/morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic lockup expires today (up to 303M shares eligible from 6 a.m. ET) and shares trade choppily: +0.27% to $123.54 in one print, +1.23% to $124.72 in another, after Monday +1.29% to $123.21. Separately, Anthropic signed a 15-year sole-tenant lease for Macquarie Technology's 55MW IC3 SuperWest Sydney data centre, deal worth more than A$3B ($1.9B) per Reuters/ASX filing, billing from June 2027. Nasdaq-100 addition Dec 21.",
+      "why_it_matters": "Unlock absorption is today's AI-sentiment tell; the Sydney lease shows long-dated capacity commitments continuing even as financing scrutiny rises.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://wtbx.com/2026/12/14/australias-macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps firmer by 7:47 a.m. ET (Finnhub): META +1.88% to $671.50 (Monday -4.10% to $659.14), MSFT +1.37% to $434.05 (Monday -2.66%), NVDA +0.78%, TSLA about +2.0-2.2% near $370, AMZN/GOOGL green in earlier prints, while AAPL still lags -0.23% to $331.90 (Monday -1.77%). Earnings context: META Q3 EPS $7.40 revenue $64.601B; MSFT Q1 FY27 EPS $4.89 revenue $92.279B; AAPL Q4 FY26 EPS $2.10 revenue $114.477B; AMZN Q3 EPS $1.89 revenue $201.944B; GOOGL Q3 EPS $2.67 revenue $127.577B.",
+      "why_it_matters": "Bounce breadth improved versus the 4 a.m. brief (NVDA turned green), Apple is the remaining megacap laggard.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla +2.02% premarket to $369.90 (later prints about +2.17% to $370.44) after EU member states voted to approve Assisted Driving EU-wide (Reuters/WSJ, Commission confirmed; Netherlands type approval, Commission decision in January, \u20ac99/month). Monday +3.84% to $362.57. China FSD subscription still has no price/launch date confirmed. Q3 EPS $0.48, revenue $28.046B.",
+      "why_it_matters": "EU approval is confirmed subscription-market expansion; China leg remains single-source, unconfirmed \u2014 treat as fragile.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.bx3961.com/insights/news/live-news/article-8-2317331-20261215"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cloudflare +6.16% to $330.64 at 7:21 a.m. ET after seven-year, more-than-$8.6B agreement with an unnamed US AI company ($7.9B CPU compute + over $750M cloud services, 8-K, about $2.3B incremental capex), raised Q4/full-year revenue guidance. Customer identity unnamed in filing.",
+      "why_it_matters": "Supports AI demand, but unnamed counterparty and front-loaded capex echo the same financing-concentration questions as Oracle/Nvidia terms.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://swingfolio.com/daily/us/2026-12-15/morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset: Bitcoin recovered to $45,416 (-2.30%, Barron's) from $43,691 Asia low (-5.6%); Brent -1.00%, WTI $77.03 -0.5%, gold futures $3,718.90 +0.8%; 10Y yield 4.874%, dollar near 21-month high earlier at 106.077. Oil fell despite Iran claims two tankers struck mines near Hormuz, which US Central Command denies.",
+      "why_it_matters": "Crypto stabilizing and oil ignoring Hormuz claims argue against panic, but yields/dollar stay restrictive into PPI. Iran claim is single-source, unconfirmed \u2014 treat as fragile.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/articles/s-p-500-futures-rise-in-premarket-trading-tutor-perini-kodiak-sciences-lead-3d566bee"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found overnight. Units closed Monday +3.85% at $24.00 (volume 381,573 vs 258,695 average), flat after hours, outperforming Monday's selloff with WTI near $77. Carry-forward: Q3 2026 EPS $0.34, revenue $357.2M, adjusted EBITDA $197.3M, 2026 adjusted EBITDA guidance narrowed to $770-780M.",
+    "sentiment": "positive",
+    "source": "https://www.marketbeat.com/stocks/TXSE/USAC/"
+  },
+  "watch_next": [
+    "November PPI 5:30 a.m. PT vs -0.1%/-0.2% m/m, +6.0%/+5.8% y/y, core +0.2%; January hike odds 80-85%.",
+    "Whether futures (S&P +0.57%) hold post-PPI and cash reclaims 7,000 after Monday 6,984.58 close; VIX spot 23.95 vs VIX futures +3.04%.",
+    "Oracle follow-through at +4% premarket; any company comment on FT Nvidia-Amazon 364-day / Meta 90-day payment terms.",
+    "Anthropic absorption of up to 303M newly eligible shares; choppy premarket $123.54-$124.72 prints.",
+    "NVDA holding green (+0.78%) and AAPL lag (-0.23%); Micron Thursday, Lutnick testimony Thursday, retail sales Wednesday.",
+    "Bowman Senate appearance 10 a.m. ET; Tesla EU rollout timing, any China FSD confirmation.",
+    "USAC follow-through after Monday +3.85% to $24.00; oil near $77."
+  ],
+  "analysis": "What changed since the 4 a.m. PT brief: the bounce firmed in single names even as index futures trimmed from ~+1.0% highs to S&P +0.57%. Oracle strengthened from +1.6-1.8% to about +4%, NVDA flipped from flat to +0.78%, META/MSFT extended to +1.88%/+1.37%, TSLA held +2%; AAPL (-0.23%) is the lone megacap laggard. Bitcoin recovered from $43,691 to $45,416. The new signal is AI financing, not demand: FT's single-source report of Nvidia giving Amazon 364 days and Meta 90 days to pay (Reuters unverified, no comment, but consistent with Nvidia's 10-Q disclosure of 90-day-to-one-year terms and receivables doubling to $81B, DSO 64) sits alongside Oracle's -$24.4B FCF, Cloudflare's $8.6B unnamed-customer deal, and Anthropic's 15-year Sydney lease on its unlock day. Demand beats are real; who funds them and when cash arrives is the contested question. PPI in 30 minutes is the near-term catalyst with January hike odds already 80-85%. Europe/Asia down and VIX futures up say confirmation is incomplete. USAC quiet after Monday outperformance. No qualifying fresh HN/Reddit threads found; community_signals empty.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
