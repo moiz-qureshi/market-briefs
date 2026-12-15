@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-15T08-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "avoid",
+    "confidence": "medium",
+    "reasoning": "The brief's intraday reversal and narrow leadership are synthetic market context, while primary releases independently confirm a 4.00%-4.25% Fed target range, Oracle's $22.1 billion Q2 revenue with heavy investment needs, and Nvidia's $115.8 billion Q3 revenue. Oracle's cloud strength is a constructive demand signal, but a restrictive-rate backdrop, concentrated AI leadership, and Oracle's cash-flow burden leave the broad risk/reward unattractive until breadth and financing concerns improve.",
+    "catalyst": "A sustained post-earnings Oracle rally, broader equity participation, or easing rate expectations could restore risk appetite.",
+    "risk": "A durable improvement in market breadth and AI monetization could make the defensive stance too cautious.",
+    "generated_at_pt": "2026-12-15T08:18:16-08:00"
+  }
+}
