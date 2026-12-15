@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-15T07-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "avoid",
+    "confidence": "medium",
+    "reasoning": "The brief's early SPY fade and narrow leadership argue against treating the opening bounce as broad risk-on confirmation, while the cited intraday prices remain synthetic brief context. Externally confirmed core PPI rose 0.4% in November and the Fed has just lifted its target range to 4 to 4.25 percent with inflation still elevated; Oracle's strong Q2 is a constructive company-specific counterweight, not yet a clean market-wide signal.",
+    "catalyst": "A durable S&P reclaim of 7,000 with improving breadth, plus cooling follow-through inflation data, could reverse the defensive view.",
+    "risk": "Oracle-led AI demand, resilient megacap breadth, and lower yields could extend the rebound despite the inflation headwind.",
+    "generated_at_pt": "2026-12-15T07:12:50-08:00"
+  }
+}
