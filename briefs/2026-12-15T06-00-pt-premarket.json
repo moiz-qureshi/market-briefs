@@ -1,0 +1,117 @@
+{
+  "brief_id": "2026-12-15T06-00-pt-premarket",
+  "generated_at_pt": "2026-12-15T06:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.3,
+    "sp500_futures_pct": 0.5,
+    "nasdaq100_futures_pct": 0.7,
+    "sp500_vs_record_pct": -10.67,
+    "vix": 23.58,
+    "vix_change": -1.03,
+    "treasury_10y_pct": 4.879,
+    "treasury_10y_change_bps": 0.5,
+    "sp500_advance_decline": "0.4:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Monday): S&P 500 -1.15% to 6,984.58, below 7,000 and 10.67% below October record; Nasdaq -1.18%, Dow -1.01%, SOX -3.07%. Breadth weak: 142 advancers vs 359 decliners (about 0.4:1), 9 of 11 sectors down. VIX closed Monday 24.61, marked 23.58 early Tuesday (-1.03). 10Y 4.879%, +0.5 bp vs 4.874% in prior brief. No sourced volume-vs-20d average.",
+    "wti_usd": 77.03,
+    "wti_day_pct": -0.5,
+    "gold_usd": 3723.0,
+    "gold_day_pct": null,
+    "btc_usd": 45800.0,
+    "notes": "Tuesday 6am PT, 30 min before open, post-PPI. Barron's post-PPI: S&P futures +0.5%, Nasdaq-100 +0.7%, Dow +0.3% (137 pts), held gains, effectively unfazed. Investopedia earlier print was higher (+0.8%/+1%/+0.5%). Brent $82.66 -0.8%, gold about $3,723, BTC about $45,800 (-2% 24h, dipped below $44,000 overnight)."
+  },
+  "headlines": [
+    {
+      "ticker": "NONE",
+      "headline": "November PPI (5:30 a.m. PT): headline -0.1% m/m vs -0.2% expected (FactSet), +5.7% y/y down from revised +6.3% in October; core ex food/energy +0.4% m/m vs +0.2% expected, +4.9% y/y. Goods -1.4% (energy -6.8%, gasoline -15.6%), services +0.5%. October revised to +0.1% m/m from +0.3%. January Fed hike odds about 83% (CME FedWatch via Investopedia).",
+      "why_it_matters": "Split print: headline cooling is gasoline-driven, core acceleration keeps January hike pricing intact — futures held but got no dovish fuel.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/livecoverage/stock-market-news-today-121526/card/stock-futures-are-effectively-unfazed-by-ppi-data-RuV3EOFwOvdUzP89e2Tq"
+    },
+    {
+      "ticker": "SPY",
+      "headline": "Futures held post-PPI into the open: S&P 500 +0.5%, Nasdaq-100 +0.7%, Dow +0.3% (Barron's), after Monday S&P -1.15% to 6,984.58 below 7,000. 10Y yield 4.879%, up from Monday evening. Barron's notes Monday also reversed early gains to close lower.",
+      "why_it_matters": "Bounce intact but not extended by PPI; reclaiming/holding 7,000 in cash trade is the open's test.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/livecoverage/stock-market-news-today-121526/card/stock-futures-are-effectively-unfazed-by-ppi-data-RuV3EOFwOvdUzP89e2Tq"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "December Empire State manufacturing jumped to 15.9 vs 10.0 consensus and 7.8 in November (NY Fed): new orders 9.0, shipments 12.1, employment 25.0 (survey record), prices paid 58.0 from 45.9, prices received 35.5, highest since June 2022.",
+      "why_it_matters": "Activity and hiring strong, but prices-paid/received surging reinforces the hot-core PPI signal on pipeline inflation.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://stockanalysis.com/news/empire-state-manufacturing-index-december-2026/"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle extended premarket to +5.47% at $103.99 at 8:54 a.m. ET (Finnhub), with other prints above +6%, after fiscal Q2 revenue $22.1B +38% vs $21.32B expected, adjusted EPS $2.04 vs $1.89, cloud +80% to $14.3B, OCI +146% to $10.0B. Caveats: RPO $638B down from $664B, FCF -$24.4B, FY27 capex guide $90-95B held. Prior quarter Q1 FY27 EPS $1.92, revenue $19.345B.",
+      "why_it_matters": "Oracle is leading the AI bounce into the open; demand beat outweighing cash-burn worries so far.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ORCL%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia only +0.28% at $123.96 at 8:54 a.m. ET (Finnhub; +0.5% in Investopedia print) after Monday -3.07% to $123.62, near lowest in over a year. Carried: Reuters reported Nvidia halted deliveries of several China-compliant AI chips; FT single-source report of Amazon up to 364 days / Meta 90 days to pay remains unverified with no company comment. Q3 FY27 EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "NVDA lagging Oracle/chips shows export and AI-financing questions still cap the name; FT terms single-source, unconfirmed — treat as fragile.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-15-2026-12377675"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps at 8:53-8:54 a.m. ET (Finnhub): TSLA +2.72% to $372.43, META +1.95% to $672.00 (Monday -4.10%), MSFT +1.33% to $433.90 (Monday -2.66%), NVDA +0.28%, AAPL flat 0.00% at $332.67 (Monday -1.77%); AMZN/GOOGL green in earlier prints. Earnings: META Q3 EPS $7.40 revenue $64.601B; MSFT Q1 FY27 EPS $4.89 revenue $92.279B; AAPL Q4 FY26 EPS $2.10 revenue $114.477B; TSLA Q3 EPS $0.48 revenue $28.046B.",
+      "why_it_matters": "Bounce breadth is real in META/MSFT/TSLA, but AAPL flat and NVDA barely green leave leadership narrow.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla +2.72% premarket to $372.43 after Monday +3.84% to $362.57, following EU member states voting to approve Assisted Driving EU-wide (Reuters/WSJ, Commission confirmed; January Commission decision, 99 euros/month). China FSD subscription price/launch still unconfirmed.",
+      "why_it_matters": "Confirmed EU subscription expansion supports the move; China leg single-source, unconfirmed — treat as fragile.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22TSLA%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic +0.66% at $124.02 at 8:53 a.m. ET (Finnhub) on lockup-expiry day, up to 303M shares eligible from 6 a.m. ET, after Monday +1.29% to $123.21. Carried: 15-year sole-tenant Sydney data-centre lease worth more than A$3B; Nasdaq-100 addition Dec 21.",
+      "why_it_matters": "Orderly premarket on unlock day is a constructive AI-sentiment tell; cash-session absorption is the real test.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ANT%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset: Bitcoin about $45,800, -2% over 24h after dipping below $44,000 overnight (CoinDesk via Investopedia); gold about $3,723; Brent $82.66 -0.8%, WTI about $77.03 -0.5% earlier; 10Y 4.879%, dollar near 21-month highs around 106.",
+      "why_it_matters": "Crypto still heavy and yields/dollar restrictive — risk appetite is equity-specific, not broad.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-15-2026-12377675"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found overnight. Units closed Monday +3.85% at $24.00, outperforming the selloff with WTI near $77. Carry-forward: Q3 2026 revenue $357.2M, net income $47.3M, EPS about $0.33-0.34, adjusted EBITDA $197.3M, 2026 adjusted EBITDA guidance $770-780M; consensus Hold per MarketBeat roundup.",
+    "sentiment": "positive",
+    "source": "https://www.thecerbatgem.com/2026/12/15/usa-compression-partners-lp-usac-what-are-brokerages-saying-about-this-stock.html"
+  },
+  "watch_next": [
+    "Cash open: does S&P reclaim and hold 7,000 after Monday 6,984.58 close, or repeat Monday's early-gain reversal?",
+    "Oracle follow-through above +5% premarket; NVDA/AAPL lag vs META/MSFT/TSLA strength.",
+    "Anthropic absorption of up to 303M newly eligible shares in regular trade.",
+    "January hike odds about 83% after hot core PPI (+0.4%) and Empire prices paid 58.0; Bowman Senate appearance today.",
+    "Any company comment on FT Nvidia-Amazon 364-day / Meta 90-day payment terms; China chip-halt follow-up.",
+    "Retail sales Wednesday, Micron and Lutnick testimony Thursday, triple witching Friday.",
+    "USAC follow-through after Monday +3.85% to $24.00; oil near $77, BTC near $45,800."
+  ],
+  "analysis": "What changed since the 5 a.m. PT brief: PPI landed split — headline -0.1% m/m / +5.7% y/y cooled on gasoline -15.6%, but core +0.4% m/m beat +0.2% expected, and Empire State prices paid jumped to 58.0 with employment at a record 25.0. Futures were effectively unfazed (S&P +0.5%, Nasdaq-100 +0.7%, Dow +0.3% post-print, trimmed from earlier +0.8%/+1%/+0.5% prints) and January hike odds sit about 83%. Single-name leadership firmed: Oracle extended to +5.5-6%+, TSLA +2.72%, META +1.95%, MSFT +1.33%, Anthropic orderly +0.66% on unlock day. The laggards are the tell: NVDA only +0.28% and AAPL flat, with Nvidia's China shipment halt (Reuters) and the single-source FT payment-terms report still unanswered. Signal: AI demand (Oracle cloud +80%, OCI +146%) is being bought; AI financing/export risk (Oracle FCF -$24.4B, RPO down to $638B) is not resolved. Noise: headline PPI cooling is energy arithmetic, not core disinflation. USAC quiet after Monday outperformance. No qualifying fresh HN/Reddit threads found; community_signals empty.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
