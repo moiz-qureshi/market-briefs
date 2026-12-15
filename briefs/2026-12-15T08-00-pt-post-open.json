@@ -1,0 +1,108 @@
+{
+  "brief_id": "2026-12-15T08-00-pt-post-open",
+  "generated_at_pt": "2026-12-15T08:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.3,
+    "sp500_futures_pct": 0.5,
+    "nasdaq100_futures_pct": 0.7,
+    "sp500_vs_record_pct": -10.67,
+    "vix": 23.58,
+    "vix_change": -1.03,
+    "treasury_10y_pct": 4.879,
+    "treasury_10y_change_bps": 0.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "By 10:57 a.m. ET (Finnhub) SPY $694.27, -0.45% (open $701.15, high $701.89, low $694.04; Monday close $697.43) \u2014 opening bounce fully reversed, below Monday close, second straight sell-the-bounce session. At 9:45 a.m. ET S&P 500 was +0.42% at 7,013.92 with 8 of 11 sectors higher (WiseView); that breadth has since faded with the index. No sourced advance/decline or volume-vs-20d average for late morning. VIX 23.58 is the pre-open print carried forward (-1.03 vs Monday close 24.61); 10Y 4.879% (Investopedia, up from Monday evening), unchanged vs prior brief. Futures fields are post-PPI pre-open prints. S&P closed Monday 10.67% below its October record.",
+    "wti_usd": 77.17,
+    "wti_day_pct": -0.45,
+    "gold_usd": 3728.8,
+    "gold_day_pct": 1.06,
+    "btc_usd": 45800.0,
+    "notes": "Tuesday late morning. WTI $77.17 -0.45% and gold $3,728.80 +1.06% are pre-open prints carried forward; BTC around $45,800, about 2% lower than 24 hours ago (Investopedia/CoinDesk), after dipping below $44,000 overnight. January Fed hike odds about 85% post-PPI (Barron's/AST 85.1%). Bowman Senate testimony is supervision/capital, not rates. G20 Miami continues; Micron Thursday."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Bounce fully reversed by late morning: SPY $694.27, -0.45% at 10:57 a.m. ET (Finnhub), down from $701.89 high and below Monday's $697.43 close; S&P 500 had been +0.42% at 7,013.92 at 9:45 a.m. ET with 8 of 11 sectors higher (WiseView). Monday S&P closed -1.15% at 6,984.58, below 7,000.",
+      "why_it_matters": "Second straight morning-gain reversal \u2014 reclaim of 7,000 failed again, sellers still control rallies.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22SPY%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia slid to $120.99, -2.13% at 10:57 a.m. ET (low $119.76; Finnhub), below Monday's $123.62 close (-3.07%) and its prior 52-week low area, despite Oracle's beat. Carried: Reuters China-compliant chip delivery halt; FT single-source Amazon up to 364 days / Meta 90 days payment terms unverified, no company comment. Q3 FY27 (Nov 17) EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "Fresh lows while Oracle/Anthropic rip = name-specific export/financing overhang, not sector beta; FT terms single-source, unconfirmed \u2014 treat as fragile.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle held gains: $106.88, +8.40% at 10:57 a.m. ET (high $109.42; Finnhub) after fiscal Q2 revenue $22.1B +38% vs $21.32B expected, adjusted EPS $2.04 vs $1.89, cloud +80% to $14.3B, OCI +146% to $10.0B. Caveats: RPO $638B down from $664B, FCF -$24.4B, FY27 capex guide $90-95B held.",
+      "why_it_matters": "Demand beat still being bought even as index flips red \u2014 strongest AI-sentiment tailwind, though off high.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ORCL%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic (ANT) $128.75, +4.50% at 10:57 a.m. ET (high $131.84, above Monday's $131.18 record; Finnhub; IBD saw almost +6% to $130.48 in morning trades) on first lockup-expiry day, up to 303M shares eligible, after Monday +1.29% to $123.21 (48% above $83 IPO). Nasdaq-100 addition Dec 21; further unlocks Jan 5 and Jan 19.",
+      "why_it_matters": "Unlock absorbed and new intraday high \u2014 constructive AI-risk tell contrasting NVDA weakness.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ANT%22"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps at 10:57 a.m. ET (Finnhub): META +1.68% to $670.20 (Monday -4.10%), AMZN +0.34% to $254.15, MSFT -0.10% to $427.76 (was +1.07% at 9:54), GOOGL -0.34% to $265.68, AAPL -1.11% to $328.98, NVDA -2.13%. Earnings: META Q3 EPS $7.40 rev $64.601B; MSFT Q1 FY27 EPS $4.89 rev $92.279B; AMZN Q3 EPS $1.89 rev $201.944B; GOOGL Q3 EPS $2.67 rev $127.577B; AAPL Q4 FY26 EPS $2.10 rev $114.477B.",
+      "why_it_matters": "Only META/AMZN green among Mag7 \u2014 leadership narrowed further since 7 a.m. brief, explaining SPY reversal.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla faded to $368.19, +1.55% at 10:57 a.m. ET (high $379.02; Finnhub), from +3.87% at 9:54, after Monday +3.84% to $362.57 on EU member states voting to approve Assisted Driving EU-wide (Reuters/WSJ, Commission confirmed; January decision, 99 euros/month). Q3 EPS $0.48, revenue $28.046B. China FSD subscription still unconfirmed.",
+      "why_it_matters": "Still green on confirmed EU expansion but giving back half the gain with tape \u2014 China leg single-source, unconfirmed.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22TSLA%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Fed Vice Chair Bowman Senate Banking testimony (10 a.m. ET) focused on supervision: Basel III/capital rewrite finished, stress-test and CAMELS reforms, SVB review \u2014 no January-path rates signal in prepared text. January hike odds remain about 85% post-PPI (headline -0.1% m/m, core +0.4% m/m vs +0.2% expected; core +4.9% y/y).",
+      "why_it_matters": "No dovish offset from Bowman \u2014 hot core PPI keeps tightening priced in, capping bounces.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset: 10Y 4.879% up from Monday evening, gold about $3,723-3,729 bid, WTI about $77.17 pre-open, BTC around $45,800 about 2% lower over 24h after sub-$44,000 overnight dip (Investopedia).",
+      "why_it_matters": "Gold bid, heavy crypto, yields near 4.88% \u2014 risk appetite remains selective, not broad.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-15-2026-12377675"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found. $24.17, +0.71% at 10:57 a.m. ET (open $24.00, high $24.30, low $23.74; Finnhub), recovering from early $23.74 dip and outperforming red SPY after Monday +3.85% close at $24.00. Carry-forward: Q3 2026 (Nov 3) EPS $0.34 (Zacks $0.33 vs $0.26 est.), revenue $357.191M; 2026 adjusted EBITDA guidance $770-780M.",
+    "sentiment": "positive",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Does SPY stabilize above $694.04 low or extend below Monday close into afternoon? 7,000 reclaim failed twice.",
+    "NVDA below $120 \u2014 any company comment on FT payment terms or China chip halt; AAPL/MSFT/GOOGL staying red.",
+    "Oracle holding +8% and Anthropic above Monday $131.18 high on unlock day; Jan 5/19 unlocks ahead.",
+    "January hike odds about 85%; $90B 6-week bill auction 11:30 a.m. ET; G20 Miami headlines.",
+    "Retail sales Wednesday, Micron earnings and Lutnick testimony Thursday, triple witching Friday.",
+    "USAC $24.17 outperforming; oil near $77, BTC near $45,800, gold near $3,729."
+  ],
+  "analysis": "What changed since the 7 a.m. PT brief: the fade completed. SPY went +0.20% at 9:54 a.m. ET to -0.45% ($694.27) by 10:57, below Monday's close \u2014 Monday's sell-the-bounce pattern repeated in full. Dispersion widened further: Oracle held +8.40% and Anthropic +4.50% to a new intraday high $131.84 on 303M-share unlock day, META +1.68%, while NVDA fell -2.13% to fresh lows ($119.76), AAPL -1.11%, and MSFT/GOOGL flipped red; Tesla halved its gain to +1.55%. Bowman testimony was supervision/capital only, offering no rates relief against about 85% January hike odds after hot core PPI (+0.4% m/m). Signal: AI demand/unlock absorption (Oracle cloud +80%, OCI +146%; ANT bought) vs AI financing/export risk concentrated in NVDA (China halt, single-source FT payment terms, Oracle FCF -$24.4B/RPO down) plus macro cap. Noise: 9:45 a.m. 8-of-11-sectors-green breadth did not survive the hour. USAC quiet and green, outperforming. No qualifying fresh HN/Reddit threads (HN results days old, no new Reddit signal); community_signals empty.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
