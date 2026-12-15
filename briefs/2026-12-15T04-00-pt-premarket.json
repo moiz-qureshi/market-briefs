@@ -1,0 +1,125 @@
+{
+  "brief_id": "2026-12-15T04-00-pt-premarket",
+  "generated_at_pt": "2026-12-15T04:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.6,
+    "sp500_futures_pct": 0.65,
+    "nasdaq100_futures_pct": 0.7,
+    "sp500_vs_record_pct": -10.67,
+    "vix": 23.69,
+    "vix_change": -0.92,
+    "treasury_10y_pct": 4.86,
+    "treasury_10y_change_bps": -0.8,
+    "sp500_advance_decline": "0.4:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Monday): S&P 500 -1.15% to 6,984.58, first close below 7,000 since Nov 20 and 10.67% below its October record; Nasdaq -1.18%, Dow -1.01%, SOX -3.07%. Breadth weak: 142 advancers vs 359 decliners in the S&P 500 (about 0.4:1), 9 of 11 sectors down, utilities +0.81% the main green sector. VIX closed Monday at 24.61, marked 23.69 early Tuesday (-0.92). 10Y 4.86% early Tuesday, -0.8 bps vs 4.868% in the prior brief. No sourced volume-vs-20d average.",
+    "wti_usd": 77.44,
+    "wti_day_pct": -0.1,
+    "gold_usd": 3731.3,
+    "gold_day_pct": 1.1,
+    "btc_usd": 43691.0,
+    "notes": "Tuesday premarket. Futures WSJ early print: S&P +0.65%, Nasdaq +0.7%, Dow +0.6% (CNBC 4:08 a.m. ET was +0.69%/+0.73%/+0.64%). WTI $77.44 -0.1%, gold futures $3,731.30 +1.1%, BTC $43,691 -5.6% in Asia trade (WSJ/LSEG). PPI 5:30 a.m. PT, retail sales Wednesday, Micron Thursday."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures rebound after Monday's reversal: S&P 500 futures +0.65%, Nasdaq +0.7%, Dow +0.6% early Tuesday (WSJ), after Monday's S&P 500 close -1.15% at 6,984.58, below 7,000 for the first time since Nov 20, Nasdaq -1.18% and Dow -1.01%. Asia fell anyway: Kospi -2.36% to 5,010.04, Nikkei -0.83%, Taiex -2.5%.",
+      "why_it_matters": "A bounce attempt off correction territory, but Asia's chip-led fall says the AI-financing worry that sank Monday is not cleared by one futures print.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle beat after Monday's close: fiscal Q2 revenue $22.1B, +38%, vs $21.32B expected; adjusted EPS $2.04 vs $1.89 expected; cloud revenue +80% to $14.3B, cloud infrastructure +146% to $10.0B; Q3 guidance 36-40% revenue growth, EPS $2.03-$2.11. Caveats: RPO fell to $638B from $664B despite $42B of new contracts, free cash flow was -$24.4B on about $30.8B capex, FY27 capex guide held at $90-95B, debt about $135B, management says fully funded through fiscal 2030. Shares +2.97% premarket at 4:16 a.m. ET, fading to +1.62% at 6:48 a.m. ET. Prior quarter Q1 FY27 EPS $1.92, revenue $19.345B.",
+      "why_it_matters": "Demand beat is real, cash burn and a shrinking backlog are why the stock is only modestly green — the AI-spending verdict is split, not settled.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/articles/oracle-earnings-stock-price-36439423"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "November PPI due today 5:30 a.m. PT / 8:30 a.m. ET: Dow Jones consensus -0.1% m/m and +6.0% y/y (other surveys -0.2% m/m, +5.8% y/y), core +0.2% m/m, vs October +0.3% m/m and +6.5% y/y, the fastest since Nov 2022. January Fed hike odds about 83% (LSEG) to 85% (CME FedWatch) after the Dec 9 hike to 4.00-4.25%.",
+      "why_it_matters": "The print lands before the open and directly reprices January hike odds — a hot core number pressures multiples, a soft one gives the futures bounce room.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://stockinvest.us/digest/digest-us-premarket-2026-12-15"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic lockup expires today: up to 303M shares (174M Class A + 129M Class N, about 2.2% of outstanding) eligible for sale from 6 a.m. ET, per prospectus/AP reporting. Stock closed Monday +1.29% at $123.21 after an intraday record, vs $83 IPO price; Nasdaq-100 addition effective Dec 21, next 303M tranche Jan 5.",
+      "why_it_matters": "First real insider-supply test for the AI IPO — absorption today is a sentiment tell for the whole AI complex, selling pressure would echo Monday's fade.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://stockinvest.us/digest/digest-us-premarket-2026-12-15"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "EU member states voted Tuesday to approve Tesla Assisted Driving EU-wide (Reuters/WSJ, confirmed by the European Commission; Netherlands to grant type approval, Commission decision in January, rollout after publication, €99/month subscription). TSLA +1.76% premarket at 6:54 a.m. ET after +3.84% Monday to $362.57. China FSD subscription listing still has no price or launch date on Tesla's China site and local staff said no notice received. Q3 EPS $0.48, revenue $28.046B.",
+      "why_it_matters": "EU approval is confirmed and expands the subscription market; the China leg remains single-source, unconfirmed — treat as fragile.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Microsoft 365 West Europe outage (MO1591835) is resolved: impact 11:05-16:00 UTC Monday, confirmed resolved 17:37 UTC, preliminary cause an Azure DNS network-level issue in West Europe (first described as Azure Front Door routing), rerouted to alternate infrastructure, post-incident report promised. MSFT fell -2.66% Monday to $428.19, +1.01% premarket at 6:53 a.m. ET. Q1 FY27 EPS $4.89, revenue $92.279B.",
+      "why_it_matters": "Resolution removes the live overhang, but two disruptions in under 24 hours keep reliability in the MSFT/cloud conversation until the post-incident report.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://windowsforum.com/news/microsoft-365-outage-resolved-west-europe-azure-network-issue-disrupted-multiple-services.456974/"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps green-leaning premarket at about 6:53 a.m. ET after Monday's split close: META +0.78% (Monday -4.10% to $659.14), GOOGL +0.56% (Monday -0.84%), AMZN +0.37% (Monday +0.35%), TSLA +1.76%, MSFT +1.01%, while AAPL -0.28% (Monday -1.77%) and NVDA -0.09% lag. Recent earnings: META Q3 EPS $7.40, revenue $64.601B; GOOGL Q3 EPS $2.67, revenue $127.577B; AMZN Q3 EPS $1.89, revenue $201.944B; AAPL Q4 FY26 EPS $2.10, revenue $114.477B.",
+      "why_it_matters": "Bounce leadership is broad except Apple/Nvidia — if those two stay red, index gains stay narrow like Monday's fade.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia closed Monday -3.07% at $123.62, its lowest close since May 2025, with SOX -3.07%; Asia chips followed Tuesday (SK Hynix about -3% to -5%, Samsung -2.2%, TSMC -2.44%). NVDA essentially flat premarket, -0.09% at 6:53 a.m. ET, despite Oracle's beat. Q3 FY27 EPS $2.68, revenue $115.844B; export-control pressure ahead of Lutnick's Thursday Senate Banking testimony carried forward.",
+      "why_it_matters": "The chip complex is not confirming Oracle's beat yet — NVDA/SOX stabilization is the tell for whether this bounce has legs.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://stockinvest.us/digest/digest-us-premarket-2026-12-15"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cloudflare signed a seven-year agreement worth more than $8.6B with an unnamed US AI company ($7.9B CPU compute infrastructure + over $750M cloud services, 8-K filed, about $2.3B incremental capex, 45% of capacity by end of Q2 2027), raised Q4/full-year revenue guidance; shares +5.60% premarket at 4:16 a.m. ET. Customer identity is unnamed in the filing and press release.",
+      "why_it_matters": "Another large AI-infrastructure commitment supports demand, but an unnamed counterparty and front-loaded capex echo the same financing questions hitting Oracle.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset stress markers: Bitcoin -5.6% to $43,691 in Asia trade, lowest since Dec 6; dollar index hit a 21-month high of 106.077 before easing to 105.958; gold futures +1.1% to $3,731.30; WTI -0.1% to $77.44, Brent -0.4% to $84.42; 10Y yield 4.86%, 2Y 4.723%.",
+      "why_it_matters": "Crypto and the dollar say risk appetite is still fragile even as equity futures bounce — a divergence to watch into PPI.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found overnight. Units closed Monday +3.85% at $24.00 (volume 381,573 vs 258,695 average) and were flat after hours, outperforming Monday's broad selloff with WTI near $77.44. Carry-forward: Q3 2026 revenue $357.2M, adjusted EBITDA $197.3M, 2026 adjusted EBITDA guidance narrowed to $770-780M.",
+    "sentiment": "positive",
+    "source": "https://www.marketbeat.com/stocks/TXSE/USAC/"
+  },
+  "watch_next": [
+    "November PPI 5:30 a.m. PT vs -0.1%/-0.2% m/m, +6.0%/+5.8% y/y and core +0.2% consensus; January hike odds 83-85%.",
+    "Whether futures (+0.65% S&P) hold after PPI and reclaim 7,000 in cash trade after Monday's 6,984.58 close; VIX 23.69 early.",
+    "Oracle follow-through after fading from +2.97% to +1.62% premarket; RPO $638B and -$24.4B FCF vs the revenue/EPS beat.",
+    "Anthropic absorption of up to 303M newly eligible shares today; Nasdaq-100 addition Dec 21.",
+    "NVDA/SOX stabilization after Monday's -3.07% and Asia chip losses; Lutnick testimony Thursday, Micron Thursday after close.",
+    "Tesla EU rollout timing after Commission publication; any China FSD pricing/launch confirmation.",
+    "USAC follow-through after Monday's +3.85% close at $24.00 on above-average volume; oil near $77."
+  ],
+  "analysis": "What changed since Monday's 9 a.m. PT brief: the midday fade became a full reversal — S&P closed -1.15% at 6,984.58 below 7,000, breadth collapsed to 142 vs 359, VIX closed 24.61, and only Tesla/Amazon among megacaps closed green. Overnight, Oracle delivered the demand beat the week needed (revenue $22.1B +38%, EPS $2.04, OCI +146%) but with the exact financing caveats driving the selloff: RPO down to $638B, FCF -$24.4B, capex guide held at $90-95B. Futures are bouncing +0.6-0.7% and most megacaps are green premarket, yet NVDA/AAPL lag, Asia chips fell hard, Bitcoin broke to $43,691 and the dollar hit a 21-month high — signal is a tentative repair attempt, not confirmation. Fresh confirmed positives: Tesla EU assisted-driving approval and Microsoft's outage resolution. Today's two dated tests are PPI at 5:30 a.m. PT (January hike odds already 83-85%, so a soft print helps more than a hot one hurts incrementally) and Anthropic's 303M-share unlock absorption. Cloudflare's $8.6B unnamed-customer deal reinforces AI demand and AI financing concentration at once. USAC quietly outperformed Monday (+3.85% to $24.00). Noise/unresolved: Tesla China FSD subscription pricing, Cloudflare customer identity, Iran/Kuwait claims carried from Monday. No qualifying fresh HN/Reddit threads found; community_signals empty.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
