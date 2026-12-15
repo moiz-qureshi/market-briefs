@@ -1,0 +1,116 @@
+{
+  "brief_id": "2026-12-15T09-00-pt-post-open",
+  "generated_at_pt": "2026-12-15T09:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.3,
+    "sp500_futures_pct": 0.5,
+    "nasdaq100_futures_pct": 0.7,
+    "sp500_vs_record_pct": -10.67,
+    "vix": 25.37,
+    "vix_change": 0.76,
+    "treasury_10y_pct": 4.859,
+    "treasury_10y_change_bps": -2.0,
+    "sp500_advance_decline": "1:1.3",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "By 11:53 a.m. ET (Finnhub) SPY $695.01, -0.35% (high $701.89, low $693.30; Monday close $697.43), stabilizing slightly off the 10:59 a.m. low (S&P 500 6,941.92, -0.6%; 6,958.62, -0.37% at 11:16 a.m., Yahoo via OptionsPilot) but still below Monday close. Dow -0.91% at 11:15 a.m. ET. Reuters at 10:07 a.m. ET: decliners outnumbered advancers 1.3-to-1 on NYSE and 1.2-to-1 on Nasdaq; healthcare -0.9%, financials -0.7%, banks (KBE/KRE) on track for 12th straight down day, defensive REITs/utilities leading (eOption). VIX 25.37 at 11:00 a.m. ET, +0.76 vs Monday close 24.61, after touching 22.82 at 8:30 a.m. PPI print and 25.57 by 10:15 a.m.; VIX9D 25.89 above VIX. 10Y 4.859% (eOption), about -2 bps vs prior brief 4.879%. No sourced volume-vs-20d average. Futures fields are post-PPI pre-open prints carried forward. S&P closed Monday 10.67% below its October record.",
+    "wti_usd": 76.53,
+    "wti_day_pct": -1.29,
+    "gold_usd": 3716.0,
+    "gold_day_pct": 0.71,
+    "btc_usd": 44818.0,
+    "notes": "Tuesday midday ET. WTI $76.53 (eOption, -$0.99) / $76.52 -1.29% and gold $3,716 +0.71%, BTC $44,818 -1.92% at 10:34 a.m. ET (Pulsa); BTC briefly as low as $43,641 (Yahoo via OptionsPilot). January Fed hike odds about 85% post-PPI. NY Fed Williams keynote 1:15 p.m. ET still ahead; Trump-Xi trade talks expected Tuesday at G20 Miami (Reuters); Micron Thursday."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Stabilizing off lows but still red midday: SPY $695.01, -0.35% at 11:53 a.m. ET (Finnhub), low $693.30 at 10:59 a.m., high $701.89 at open; S&P 500 7,025.14 high to 6,941.92 low, 6,958.62 (-0.37%) at 11:16 a.m. (Yahoo via OptionsPilot); Dow -0.91% at 11:15 a.m. ET. Monday S&P closed -1.15% at 6,984.58.",
+      "why_it_matters": "Second straight morning rally erased before lunch \u2014 bounce off low is stabilization, not a reclaim of 7,000 or Monday close.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22SPY%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "VIX round trip: 22.82 at 8:30 a.m. ET PPI print to 25.57 by 10:15 a.m., 25.37 at 11:00 a.m. ET above Monday's 24.61 close; VIX9D 25.89 above 30-day VIX (Yahoo via OptionsPilot). Decliners 1.3-to-1 NYSE at 10:07 a.m. (Reuters); banks on track for 12th straight down day (eOption).",
+      "why_it_matters": "Near-term protection bid rising as breadth deteriorates \u2014 fragility signal beyond index level.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://optionspilot.app/blog/stocks-reverse-early-gains-second-day-sp-500-7025-to-6942-dow-down-1-percent-vix-22-82-to-25-57-vix9d-above-vix-spy-0dte-690-695-puts-dec-18-straddle-2-percent-options-dec-15-2026"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle extended gains: $109.07, +10.62% at 11:53 a.m. ET (high $109.47; Finnhub), up from +8.40% at 10:57 a.m., after fiscal Q2 revenue $22.1B +38% vs $21.32B expected, adjusted EPS $2.04 vs $1.89, cloud +80% to $14.3B, OCI +146% to $10.0B, plus $42B in new contracts with Alphabet's Google and Meta (Reuters). Caveats: RPO $638B down from $664B (consensus $692B per eOption), FCF -$24.4B.",
+      "why_it_matters": "Demand plus new-contract headlines still being bought into a red tape \u2014 strongest AI-sentiment tailwind of the day.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ORCL%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic (ANT) $129.74, +5.30% at 11:53 a.m. ET (high $131.84; Finnhub) on first lockup-expiry day, up to 303M shares eligible, after Monday +1.29% to $123.21. Cloudflare +5.2% in morning trade on seven-year agreement worth more than $8.6B with an unnamed AI company and raised Q4 revenue forecast (Reuters).",
+      "why_it_matters": "Unlock absorbed and AI deal flow bid \u2014 constructive AI-risk tell contrasting NVDA and broad breadth.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ANT%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia bounced off low but stayed red: $121.72, -1.54% at 11:53 a.m. ET (low $119.76; Finnhub), below Monday's $123.62 close (-3.07%). Reuters: suspending shipments of several AI chips to China after export-control scrutiny. Carried: FT single-source Amazon up to 364 days / Meta 90 days payment terms unverified, no company comment. Q3 FY27 (Nov 17) EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "Name-specific export/financing overhang persists despite Oracle/Anthropic strength; FT terms single-source, unconfirmed \u2014 treat as fragile.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps at 11:53 a.m. ET (Finnhub): META +2.10% to $672.95, AMZN +0.53% to $254.63, GOOGL -0.20% to $266.05, MSFT -0.56% to $425.81, AAPL -0.86% to $329.82, NVDA -1.54%. Earnings: META Q3 EPS $7.40 rev $64.601B; MSFT Q1 FY27 EPS $4.89 rev $92.279B; AMZN Q3 EPS $1.89 rev $201.944B; GOOGL Q3 EPS $2.67 rev $127.577B; AAPL Q4 FY26 EPS $2.10 rev $114.477B.",
+      "why_it_matters": "META/AMZN/TSLA green, AAPL/MSFT/GOOGL/NVDA red \u2014 split leadership explains why index cannot reclaim Monday close.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla $369.41, +1.89% at 11:53 a.m. ET (high $379.02; Finnhub) after EU member states voted to approve Assisted Driving EU-wide (Reuters/Barron's, Commission confirmed qualified majority; January formal decision, 99 euros/month, Hardware 4+). Q3 EPS $0.48, revenue $28.046B, 1.74M active FSD subscriptions.",
+      "why_it_matters": "Confirmed EU subscription expansion keeps it green, though well off session high with tape; China leg remains unconfirmed.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22TSLA%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Macro cap unchanged: core PPI +0.4% m/m vs +0.2% expected, +4.9% y/y; headline -0.1% m/m, +5.7% y/y. January hike odds about 85% (Barron's/ActionForex). Bowman testimony was supervision/capital, not rates. J.P.Morgan and Jefferies lowered S&P 500 outlooks late Monday citing tighter financial conditions and AI investment uncertainty (Reuters, target levels omitted here). Williams 1:15 p.m. ET ahead.",
+      "why_it_matters": "Hot core pipeline inflation plus cautious bank outlooks keep tightening priced in, capping bounces.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/articles/ppi-report-wholesale-inflation-november-a465ef50"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset midday: 10Y 4.859%, gold about $3,716 +0.71%, WTI about $76.53, BTC $44,818 -1.92% at 10:34 a.m. ET after intraday low $43,641 (Pulsa/Yahoo).",
+      "why_it_matters": "Gold bid, oil and crypto heavy, yields near 4.86% \u2014 risk appetite selective, not broad.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.pulsafi.com/market-today"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found. $23.98, -0.08% at 11:52 a.m. ET (open $24.00, high $24.30, low $23.74; Finnhub), giving back late-morning +0.71% and roughly in line with red SPY after Monday +3.85% close at $24.00. Carry-forward: Q3 2026 (Nov 3) EPS $0.34, revenue $357.191M; 2026 adjusted EBITDA guidance $770-780M.",
+    "sentiment": "neutral",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Williams keynote 1:15 p.m. ET \u2014 any pushback on about 85% January hike odds after hot core PPI.",
+    "Does SPY reclaim Monday $697.43 close / 7,000 into close, or lose $693.30 low? VIX above Monday 24.61, VIX9D above VIX.",
+    "Oracle holding double-digit gain and Anthropic unlock absorption into close; NVDA above/below $120.",
+    "Trump-Xi trade talks Tuesday at G20 Miami; banks' 12th straight down day.",
+    "Retail sales Wednesday, Micron earnings and BoE/ECB Thursday, triple witching Friday.",
+    "USAC near $24 flat; oil near $76.53, BTC near $44,818, gold near $3,716."
+  ],
+  "analysis": "What changed since the 8 a.m. PT brief: SPY stabilized modestly off the 10:59 a.m. ET low ($693.30 to $695.01, -0.35%) but remains below Monday's close, while internals worsened \u2014 VIX 25.37 at 11 a.m. ET (from 22.82 at PPI, above Monday 24.61), VIX9D above VIX, decliners 1.3-to-1 on NYSE, banks toward a 12th straight down day, Dow -0.91% late morning. Dispersion intensified: Oracle extended to +10.62% on beat plus $42B Google/Meta contracts, Anthropic +5.30% absorbing 303M-share unlock, Cloudflare bid on $8.6B AI deal, META +2.10%, TSLA +1.89% on confirmed EU vote; NVDA bounced off $119.76 but stayed -1.54% on China shipment halt (FT payment terms single-source, unconfirmed), AAPL/MSFT/GOOGL red. Signal: AI demand/contract headlines are bought name-by-name, but macro (core PPI +0.4% m/m, about 85% January hike odds, Bowman no rates relief, bank target cuts) and breadth/VIX say broad risk appetite has not returned. Noise: pre-open futures and early 8-of-11-green breadth. USAC flat near $24, no fresh news. No qualifying fresh HN/Reddit threads (HN result 41 days old, Reddit search no results); community_signals empty.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
