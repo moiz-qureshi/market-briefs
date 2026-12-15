@@ -1,0 +1,109 @@
+{
+  "brief_id": "2026-12-15T07-00-pt-post-open",
+  "generated_at_pt": "2026-12-15T07:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.3,
+    "sp500_futures_pct": 0.5,
+    "nasdaq100_futures_pct": 0.7,
+    "sp500_vs_record_pct": -10.67,
+    "vix": 23.58,
+    "vix_change": -1.03,
+    "treasury_10y_pct": 4.879,
+    "treasury_10y_change_bps": 0.5,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "First 30 min: Barron's at the open had S&P 500 +0.5%, Nasdaq Composite +0.8%, Dow +0.2% (+94 pts). By 9:54 a.m. ET Finnhub SPY had faded to $698.83, +0.20% (open $701.15, high $701.89, low $698.36; Monday close $697.43) \u2014 most of the opening gain given back, echoing Monday's reversal pattern. No sourced advance/decline, sector breadth, or volume-vs-20d average for the first 30 minutes. VIX 23.58 and 10Y 4.879% are the 6 a.m. PT pre-open prints carried forward (VIX -1.03 vs Monday close 24.61; 10Y +0.5 bp vs prior brief). Futures fields are the post-PPI pre-open prints. S&P closed Monday 10.67% below its October record.",
+    "wti_usd": 77.17,
+    "wti_day_pct": -0.45,
+    "gold_usd": 3728.8,
+    "gold_day_pct": 1.06,
+    "btc_usd": 45843.79,
+    "notes": "Tuesday post-open. WTI $77.17 -0.45%, gold $3,728.80 +1.06%, BTC $45,843.79 +0.32% overnight are pre-open prints (options-recap, ~7:39-7:49 a.m. ET). January Fed hike odds rose to 85% post-PPI (Barron's), from about 83% Monday. G20 summit continues in Miami; Micron reports Thursday."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Opening bounce fading in first 30 minutes: Barron's had S&P 500 +0.5%, Nasdaq +0.8%, Dow +0.2% at the open, but SPY slipped from $701.15 open / $701.89 high to $698.83 (+0.20%) by 9:54 a.m. ET (Finnhub), barely above Monday's $697.43 close after S&P closed Monday -1.15% at 6,984.58 below 7,000.",
+      "why_it_matters": "Fade rhymes with Monday's morning-gain reversal \u2014 reclaim of 7,000 is not holding in early cash trade.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/livecoverage/stock-market-news-today-121526/card/the-stock-market-needs-good-news-as-fed-fears-loom-large-PZImk5dROpOO2Yvmd3GF"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "January Fed hike odds ticked up to 85% after November PPI, from roughly 83% the day prior (Barron's). Carried PPI detail: headline -0.1% m/m, core +0.4% m/m vs +0.2% expected; Empire State prices paid 58.0.",
+      "why_it_matters": "Hot core keeps tightening priced in \u2014 a headwind capping how far the bounce can run.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/livecoverage/stock-market-news-today-121526/card/the-stock-market-needs-good-news-as-fed-fears-loom-large-PZImk5dROpOO2Yvmd3GF"
+    },
+    {
+      "ticker": "ORCL",
+      "headline": "Oracle surged +7.27% to $105.77 by 9:54 a.m. ET (open $103.03, high $109.42, low $101.58; Finnhub), extending premarket +5.5%, after fiscal Q2 revenue $22.1B +38% vs $21.32B expected, adjusted EPS $2.04 vs $1.89, cloud +80% to $14.3B, OCI +146% to $10.0B. Caveats carried: RPO $638B down from $664B, FCF -$24.4B, FY27 capex guide $90-95B held.",
+      "why_it_matters": "Cash market is buying the demand beat over cash-burn worries \u2014 clearest AI-sentiment tailwind at the open, though off its high.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ORCL%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia fell -0.77% to $122.67 by 9:54 a.m. ET (open $123.14, low $122.02; Finnhub), below Monday's $123.62 close (-3.07%, near lowest in over a year) despite Oracle's beat. Carried: Reuters reported Nvidia halted deliveries of several China-compliant AI chips; FT single-source Amazon up to 364 days / Meta 90 days payment terms remain unverified, no company comment. Q3 FY27 EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "NVDA red while Oracle rips shows export/financing questions are name-specific, not just sector beta; FT terms single-source, unconfirmed \u2014 treat as fragile.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla +3.87% to $376.60 by 9:54 a.m. ET (high $379.02; Finnhub) after Monday +3.84% to $362.57, following EU member states voting to approve Assisted Driving EU-wide (Reuters/WSJ, Commission confirmed; January decision, 99 euros/month). Q3 EPS $0.48, revenue $28.046B. China FSD subscription still unconfirmed.",
+      "why_it_matters": "Second straight strong session on confirmed EU expansion \u2014 megacap leadership alongside Oracle; China leg single-source, unconfirmed.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22TSLA%22"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps at 9:54 a.m. ET (Finnhub): META +1.65% to $670.00 (Monday -4.10%), MSFT +1.07% to $432.79 (Monday -2.66%), AMZN +1.01% to $255.83, GOOGL +0.49% to $267.90, AAPL -0.39% to $331.38 (Monday -1.77%), NVDA -0.77%. Earnings: META Q3 EPS $7.40 revenue $64.601B; MSFT Q1 FY27 EPS $4.89 revenue $92.279B; AMZN Q3 EPS $1.89 revenue $201.944B; GOOGL Q3 EPS $2.67 revenue $127.577B; AAPL Q4 FY26 EPS $2.10 revenue $114.477B.",
+      "why_it_matters": "Bounce breadth is real in META/MSFT/AMZN but AAPL and NVDA red leave index leadership narrow \u2014 consistent with SPY fading.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic (ANT) +3.15% to $127.09 by 9:54 a.m. ET (open $125.81, high $130.85, low $123.31; Finnhub) on first lockup-expiry day, up to 303M shares eligible from 6 a.m. ET, after Monday +1.29% to $123.21 (48% above $83 IPO price). Nasdaq-100 addition Dec 21.",
+      "why_it_matters": "Unlock being absorbed and bought in cash trade is a constructive AI-risk tell, contrasting NVDA weakness.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22ANT%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset pre-open prints carried: WTI $77.17 -0.45%, gold $3,728.80 +1.06%, BTC $45,843.79 +0.32% overnight after dipping below $44,000; VIX 23.58 pre-open vs Monday close 24.61; 10Y 4.879%.",
+      "why_it_matters": "Gold bid and still-heavy crypto/yields say risk appetite remains equity-selective, not broad.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://options-recap.vercel.app/brief/2026-12-15"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found. Early print $23.74, -1.08% at 9:36 a.m. ET on thin trade (open $24.00; Finnhub) after Monday +3.85% close at $24.00 outperforming the selloff. Carry-forward: Q3 2026 (Nov 3) EPS $0.34, revenue $357.191M; 2026 adjusted EBITDA guidance $770-780M carried from prior briefs.",
+    "sentiment": "neutral",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Does SPY/S&P hold above Monday's close and reclaim 7,000, or repeat Monday's midday reversal? SPY already faded +0.53% open to +0.20% by 9:54 a.m. ET.",
+    "Oracle holding gains off $109.42 high; NVDA/AAPL staying red vs META/MSFT/TSLA strength.",
+    "Anthropic absorption through the session after +3.15% early on 303M-share unlock.",
+    "January hike odds at 85% post-PPI; Bowman Senate appearance today; G20 Miami headlines.",
+    "Any company comment on FT Nvidia-Amazon 364-day / Meta 90-day payment terms; China chip-halt follow-up.",
+    "Retail sales Wednesday, Micron earnings and Lutnick testimony Thursday, triple witching Friday.",
+    "USAC after Monday +3.85% to $24.00, early $23.74; oil near $77, BTC near $45,800."
+  ],
+  "analysis": "What changed since the 6 a.m. PT premarket brief: the cash open confirmed the futures bounce (S&P +0.5%, Nasdaq +0.8% per Barron's) and then faded within 30 minutes \u2014 SPY $701.89 high to $698.83 (+0.20%) by 9:54 a.m. ET, the same sell-the-bounce pattern as Monday. Single-name dispersion widened: Oracle extended to +7.27% (off a $109.42 high) and Anthropic rose +3.15% on unlock day, Tesla +3.87%, META/MSFT/AMZN up about 1-1.7%, while NVDA slipped -0.77% to a fresh low area and AAPL stayed red. January hike odds rose to 85% post-PPI, so macro is a cap, not a catalyst. Signal: AI demand (Oracle cloud +80%, OCI +146%) and unlock absorption are being bought; AI financing/export risk (Oracle FCF -$24.4B, RPO down to $638B, Nvidia China halt, single-source FT payment terms) is concentrated in NVDA rather than lifting all boats. Noise: headline index green at the bell overstated breadth \u2014 no sourced advance/decline yet, and two of the biggest weights are red. USAC quiet, early downtick on thin trade after Monday outperformance. No qualifying fresh HN/Reddit threads found (HN results were days old; Reddit search empty); community_signals empty.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
