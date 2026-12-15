@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-15T06-00-pt-premarket",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "avoid",
+    "confidence": "medium",
+    "reasoning": "The brief's premarket bounce is concentrated in Oracle and a handful of megacaps, while externally confirmed November core PPI accelerated and the Federal Reserve has just raised the policy range to 4.00%-4.25%, leaving the valuation-sensitive AI complex exposed to higher-for-longer rates. Oracle's externally confirmed Q2 cloud strength validates AI demand, but its negative free cash flow and the brief's unresolved Nvidia export and financing issues make a broad risk-on entry unattractive until cash-session breadth and the 7,000 S&P level hold.",
+    "catalyst": "A durable post-PPI breadth expansion led by Oracle and broader semis could reverse the defensive stance.",
+    "risk": "Cooling inflation or a rapid fall in yields could make avoiding equities too cautious.",
+    "generated_at_pt": "2026-12-15T06:16:54-08:00"
+  }
+}
