@@ -1,0 +1,34 @@
+{
+  "brief_id": "2026-12-15T09-00-pt-post-open",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-15T13:30:59-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "SPY",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show SPY below both Monday's close and 7,000 after another failed morning rebound, with declining breadth and VIX above its prior close. The externally confirmed December 9 Fed move to a 4.00%-4.25% target range reinforces the restrictive-rate backdrop, so a broad long entry lacks confirmation.",
+      "catalyst": "Reclaiming $697.43 and 7,000 with falling VIX and improving breadth would weaken this defensive view.",
+      "risk": "A sharp dovish repricing or a late-session breadth reversal could quickly make avoiding broad equities too cautious."
+    },
+    {
+      "action": "watch",
+      "symbol": "ORCL",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic price action shows ORCL holding a double-digit gain in a weak tape, a meaningful relative-strength signal. Oracle independently reported Q2 FY27 revenue of $22.1 billion, cloud revenue growth of 80%, and $42 billion of new infrastructure contracts, but negative $24.4 billion quarterly free cash flow and the larger capex program argue for confirmation before buying.",
+      "catalyst": "Holding the post-results gain through a weak broad market and further evidence that cloud demand converts to cash flow could support an add.",
+      "risk": "A reversal in the earnings rally, persistent cash burn, or a broad risk-off move would invalidate the relative-strength setup."
+    },
+    {
+      "action": "avoid",
+      "symbol": "NVDA",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show NVDA still below Monday's close and lagging even as Oracle and other AI-linked names advance, indicating a company-specific overhang rather than simple sector weakness. The cited China-shipment issue remains a risk, while unconfirmed payment-term reporting should not be treated as a trade catalyst.",
+      "catalyst": "A company clarification on China shipments and a sustained recovery above the $123.62 Monday close could improve the setup.",
+      "risk": "A rapid resolution of export concerns or renewed AI-sector momentum could produce a sharp catch-up rally."
+    }
+  ]
+}
