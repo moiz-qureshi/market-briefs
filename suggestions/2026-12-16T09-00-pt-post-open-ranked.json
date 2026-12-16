@@ -1,0 +1,34 @@
+{
+  "brief_id": "2026-12-16T09-00-pt-post-open",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-16T10:34:52-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "SPY",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show SPY near its session high after a dip-buying rebound, but leadership remains concentrated in chips and META while the Dow, software, and several megacaps lag. The Federal Reserve's December 16 G.17 release independently confirmed November industrial production fell 0.1% and manufacturing output fell 0.2%, so elevated yields and weak breadth do not support chasing a broad-equity move.",
+      "catalyst": "Sustained trading above the session high with broad participation and easing yields would weaken this defensive view.",
+      "risk": "A rapid broadening beyond chips or unexpectedly dovish policy repricing could make avoiding SPY too cautious."
+    },
+    {
+      "action": "avoid",
+      "symbol": "NVDA",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show NVDA fading toward flat and materially lagging a more-than-4% SOXX advance, while the reported China chip-cooperation catalyst remains single-source and unconfirmed. Nvidia's reported fiscal Q3 revenue of $115.8 billion validates demand and its $130.0 billion Q4 outlook excludes China data-center compute revenue, but the relative weakness and policy uncertainty argue against a fresh entry.",
+      "catalyst": "An official policy clarification and sustained recovery above the intraday high could restore a constructive setup.",
+      "risk": "Confirmation of export-policy relief or a renewed semiconductor momentum surge could produce a sharp catch-up move."
+    },
+    {
+      "action": "watch",
+      "symbol": "USAC",
+      "position": "shares",
+      "confidence": "low",
+      "reasoning": "Synthetic brief data show USAC modestly higher as WTI rises after an EIA crude draw, providing a near-term supportive read-through without fresh company-specific news. The setup is only a watch because the stock faded from its intraday high and gasoline and distillate builds, along with the weak macro backdrop, limit confidence in a durable energy move.",
+      "catalyst": "Continued WTI strength with USAC holding above its intraday high could establish relative strength.",
+      "risk": "A reversal in oil or renewed broad-market risk aversion would remove the only near-term support."
+    }
+  ]
+}
