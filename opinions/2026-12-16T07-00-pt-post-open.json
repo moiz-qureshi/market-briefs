@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-16T07-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's early chip-led bounce was narrow and fading, while the reported China chip-sales account remains unconfirmed; those intraday observations are synthetic brief context rather than independently verified facts. Externally confirmed November industrial production fell 0.1% and manufacturing output fell 0.2%, which offsets the brief's firmer retail-control-group signal and supports waiting for broader breadth and rate confirmation. Nvidia's strong reported Q3 revenue backdrop does not by itself resolve the export-policy and valuation sensitivity highlighted in the brief.",
+    "catalyst": "A confirmed policy readout or a broadening semiconductor-led rally with lower yields could improve the setup.",
+    "risk": "Persistent high yields, weak breadth, or renewed export restrictions could invalidate a constructive read-through.",
+    "generated_at_pt": "2026-12-16T07:18:23-08:00"
+  }
+}
