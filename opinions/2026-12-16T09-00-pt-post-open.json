@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-16T09-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's tape is a narrow semiconductor-and-infrastructure rebound rather than a broad risk-on confirmation: Nvidia lagged its chip peers and several megacaps plus software remained weak. Externally, Nvidia's $115.8 billion Q3 revenue and Jabil's raised FY27 outlook validate AI supply-chain demand, but November industrial production fell 0.1% and elevated rates keep valuation and breadth risk high.",
+    "catalyst": "A sustained broadening beyond chips, backed by Jabil's outlook and Nvidia demand, could turn the rebound into a durable risk-on move.",
+    "risk": "Higher yields, weak macro data, or failure to confirm the reported China chip-cooperation story could unwind the narrow AI-led rally.",
+    "generated_at_pt": "2026-12-16T09:17:29-08:00"
+  }
+}
