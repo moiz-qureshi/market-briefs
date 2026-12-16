@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-16T06-00-pt-premarket",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's premarket price moves and single-source China chip-sales account are synthetic or unconfirmed context, while Nvidia's reported $115.8 billion Q3 revenue and $130 billion Q4 outlook, plus Jabil's raised FY27 outlook, substantiate continuing AI-demand strength. Offsetting that support, the Federal Reserve has just lifted its target range to 4.00%-4.25% and says inflation remains elevated, so the 4.87% 10-year yield and narrow, chip-led rebound leave the risk/reward insufficiently clear for a directional call.",
+    "catalyst": "A confirmed U.S. policy readout on China chip sales or broad follow-through after the open could validate the AI-led rebound.",
+    "risk": "Higher yields, a weaker-than-expected PMI, or adverse export/regulatory news could quickly reverse the semiconductor-led move.",
+    "generated_at_pt": "2026-12-16T06:12:19-08:00"
+  }
+}
