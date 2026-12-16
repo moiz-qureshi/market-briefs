@@ -1,0 +1,100 @@
+{
+  "brief_id": "2026-12-16T07-00-pt-post-open",
+  "generated_at_pt": "2026-12-16T07:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": -0.2,
+    "sp500_futures_pct": 0.57,
+    "nasdaq100_futures_pct": 1.39,
+    "sp500_vs_record_pct": null,
+    "vix": 24.38,
+    "vix_change": -1.02,
+    "treasury_10y_pct": 4.87,
+    "treasury_10y_change_bps": 0.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "First 30 min: at the open Dow -0.19%, S&P 500 +0.51%, Nasdaq +0.80% (BlockBeats via sleeplessnode, 9:31 a.m. ET); NVDA +2.65%, META +0.77%, TSLA +0.27% vs AAPL -0.70%, AMZN -1.47%, MSFT/GOOGL -0.22%. By 9:54 a.m. ET Finnhub SPY faded to $689.30, +0.11% (open $691.90, high $692.39, low $688.49; Tue close $688.57) — most of the opening gain given back. Only NVDA/META of covered megacaps still green. No sourced S&P advance/decline ratio, sector breadth, or volume-vs-20d average for first 30 min. VIX 24.38 (-4.02%, ~9:05 a.m. ET) vs 25.40 Tue close; 10Y 4.87% unchanged vs prior brief, +3bp vs Tue close. Futures fields are pre-open prints.",
+    "wti_usd": 78.05,
+    "wti_day_pct": 2.59,
+    "gold_usd": 3664.0,
+    "gold_day_pct": -1.99,
+    "btc_usd": 43704.0,
+    "notes": "Wed 7am PT post-open. Nov retail sales flat 0.0%, control group +0.7% vs 0.4% forecast; Jan hike odds ~82% (CME via RubeFinance). Nov industrial production -0.1%, manufacturing -0.2% (9:15 a.m. ET). Flash PMIs 9:45 a.m. ET, Bowman speaks today. Micron/BoE/ECB Thu, triple witching Fri. Cross-asset ~9:05 a.m. ET (theclosingprint)."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Mixed open fades: Dow -0.19%, S&P +0.51%, Nasdaq +0.80% at open (BlockBeats 9:31 a.m. ET); by 9:54 a.m. ET SPY +0.11% to $689.30 from $691.90 open (Finnhub), vs Tue S&P -1.30% to 6,893.46, Dow -1.62%, Nasdaq -0.87%.",
+      "why_it_matters": "Opening relief is not holding broadly — same fade pattern as recent sessions, breadth still unconfirmed.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://sleeplessnode.uk/en-GB/news/bb-383238"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Nov retail sales flat 0.0% m/m, $748.7B, in line; Oct revised +0.3%; gasoline -5.3%, ex-gas +0.5%, control group +0.7% vs 0.4% forecast (Reuters/Census). Jan hike odds ~82% (CME via RubeFinance); Fed funds futures little moved post-print.",
+      "why_it_matters": "Firm core keeps January hike priced — rates cap remains even though headline looked soft.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Nov industrial production -0.1% m/m (est +0.1%), manufacturing -0.2% vs +0.1% forecast, utilities -2.2%, mining +2.1%; capacity utilization 76.7% (Fed G.17, 9:15 a.m. ET; Bloomberg/RTTNews).",
+      "why_it_matters": "Soft factory print offsets firm retail core — mixed growth signal, unlikely alone to shift Fed path.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.myfxbook.id/en/news/us-industrial-production-unexpectedly-edges-slightly-lower-in-november/57745"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia +2.05% to $121.66 at 9:54 a.m. ET (Finnhub; open $121.57, high $123.83) after Tue -3.56% to $119.22; +2.65% at open. Chip rebound: Intel/Micron higher early (Reuters). Trump-Xi chip-sales account still Chinese readout only, no US confirmation in sources checked. Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17).",
+      "why_it_matters": "Trump-Xi account is single-source, unconfirmed — treat as fragile; fade from $123.83 high shows buyers not chasing.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "META",
+      "headline": "Meta +1.06% to $664.71 at 9:54 a.m. ET (Finnhub; open $668.90, high $676.50) after Tue -0.22% to $657.72. Q3 EPS $7.40, revenue $64.601B (Oct 21).",
+      "why_it_matters": "Only other covered megacap holding green, but also off its high — support is narrow.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "AMZN",
+      "headline": "Other megacaps red by 9:54 a.m. ET (Finnhub), reversing premarket green: AMZN -1.34% $247.52, AAPL -0.83% $324.97, TSLA -0.76% $363.41 (premarket +1.41%), GOOGL -0.45% $261.39, MSFT -0.44% $420.42. Earnings: AMZN Q3 EPS $1.89 rev $201.944B; AAPL Q4 EPS $2.10 rev $114.477B; TSLA Q3 EPS $0.48 rev $28.046B; GOOGL Q3 EPS $2.67 rev $127.577B; MSFT Q1 FY27 EPS $4.89 rev $92.279B.",
+      "why_it_matters": "Five of seven covered names red in first 30 min — bounce is chip/META only, not a broad megacap turn.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22AMZN%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset ~9:05 a.m. ET (theclosingprint): WTI $78.05 +2.59%, gold $3,664 -1.99%, BTC $43,704 -1.21%, VIX 24.38 -4.02%, 10Y 4.87%.",
+      "why_it_matters": "Oil helps energy, but gold/BTC down and yields at 4.87% say macro pressure persists.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.theclosingprint.net/2026/12/pre-market-summary-2026-12-16/"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 16. $24.03 +0.38% at 9:54 a.m. ET (Finnhub; Tue close $23.94). Carry-forward: Q3 2026 EPS $0.33 (Zacks) / $0.34 (Finnhub), revenue $357.2M; 2026 adj. EBITDA guidance $770-780M. WTI $78.05 +2.59% is near-term read-through.",
+    "sentiment": "neutral",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Does SPY hold above Tue close $688.57 after fading to $689.30; VIX from 24.38.",
+    "Flash PMIs 9:45 a.m. ET and Bowman remarks; 10Y at 4.87%, Jan hike odds ~82%.",
+    "Any White House readout on Trump-Xi chip account; Lutnick Senate Banking Thu 10 a.m. ET.",
+    "NVDA hold above $121 vs $123.83 early high; META vs $676.50 high; AAPL/AMZN/TSLA follow-through.",
+    "Micron/BoE/ECB Thu, triple witching Fri.",
+    "USAC near $24.03 with WTI $78.05; BTC $43,704."
+  ],
+  "analysis": "What changed vs 6am PT brief: the chip-led futures bounce (+1.39% Nasdaq-100) opened mixed (Nasdaq +0.80%, Dow -0.19%) and faded within 30 minutes — SPY +0.51% at open to +0.11% by 9:54 a.m. ET, with AAPL/AMZN/TSLA/MSFT/GOOGL all red and only NVDA (+2.05%, off $123.83 high) and META (+1.06%, off high) green. Macro split: retail control group +0.7% beat 0.4% keeping Jan hike ~82% priced, while industrial production -0.1%/manufacturing -0.2% missed — firm consumer, soft factories. Signal: narrow, fading relief against 10Y 4.87% is not a broad turn; noise/fragile: Trump-Xi chip pledge remains single-source Chinese readout with no US confirmation, against China shipment halt and Huang scrutiny. Earnings backdrops (NVDA EPS $2.68/rev $115.8B etc.) are not driving price; rates/export/legal overhang is. No qualifying fresh HN/Reddit threads (Reddit search empty); community_signals empty. USAC quiet, slightly green with oil.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
