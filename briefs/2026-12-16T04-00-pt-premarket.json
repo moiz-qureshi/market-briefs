@@ -1,0 +1,100 @@
+{
+  "brief_id": "2026-12-16T04-00-pt-premarket",
+  "generated_at_pt": "2026-12-16T04:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.15,
+    "sp500_futures_pct": 0.55,
+    "nasdaq100_futures_pct": 0.96,
+    "sp500_vs_record_pct": null,
+    "vix": 25.4,
+    "vix_change": 0.79,
+    "treasury_10y_pct": 4.838,
+    "treasury_10y_change_bps": -2.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Tue Dec 15): S&P 500 -1.30% to 6,893.46, Dow -1.62% to 47,713.51 (5th straight decline, down YTD), Nasdaq Composite -0.87% to 23,106.43; Nasdaq-100 -0.86% with about 70% of members down (orderflowfutures). VIX closed 25.40, +3.21% / +0.79 vs Monday 24.61. No sourced S&P advance/decline ratio or volume-vs-20d average for Tuesday close. Futures at 5:20 a.m. ET Wed (Reuters): Dow +0.15%, S&P +0.55%, Nasdaq-100 +0.96%; later prints firmer (WSJ: Nasdaq +1.1%, S&P +0.7%, Dow +0.4%). 10Y 4.838% flat (WSJ/Tradeweb), about -2 bps vs prior brief 4.859%.",
+    "wti_usd": 76.57,
+    "wti_day_pct": 0.6,
+    "gold_usd": 3738.0,
+    "gold_day_pct": null,
+    "btc_usd": 44785.0,
+    "notes": "Wed premarket. WTI $76.57 +0.6%, BTC $44,785 -0.9% (WSJ); gold about $3,738 (PreMarket Daily, Feb futures; spot prints lower elsewhere, day % not sourced consistently). Retail sales Nov due 8:30 a.m. ET, consensus 0.0% m/m, control group +0.4%. Bowman speaks later today; Williams Tue hawkish. Jan hike odds about 81-85% in previews. Micron Thu, BoE/ECB Thu, triple witching Fri."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures rebound after Tuesday rout: at 5:20 a.m. ET Dow E-minis +0.15%, S&P 500 +0.55%, Nasdaq-100 +0.96% (Reuters); WSJ later Nasdaq +1.1%, S&P +0.7%, Dow +0.4%. Tuesday S&P -1.30% to 6,893.46, Dow -1.62% to 47,713.51, Nasdaq Composite -0.87%.",
+      "why_it_matters": "Partial retracement only — futures recover roughly half Tuesday's S&P loss, so open still below Monday close unless buying extends.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia +1.6% premarket (Reuters 5:20 a.m. ET) as chips bounce (Intel +2.5%, Micron +3.1%); a separate PreMarket Daily print claimed NVDA +5.9% on reported Nscale financial-guarantee talks — not corroborated by Reuters print. Tuesday NVDA -3.5%/-3.56% to about $119.22, >50% below October record, after suspending several China AI chip shipments. Huang admitted multiple affairs with foreign nationals in classified hearing, two sources told Reuters. Q3 FY27 EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "Chip bounce is the futures engine, but Nscale guarantee story is single-source, unconfirmed — treat as fragile; export/governance overhang remains.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://premarketdaily.com/2026/12/16/nvidia-rebounds-6-premarket-as-nscale-deal-talks-offset-chip-ban-fears/"
+    },
+    {
+      "ticker": "META",
+      "headline": "Meta +1.4% premarket (Reuters) despite France competition authority fining Meta €275M ($295.5M) Dec 15 over ad-verifier access (Dow Jones/Morningstar), appeal possible; Michigan AG suit over scam ads also reported. Q3 EPS $7.40, revenue $64.601B.",
+      "why_it_matters": "Fine is small vs earnings scale and premarket is green — regulatory headline not driving price this morning, but adds to access-rule scrutiny.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.morningstar.com/news/dow-jones/202612153804/meta-fined-nearly-300-million-in-france-over-online-ad-practices"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Microsoft +0.6% premarket (Reuters). Tuesday closes (Kilambi): MSFT $422.28 -1.39%, AAPL $327.68 -1.48%, GOOGL $262.57 -1.51%, AMZN $250.87 -0.94%, META $657.72 -0.2%, TSLA $366.18 +1.03%. Earnings: MSFT Q1 FY27 EPS $4.89 rev $92.279B; AAPL Q4 FY26 EPS $2.10 rev $114.477B; GOOGL Q3 EPS $2.67 rev $127.577B; AMZN Q3 EPS $1.89 rev $201.944B; TSLA Q3 EPS $0.48 rev $28.046B.",
+      "why_it_matters": "Megacap bounce is selective (META/MSFT/NVDA green premarket) after broad Tuesday losses — breadth into open decides if rebound holds.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+    },
+    {
+      "ticker": "TSLA",
+      "headline": "Tesla held up Tuesday +1.0%/+1.03% to about $366 after EU member states approved Assisted Driving EU-wide (Reuters/Barron's prior brief; formal Jan decision, 99 euros/month, Hardware 4+). No fresh premarket TSLA print sourced this morning.",
+      "why_it_matters": "Confirmed EU subscription expansion remains relative-strength support; no new catalyst overnight.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://chartdetectorai.com/en/markets/stocks"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Macro today: Nov retail sales 8:30 a.m. ET consensus 0.0% m/m vs +0.2% Oct, ex-autos -0.1%, control group +0.4% vs +0.6% (Econoday/investingLive). Flash PMIs after open (mfg exp. 54.0, services 54.4-54.5). Bowman speaks 9:00 a.m. ET; Williams Tue suggested less gradual tightening, Goldman moved up final-hike call (Reuters). Core PPI Tue +0.4% m/m kept Jan hike odds about 81-85%.",
+      "why_it_matters": "Control-group surprise either way can reprice January hike odds and erase or extend futures bounce before open.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://investinglive.com/news/what-are-the-main-events-for-today-108/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset: 10Y 4.838% flat, 2Y 4.683% (WSJ/Tradeweb); WTI $76.57 +0.6% off lows, BTC $44,785 -0.9% below $45k, gold about $3,738 futures but spot prints lower; VIX Tuesday close 25.40.",
+      "why_it_matters": "Yields steady helps bounce, but VIX 25.40 and BTC/gold tone say risk appetite is tentative, not healed.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found. Closed Tue Dec 15 at $23.94, -0.25% (stage2stocks), near Monday $24.00 close despite oil near August lows. Carry-forward: Q3 2026 revenue $357.2M, EPS about $0.33-0.34, adj. EBITDA $197.3M; 2026 adj. EBITDA guidance narrowed to $770-780M (Zacks Dec 3).",
+    "sentiment": "neutral",
+    "source": "https://www.zacks.com/stock/news/3039564/why-is-usa-compression-usac-up-05-since-last-earnings-report"
+  },
+  "watch_next": [
+    "Retail sales 8:30 a.m. ET: headline exp. 0.0%, control group +0.4% — hot print risks Jan hike repricing.",
+    "Bowman 9:00 a.m. ET and flash PMIs after open; any echo of Williams hawkishness.",
+    "NVDA premarket hold: Reuters +1.6% vs uncorroborated +5.9% Nscale print; chips/Micron +3.1% into Thu earnings.",
+    "S&P futures hold above 7,000 area vs Tuesday 6,893 close; VIX from 25.40 close.",
+    "META shrugging off €275M France fine; TSLA EU approval follow-through.",
+    "USAC near $23.94; WTI $76.57, BTC $44,785, 10Y 4.838%."
+  ],
+  "analysis": "What changed vs Tuesday 9 a.m. PT brief: Tuesday afternoon selling deepened — S&P closed -1.30% at 6,893.46, Dow -1.62% (5th down day, negative YTD), VIX closed 25.40, NVDA -3.5% to yearly low >50% below October record on China shipment halt, despite Oracle/Anthropic morning strength. Overnight futures rebound (Reuters 5:20 a.m. ET S&P +0.55%, Nasdaq-100 +0.96%) led by chips (NVDA +1.6%, Micron +3.1%, Intel +2.5%) and META +1.4%/MSFT +0.6%, with 10Y steady at 4.838%. Signal: AI names are being bought on weakness name-by-name, but macro cap unchanged — hot core PPI, Williams hawkish, Jan hike odds ~81-85%, retail sales/Bowman today, Micron/BoE/ECB Thu. Noise/fragile: PreMarket Daily +5.9% NVDA on single-source Nscale guarantee talks conflicts with Reuters +1.6% print; treat guarantee as unconfirmed. META €275M France fine confirmed but not price-driving premarket. USAC flat $23.94, no fresh news. No qualifying HN/Reddit threads (Reddit search no results, HN search no fresh thread); community_signals empty.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
