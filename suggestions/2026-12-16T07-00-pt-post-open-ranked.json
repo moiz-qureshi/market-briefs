@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-16T07-00-pt-post-open",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-16T07:28:43-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "SPY",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show the opening S&P gain fading within the first 30 minutes, with most covered megacaps red and breadth still unconfirmed. The Federal Reserve's December 16 G.17 release independently confirmed a 0.1% November decline in industrial production and a 0.2% fall in manufacturing output, leaving little support for chasing a broad-equity rebound while yields remain elevated.",
+      "catalyst": "A sustained reclaim of the opening range with broader participation and falling yields would weaken this defensive view.",
+      "risk": "A stronger-than-expected PMI or confirmed policy relief for semiconductors could quickly broaden risk appetite."
+    },
+    {
+      "action": "watch",
+      "symbol": "NVDA",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show NVDA retaining a gain while the broader opening rally fades, but it has already pulled back materially from its early high and the reported China policy catalyst remains unconfirmed. Nvidia's reported fiscal Q3 revenue of $115.844 billion confirms strong demand, yet policy uncertainty and a high-rate backdrop make confirmation above the early range necessary before a directional entry.",
+      "catalyst": "An official U.S. chip-export policy readout and sustained trading above the early high could validate relative strength.",
+      "risk": "Export restrictions, a renewed broad-market fade, or a reversal in semiconductors could negate the setup."
+    }
+  ]
+}
