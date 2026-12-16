@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-16T08-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's narrow chip-and-META leadership, intraday tape, and unconfirmed China chip-cooperation report are synthetic or fragile inputs, so they do not justify a directional trade. External anchors are stronger but mixed: Nvidia reported $115.8 billion in Q3 revenue and guided Q4 revenue to $130.0 billion without assumed China data-center compute revenue, while the cited Fed and PMI backdrop points to sticky inflation and cooling activity that can keep duration-sensitive AI multiples volatile.",
+    "catalyst": "Confirmed export-policy details, a broadening rally beyond chips, or upside AI-infrastructure earnings could support risk appetite.",
+    "risk": "Higher yields, another weak activity-and-costs reading, or disappointment in AI returns could quickly reverse the narrow leadership.",
+    "generated_at_pt": "2026-12-16T08:12:51-08:00"
+  }
+}
