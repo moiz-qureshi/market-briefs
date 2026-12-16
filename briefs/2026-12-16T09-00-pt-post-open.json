@@ -1,0 +1,108 @@
+{
+  "brief_id": "2026-12-16T09-00-pt-post-open",
+  "generated_at_pt": "2026-12-16T09:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": null,
+    "sp500_futures_pct": 0.24,
+    "nasdaq100_futures_pct": 0.4,
+    "sp500_vs_record_pct": null,
+    "vix": null,
+    "vix_change": null,
+    "treasury_10y_pct": 4.869,
+    "treasury_10y_change_bps": 0.4,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Late morning: Barchart S&P 500 +0.30%, Dow -0.16% (8-month low), Nasdaq 100 +0.43%; ES +0.24%, NQ +0.40%. SPY $692.60 +0.59% at 11:54 a.m. ET (Finnhub; high $693.12, low $687.76, Tue close $688.57), after MarketWatch/FactSet had S&P flat, Nasdaq -0.2%, Dow -0.2% in late-morning dip. Chips strong (SOXX >+4%), software weak (CRM >-4%, NOW >-3%). No sourced S&P advance/decline, sector breadth count, or volume-vs-20d average; no fresh sourced VIX (prior brief 24.37). 10Y 4.869% +3.6bp on day, +0.4bp vs prior brief 4.865%.",
+    "wti_usd": 77.85,
+    "wti_day_pct": 2.33,
+    "gold_usd": 3661.9,
+    "gold_day_pct": -2.0,
+    "btc_usd": 42835.42,
+    "notes": "Wed 9am PT post-open. EIA crude -2.074M vs +2.17M est; NAHB 24, 14-year low. Dec flash PMI composite 51.3, Bowman no preset course, Jan hike odds ~80% (Barchart, vs ~83% prior). Micron/BoE/ECB Thu, BoJ/triple witching Fri."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Bounce firmed into midday after a late-morning dip: MarketWatch/FactSet had S&P flat, Nasdaq -0.2%, Dow -0.2%, then Barchart showed S&P +0.30%, Dow -0.16%, Nasdaq 100 +0.43%; SPY $692.60 +0.59% at 11:54 a.m. ET (Finnhub), near $693.12 high and above $691.90 open.",
+      "why_it_matters": "Dip was bought, but Dow still red at an 8-month low \u2014 tech-led relief, not broad confirmation.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://bar-g.com/news/story/9313230/stocks-edge-higher-on-tech-stock-strength"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "EIA (10:30 a.m. ET): crude inventories -2.074M barrels week ended Dec 11 vs +2.17M est / +2.361M prior, stocks 422.5M; gasoline +3.109M, distillates +637K, Cushing -257K. WTI rose to $77.85 +2.33% after release.",
+      "why_it_matters": "Surprise crude draw supports oil/energy, partly offset by gasoline/distillate builds.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Dec NAHB housing index fell 1 to 24, a 14-year low vs no-change expected (Barchart); MBA applications -0.9%, 30Y mortgage 7.32%. Carried: Dec flash composite PMI 51.3, mfg 52.2, factory output 49.2; Bowman inflation too high, not preset course. Jan hike odds ~80%, 10Y 4.869% +3.6bp.",
+      "why_it_matters": "Housing/PMI softness with yields rising keeps the stagflation-flavored headwind intact.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://bar-g.com/news/story/9313230/stocks-edge-higher-on-tech-stock-strength"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia $119.57 +0.29% at 11:54 a.m. ET (Finnhub; high $123.83, low $118.25), further faded from +0.65% in prior brief while SOXX >+4%, SNDK >+8%, ARM/WDC/STX >+7%, AMD/MU >+5% (Barchart) on Anthropic Fable Next buzz and Xinhua US-China chip-cooperation report with no specifics. Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17).",
+      "why_it_matters": "Xinhua account is single-source, unconfirmed \u2014 treat as fragile; NVDA lagging peers badly is the relative-weakness tell.",
+      "sentiment": "neutral",
+      "confirmation": "single-source",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "META",
+      "headline": "Meta $668.58 +1.65% at 11:54 a.m. ET (Finnhub; high $679.49, low $661.55), MSFT $424.83 +0.60% and GOOGL $263.49 +0.35% turned green vs prior brief. META Q3 EPS $7.40 rev $64.601B; MSFT Q1 FY27 EPS $4.89 rev $92.279B; GOOGL Q3 EPS $2.67 rev $127.577B.",
+      "why_it_matters": "Breadth inside megacaps improved from 2 green to 4 green \u2014 a genuine, if modest, broadening.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "AMZN",
+      "headline": "Still red 11:54 a.m. ET (Finnhub): AAPL -0.92% $324.67, AMZN -0.89% $248.64, TSLA -0.64% $363.85. Software weak: CRM >-4%, NOW >-3%, INTU/SNOW >-2% (Barchart). Earnings: AAPL Q4 EPS $2.10 rev $114.477B; AMZN Q3 EPS $1.89 rev $201.944B; TSLA Q3 EPS $0.48 rev $28.046B.",
+      "why_it_matters": "Three covered names plus software still lag \u2014 bounce remains chips/META-led.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22AMZN%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Jabil >+14% leads S&P 500 after Q1 revenue $12.55B vs $11.03B consensus, Q2 guide $11.50-12.50B vs $10.62B; Anthropic >+3% on Fable Next buzz, CoreWeave >+5%, Oracle >+1% (Barchart, firmer software/cloud split).",
+      "why_it_matters": "Real earnings beat supports infra; buzz leg remains fragile without specifics.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://bar-g.com/news/story/9313230/stocks-edge-higher-on-tech-stock-strength"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset: WTI $77.85 +2.33%, gold $3,661.90 -2.0%, BTC $42,835.42 -4.90% at 16:52 UTC (Finnhub/Binance, 1-week low, crypto stocks MSTR >-8%, COIN >-5% per Barchart); 10Y 4.869%.",
+      "why_it_matters": "Oil firm helps energy, but BTC/crypto sliding says risk appetite is selective.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22BTC%22"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 16. $24.12 +0.75% at 11:54 a.m. ET (Finnhub; high $24.31, Tue close $23.94), off prior brief's $24.30. Carry-forward: Q3 2026 EPS $0.33 (Zacks)/$0.34 (Finnhub), revenue $357.2M; 2026 adj. EBITDA guidance $770-780M. EIA crude draw / WTI $77.85 is near-term read-through.",
+    "sentiment": "positive",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "SPY hold above $692 / $693.12 high into afternoon; Dow 8-month low.",
+    "Any US confirmation/specifics on Xinhua chip report; NVDA vs $118.25 low.",
+    "META vs $679.49 high; AAPL/AMZN/TSLA turning green would broaden bounce.",
+    "10Y 4.869%, Jan hike odds ~80%; BoE/ECB/Micron Thu, BoJ/triple witching Fri.",
+    "BTC $42,835, gold $3,662, WTI $77.85 after EIA draw.",
+    "USAC $24.12 vs $24.31 high with oil firm."
+  ],
+  "analysis": "What changed vs 8am PT brief: the late-morning dip (S&P flat, Nasdaq -0.2% per MarketWatch/FactSet) was bought \u2014 SPY +0.28% to +0.59% at $692.60, near session high \u2014 and megacap breadth improved as MSFT (+0.60%) and GOOGL (+0.35%) joined META (+1.65%) and NVDA in green, 4 of 7 vs 2 earlier. But NVDA faded further to +0.29%, far off $123.83 high, while SOXX rose >4% \u2014 stock-specific overhang persists. Fresh data: EIA crude draw -2.074M vs build expected lifted WTI to $77.85; NAHB 24 (14-year low) added to PMI softness. Rates did not ease: 10Y 4.869%, Jan hike odds ~80%. Signal: dip-buying in chips/META/Jabil with modest broadening. Noise/fragile: Xinhua chip-cooperation line, Anthropic buzz, BTC -4.9% contradicting broad risk-on. Earnings backdrops strong, price trading rates/AI-financing risk. HN threads stale (Dec 9-11 Jensen/Anthropic), Reddit no qualifying fresh thread \u2014 community_signals empty. USAC +0.75%, no company news.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
