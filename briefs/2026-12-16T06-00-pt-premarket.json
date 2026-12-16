@@ -1,0 +1,100 @@
+{
+  "analysis": "What changed vs 5am PT brief: the retail-sales test passed without a headline shock \u2014 flat 0.0% in line, ex-auto/gas +0.7% firmer \u2014 yet 10Y rose to 4.87% (+3.1 bps vs prior brief) and Dow futures slipped negative, so the bounce stayed chip-led rather than broadening. Nasdaq-100 firmed to +1.39% (from +1.15%), VIX eased to 24.40, NVDA +1.78%/$121.34, META +1.71%, TSLA +1.41%, but AAPL +0.04% and AMZN +0.21% lag. Signal: real chip breadth (AMD >+7%, SOXX +4%, Micron ~+5%, Anthropic ~+4%, Jabil earnings beat) vs noise/fragile: Trump-Xi chip pledge still rests on Chinese readout with no US confirmation, chip list or licence change, against NY AG/Huang scrutiny and Tuesday's losses. Earnings backdrop remains strong on paper (NVDA Q3 EPS $2.68/rev $115.8B) but price is reacting to rates/export/legal overhang, not reported numbers. No qualifying fresh HN/Reddit threads (Reddit search empty, HN results stale); community_signals empty. USAC no fresh news.",
+  "brief_id": "2026-12-16T06-00-pt-premarket",
+  "community_signals": [],
+  "disclaimer": "Not financial advice \u2014 for informational purposes only.",
+  "generated_at_pt": "2026-12-16T06:00:00-08:00",
+  "headlines": [
+    {
+      "confirmation": "confirmed",
+      "headline": "Nov retail sales flat 0.0% m/m at 8:30 a.m. ET, in line with 0.0% forecast, down from +0.2% Oct; ex vehicles flat (below +0.2% forecast, IBD), ex vehicles and gasoline +0.7% (above 0.6% estimate, IBD). Control-group actual not listed in sourced tables checked. S&P futures +0.57% to 6,999.50 and Nasdaq-100 +1.39% at 8:35 a.m. ET; 10Y 4.870%.",
+      "sentiment": "neutral",
+      "source": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/",
+      "ticker": "NONE",
+      "why_it_matters": "No headline shock to reprice January hike odds sharply, but firmer ex-auto/gas spending and a 10Y back at 4.87% keep the rates cap on the bounce."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Futures hold chip-led rebound into the open: Nasdaq-100 +1.39% and S&P 500 +0.57% at 8:35 a.m. ET (WiseView), Dow futures -0.2% (IBD). Tuesday S&P -1.30% to 6,893.46, Dow -1.62%, Nasdaq -0.87%; S&P +0.7% YTD, Dow and Nasdaq negative for 2026 (Investopedia). VIX 24.40 at 8:31 a.m. ET vs 25.40 close.",
+      "sentiment": "positive",
+      "source": "https://wiseview.ai/news/pre-market-report-2026-12-16",
+      "ticker": "SPY",
+      "why_it_matters": "Relief is narrow and tech-led \u2014 Dow lagging after five down days says breadth has not confirmed a broad turn."
+    },
+    {
+      "confirmation": "single-source",
+      "headline": "Nvidia +1.78% premarket to $121.34 at 8:56 a.m. ET (Finnhub; +2.09% at 8:31 a.m. ET WiseView) after Tuesday -3.56% to $119.22, more than half below early-Oct record. WSJ: China foreign-ministry readout says Trump told Xi US chip sales to China would grow; no US readout/chip list in sources checked. Anthropic +~4% premarket after Tuesday +4.9% record close; SOXX +4%, AMD >+7% (Investopedia). Q3 FY27 (Nov 17) EPS $2.68, revenue $115.844B.",
+      "sentiment": "positive",
+      "source": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o",
+      "ticker": "NVDA",
+      "why_it_matters": "Trump-Xi chip account is single-source on the Chinese readout, unconfirmed by the US \u2014 treat as fragile; chip breadth (AMD/Micron/SOXX) is the stronger signal, NY AG/Huang scrutiny remains the overhang."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Meta +1.71% premarket to $668.96 at 8:56 a.m. ET (Finnhub) after Tuesday -0.22% to $657.72. Q3 EPS $7.40, revenue $64.601B (Oct 21).",
+      "sentiment": "positive",
+      "source": "https://finnhub.io/?q=%22META%22",
+      "ticker": "META",
+      "why_it_matters": "Megacap leader alongside NVDA/TSLA \u2014 supports Nasdaq bounce beyond semis."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Tesla +1.41% premarket to $371.35 at 8:57 a.m. ET (Finnhub) after Tuesday +1.00% to $366.18, only Magnificent 7 gainer Tuesday. Q3 EPS $0.48, revenue $28.046B (Oct 21).",
+      "sentiment": "positive",
+      "source": "https://finnhub.io/?q=%22TSLA%22",
+      "ticker": "TSLA",
+      "why_it_matters": "Second-session relative strength adds non-chip support to the open."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Other megacaps smaller green ~8:55 a.m. ET (Finnhub): GOOGL +0.58% to $264.09, MSFT +0.48% to $424.30, AMZN +0.21% to $251.40, AAPL +0.04% to $327.80. Tuesday: GOOGL -1.51% $262.57, MSFT -1.38% $422.28, AMZN -0.95% $250.87, AAPL -1.50% $327.68. Earnings: GOOGL Q3 EPS $2.67 rev $127.577B; MSFT Q1 FY27 EPS $4.89 rev $92.279B; AMZN Q3 EPS $1.89 rev $201.944B; AAPL Q4 EPS $2.10 rev $114.477B.",
+      "sentiment": "neutral",
+      "source": "https://finnhub.io/?q=%22MSFT%22",
+      "ticker": "MSFT",
+      "why_it_matters": "AAPL/AMZN barely green vs Tuesday losses \u2014 open needs follow-through beyond chips and META/TSLA."
+    },
+    {
+      "confirmation": "confirmed",
+      "headline": "Cross-asset 8:31 a.m. ET (WiseView): WTI $77.50 +1.87%, gold $3,664.80 -1.96%, BTC $43,867 -0.84%; 10Y 4.87% up from 4.84% Tuesday close (Investopedia). Jabil +18.62% premarket on EPS $4.96 vs $4.05 estimate.",
+      "sentiment": "neutral",
+      "source": "https://wiseview.ai/news/pre-market-report-2026-12-16",
+      "ticker": "NONE",
+      "why_it_matters": "Oil/Jabil help tone, but gold down, BTC near $43.9k and yields higher say macro pressure is not gone."
+    }
+  ],
+  "market_snapshot": {
+    "breadth_notes": "Prior session (Tue Dec 15): S&P 500 -1.30% to 6,893.46, Dow -1.62% (fifth straight loss, negative for 2026), Nasdaq -0.87%; VIX closed 25.40. No sourced S&P advance/decline ratio or volume-vs-20d average for Tuesday. Premarket Wed 8:31-8:35 a.m. ET: Nasdaq-100 futures +1.29% to +1.39%, S&P futures +0.50% to +0.57% near 7,000, Dow futures -0.2% (IBD) \u2014 chip-led, Dow lagging. VIX 24.40, -3.94% vs Tuesday close. 10Y 4.87%, up from 4.84% Tuesday close / 4.839% prior brief (+3.1 bps vs prior brief).",
+    "btc_usd": 43867.0,
+    "dow_futures_pct": -0.2,
+    "gold_day_pct": -1.96,
+    "gold_usd": 3664.8,
+    "nasdaq100_futures_pct": 1.39,
+    "notes": "Wed 6am PT premarket, 30 min before open. Nov retail sales (8:30 a.m. ET): flat 0.0% m/m in line, ex vehicles flat, ex vehicles+gasoline +0.7%. Flash PMIs 9:45 a.m. ET, Bowman speaks today. Jan hike odds ~80.4% pre-print (CME via prior brief). Jabil EPS $4.96 vs $4.05 est premarket +18.62%. Micron/BoE/ECB Thu, triple witching Fri.",
+    "sp500_advance_decline": null,
+    "sp500_futures_pct": 0.57,
+    "sp500_vs_record_pct": null,
+    "treasury_10y_change_bps": 3.1,
+    "treasury_10y_pct": 4.87,
+    "vix": 24.4,
+    "vix_change": -1.0,
+    "volume_vs_20d_avg_pct": null,
+    "wti_day_pct": 1.87,
+    "wti_usd": 77.5
+  },
+  "opinion": null,
+  "type": "premarket",
+  "usac": {
+    "headline": null,
+    "sentiment": "neutral",
+    "source": "https://www.zacks.com/stock/news/3039564/why-is-usa-compression-usac-up-05-since-last-earnings-report",
+    "why_it_matters": "No fresh USAC company news found Dec 16. Closed Tue Dec 15 at $23.94, 19.4% below 52-week high (Stage2Stocks); Dec 15 broker roundup: consensus Hold, average target $29.50 (MarketBeat via American Banking News) \u2014 reported, not a recommendation here. Carry-forward: Q3 2026 EPS $0.33, revenue $357.2M, adj. EBITDA $197.3M; 2026 adj. EBITDA guidance narrowed to $770-780M (Zacks Dec 3). WTI $77.50 +1.87% is the near-term read-through."
+  },
+  "watch_next": [
+    "Open follow-through: Nasdaq-100 +1.39% / S&P near 7,000 vs Dow futures negative; VIX from 24.40.",
+    "Any White House readout confirming/denying China Trump-Xi chip account; Lutnick Senate Banking Thu 10 a.m. ET.",
+    "Flash PMIs 9:45 a.m. ET (mfg est. 54, services 54.5) and Bowman remarks; 10Y at 4.87%.",
+    "NVDA hold above $121 vs $119.22 close; AMD/Micron/Anthropic chip breadth into Micron Thu earnings.",
+    "BoE/ECB Thu, triple witching Fri.",
+    "USAC near $23.94 with WTI $77.50; BTC $43,867."
+  ]
+}
