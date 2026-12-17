@@ -1,0 +1,92 @@
+{
+  "brief_id": "2026-12-17T08-00-pt-post-open",
+  "generated_at_pt": "2026-12-17T08:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.5,
+    "sp500_futures_pct": 1.1,
+    "nasdaq100_futures_pct": 1.6,
+    "sp500_vs_record_pct": null,
+    "vix": 21.24,
+    "vix_change": -2.53,
+    "treasury_10y_pct": 4.97,
+    "treasury_10y_change_bps": -0.4,
+    "sp500_advance_decline": "1.5:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "10:43 a.m. ET: S&P +2.18% to 7,126.16, Nasdaq +2.86% to 24,120.24, Dow +1.47% to 48,622.98, Russell +1.68% to 2,650.63. Last sourced breadth 9:45 a.m. ET: 304 advancers vs 198 decliners (~1.5:1), 9 of 11 sectors up, tech +3.33%, staples -0.34%, health -0.03%; no fresher sourced A/D or volume vs 20d. VIX 21.24 (-10.64%, -2.53 vs 23.77 Wed close). 10Y 4.97% (-0.4bp vs prior brief 4.974%). Futures fields are ~9:05 a.m. ET pre-open prints; cash extended well beyond them.",
+    "wti_usd": 80.51,
+    "wti_day_pct": 2.77,
+    "gold_usd": 3687.0,
+    "gold_day_pct": 1.32,
+    "btc_usd": 45492.0,
+    "notes": "Thu 8am PT post-open (90 min after open). SPY $712.19 +2.30% at 10:56 a.m. ET (Finnhub, high $712.90). Pending home sales -0.6% Nov, record-low index 62.7. Lutnick hearing into second hour, no new license revocation. Kansas City Fed due 11am ET. Micron after close; BoJ/triple witching Fri. Cross-asset 10:43 a.m. ET print."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Rally extended into late morning: 10:43 a.m. ET S&P 500 +2.18% to 7,126.16, Nasdaq Composite +2.86% to 24,120.24, Dow +1.47% to 48,622.98 (+693 pts in CNBC update), Russell 2000 +1.68%; SPY $712.19 +2.30% at 10:56 a.m. ET, up from $710.18 at 9:55.",
+      "why_it_matters": "Second-hour follow-through, not a gap fade \u2014 Dow/Russell participation says relief is broadening beyond chips.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://bearbullbase.com/news/2026-12-17-nasdaq-up-2-8-percent-nvidia-8-percent-lutnick-testifies/"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA $134.12 +8.79% at 10:56 a.m. ET (high $135.08), holding near highs as Lutnick hearing entered second hour: 10:26-10:47 a.m. ET exchanges covered Nov 2025 blacklisting postponement, AI Diffusion Rule repeal, Biden-era chip approvals, and Kennedy accusing Lutnick of damage to Trump/country; no new license revocation or Entity List action announced. Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17).",
+      "why_it_matters": "Political heat without new restriction keeps relief bid intact; China export scope remains single-source/unconfirmed \u2014 treat as fragile.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://www.usatoday.com/story/news/politics/2026/12/17/howard-lutnick-senate-hearing-nvidia-china--live/93276161007/"
+    },
+    {
+      "ticker": "META",
+      "headline": "Megacaps at 10:56 a.m. ET: GOOGL +4.32% $277.49, MSFT +3.75% $438.14, AMZN +3.47% $258.98, TSLA +3.27% $375.46 (off $381.13 high), META +3.12% $699.04 (off $712.45 high / +4.73% at 9:55), AAPL -0.06% $326.37. Recent earnings: GOOGL EPS $2.67/rev $127.577B, MSFT $4.89/$92.279B, AMZN $1.89/$201.944B, TSLA $0.48/$28.046B, META $7.40/$64.601B, AAPL $2.10/$114.477B.",
+      "why_it_matters": "Leadership rotated from META/TSLA at open toward GOOGL/MSFT/AMZN; AAPL flat-to-red remains the lone laggard.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22GOOGL%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Nov pending home sales -0.6% m/m to index 62.7 (vs -0.1% expected, prior -4.7% revised -4.5%), -18.8% y/y, third straight record low; Northeast +1.5% and West +1.1% m/m, Midwest -1.1%, South -2.0%; West -25.4% y/y. NAR Yun cited historically low affordability; 30Y mortgage 7.32% week ended Dec 11.",
+      "why_it_matters": "Housing print confirms rate damage, but indexes extended after 10am \u2014 market is pricing chips/relief over housing today.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.nar.realtor/newsroom/pending-home-sales-decreased-0-6-percent-in-november-2026"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset 10:43 a.m. ET: VIX 21.24 -10.64%, 10Y 4.97%, WTI $80.51 +2.77%, gold $3,687 +1.32%, BTC $45,492 +3.42%.",
+      "why_it_matters": "Vol crush deepened while yields/oil/gold stay bid \u2014 relief in equities, inflation hedges not unwound.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://bearbullbase.com/news/2026-12-17-spacex-shares-trump-accounts-tuesday/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Carried context: ECB +25bp to 2.75% with Lagarde not pre-committing (2027 inflation 3.1%), BoE held 4.0% 5-4; morning data claims 181K, permits/starts 1.191M, Philly Fed 2.3, import prices +0.8%. MRNA/LEN/ACN were early movers (MRNA faded from +22% premarket, LEN/ACN down on earnings). Kansas City Fed Dec composite due 11:00 a.m. ET, Nov composite 18 / production 23, consensus cited 15.",
+      "why_it_matters": "No central-bank surprise derailed the open; KC Fed is the next scheduled macro check before Micron tonight.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://global-premium.econoday.com/byevent?fid=671353&year=2026&lid=0"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 17. Stock $24.77 +1.93% at 10:56 a.m. ET (high $24.87, Wed close $24.30), extending above Wed $24.46 high as WTI holds >$80. Q3 2026 EPS $0.34 Finnhub ($0.33 GAAP diluted in filings), revenue $357.2M Nov 3.",
+    "sentiment": "positive",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Lutnick hearing wrap \u2014 any license revocation/Entity List headline vs NVDA +8.8% near $135 high.",
+    "Kansas City Fed Dec composite 11:00 a.m. ET (Nov 18, consensus cited 15).",
+    "S&P holding above 7,126 / SPY $712; breadth improving beyond 9:45 a.m. 304/198 print.",
+    "META/TSLA stabilizing after fading from early highs; AAPL turning green or staying lone laggard.",
+    "Micron after close vs ~$61.5B revenue guide cited; chip follow-through into BoJ/triple witching Fri.",
+    "10Y near 4.97%, WTI >$80; USAC holding above $24.46."
+  ],
+  "analysis": "What changed vs 7am PT brief: rally extended rather than faded \u2014 S&P +1.70% at 9:45 a.m. ET to +2.18% at 10:43, Nasdaq +2.86%, Dow +1.47%, SPY +2.30% at 10:56, VIX 21.60 to 21.24. NVDA held +8.8% through Lutnick second hour with no new restriction; leadership rotated to GOOGL/MSFT/AMZN (+3.5-4.3%) as META/TSLA cooled from early highs, AAPL still flat. Pending home sales -0.6% to record-low 62.7 did not dent indexes. Signal: broadening relief with vol crush. Noise/fragility: China export scope single-source/unconfirmed, housing record lows, 10Y 4.97%, WTI/gold bid, Micron tonight and triple witching Fri still ahead. No qualifying fresh HN/Reddit thread found (HN results were days old, Reddit none). USAC +1.9% to $24.77 on oil, no company news.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
