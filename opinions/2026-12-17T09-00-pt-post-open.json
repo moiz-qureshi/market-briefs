@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-17T09-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's late-morning prices, breadth, and hearing commentary are synthetic market context rather than independently confirmed facts. Primary sources confirm NVIDIA delivered $115.8 billion of fiscal-Q3 revenue, up 103% year over year, and guided fiscal-Q4 revenue to about $130 billion without assuming China data-center-compute revenue. That fundamental strength supports semiconductor sentiment, but a roughly 10% same-day NVDA move leaves little margin for error ahead of Micron's results and possible export-control action, while the ECB's fresh tightening keeps the rates backdrop restrictive.",
+    "catalyst": "Micron beating its fiscal-Q1 outlook and no escalation in U.S. export controls could extend the AI-led relief rally.",
+    "risk": "A Micron disappointment, a concrete export restriction, or higher global yields could reverse the crowded chip move.",
+    "generated_at_pt": "2026-12-17T09:12:31-08:00"
+  }
+}
