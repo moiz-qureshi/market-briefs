@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-17T06-00-pt-premarket",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's strong Nasdaq futures and NVDA move are synthetic intraday context, while NVIDIA's reported $115.8 billion Q3 revenue supports a durable AI-demand backdrop. Still, the confirmed ECB meeting, scheduled U.S. import-price release, rising yields and oil, and unresolved export-control headlines leave the rally vulnerable to a rates or policy reversal.",
+    "catalyst": "A constructive export-control hearing and Micron's results/outlook could extend chip-led risk appetite.",
+    "risk": "Higher inflation or yields, tighter global policy, or adverse China export-control news could unwind the gap-up.",
+    "generated_at_pt": "2026-12-17T06:12:39-08:00"
+  }
+}
