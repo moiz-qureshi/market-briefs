@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-17T07-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's intraday index, NVDA, and cross-asset prints are synthetic context, but independently confirmed fundamentals remain constructive: NVIDIA reported $115.8 billion of Q3 FY27 revenue, while Micron is due to report after the close. The ECB's confirmed 25-basis-point rate increase and 3.1% 2026-27 inflation projection reinforce the brief's warning that rates and inflation can cap a chip-led relief rally. With the China-export account still single-source and a major semiconductor earnings event pending, the risk/reward favors waiting for confirmation rather than chasing the gap.",
+    "catalyst": "A strong Micron print and no new U.S. chip-export restriction could extend the AI-led advance.",
+    "risk": "Fresh export controls, higher-for-longer yields, or a weak Micron outlook could quickly unwind the relief bid.",
+    "generated_at_pt": "2026-12-17T07:18:44-08:00"
+  }
+}
