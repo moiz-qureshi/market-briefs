@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-17T06-00-pt-premarket",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-17T06:31:13-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "NVDA",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show NVDA up about 5% before the open, but the move rests partly on a single-source China-chip narrative while the Commerce Secretary's export-control testimony is an immediate event risk. NVIDIA's reported fiscal Q3 revenue of $115.8 billion confirms strong underlying demand, yet the existing policy uncertainty and gap-up price action do not offer an attractive fresh entry.",
+      "catalyst": "An official export-policy clarification and sustained trading above the opening range would weaken the avoid stance.",
+      "risk": "A confirmed easing of China restrictions or a stronger-than-expected Micron outlook could extend semiconductor momentum sharply."
+    },
+    {
+      "action": "watch",
+      "symbol": "USAC",
+      "position": "shares",
+      "confidence": "low",
+      "reasoning": "Synthetic brief data show WTI above $80 and USAC closing higher the prior session, which creates a favorable energy-services read-through but no fresh company-specific catalyst. Rising oil also coincides with elevated yields and weak housing data, so confirmation through relative strength is needed before treating the macro impulse as durable.",
+      "catalyst": "WTI holding above $80 with USAC clearing and sustaining above the prior $24.46 high would improve the setup.",
+      "risk": "A reversal in oil, easing Hormuz risk, or broad risk aversion would remove the near-term support."
+    }
+  ]
+}
