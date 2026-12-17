@@ -1,360 +1,360 @@
 [
   {
-    "file": "2026-12-17T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-17T07-00-pt-post-open.json",
+    "brief_id": "2026-12-17T07-00-pt-post-open",
+    "generated_at_pt": "2026-12-17T07:00:00-08:00",
+    "type": "post-open"
+  },
+  {
+    "file": "briefs/2026-12-17T06-00-pt-premarket.json",
     "brief_id": "2026-12-17T06-00-pt-premarket",
     "generated_at_pt": "2026-12-17T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-17T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-17T05-00-pt-premarket.json",
     "brief_id": "2026-12-17T05-00-pt-premarket",
     "generated_at_pt": "2026-12-17T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-17T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-17T04-00-pt-premarket.json",
     "brief_id": "2026-12-17T04-00-pt-premarket",
     "generated_at_pt": "2026-12-17T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-16T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-16T09-00-pt-post-open.json",
     "brief_id": "2026-12-16T09-00-pt-post-open",
     "generated_at_pt": "2026-12-16T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-16T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-16T08-00-pt-post-open.json",
     "brief_id": "2026-12-16T08-00-pt-post-open",
     "generated_at_pt": "2026-12-16T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-16T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-16T07-00-pt-post-open.json",
     "brief_id": "2026-12-16T07-00-pt-post-open",
     "generated_at_pt": "2026-12-16T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-16T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-16T06-00-pt-premarket.json",
     "brief_id": "2026-12-16T06-00-pt-premarket",
     "generated_at_pt": "2026-12-16T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-16T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-16T05-00-pt-premarket.json",
     "brief_id": "2026-12-16T05-00-pt-premarket",
     "generated_at_pt": "2026-12-16T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-16T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-16T04-00-pt-premarket.json",
     "brief_id": "2026-12-16T04-00-pt-premarket",
     "generated_at_pt": "2026-12-16T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-15T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-15T09-00-pt-post-open.json",
     "brief_id": "2026-12-15T09-00-pt-post-open",
     "generated_at_pt": "2026-12-15T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-15T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-15T08-00-pt-post-open.json",
     "brief_id": "2026-12-15T08-00-pt-post-open",
     "generated_at_pt": "2026-12-15T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-15T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-15T07-00-pt-post-open.json",
     "brief_id": "2026-12-15T07-00-pt-post-open",
     "generated_at_pt": "2026-12-15T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-15T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-15T06-00-pt-premarket.json",
     "brief_id": "2026-12-15T06-00-pt-premarket",
     "generated_at_pt": "2026-12-15T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-15T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-15T05-00-pt-premarket.json",
     "brief_id": "2026-12-15T05-00-pt-premarket",
     "generated_at_pt": "2026-12-15T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-15T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-15T04-00-pt-premarket.json",
     "brief_id": "2026-12-15T04-00-pt-premarket",
     "generated_at_pt": "2026-12-15T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-14T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-14T09-00-pt-post-open.json",
     "brief_id": "2026-12-14T09-00-pt-post-open",
     "generated_at_pt": "2026-12-14T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-14T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-14T08-00-pt-post-open.json",
     "brief_id": "2026-12-14T08-00-pt-post-open",
     "generated_at_pt": "2026-12-14T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-14T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-14T07-00-pt-post-open.json",
     "brief_id": "2026-12-14T07-00-pt-post-open",
     "generated_at_pt": "2026-12-14T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-14T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-14T06-00-pt-premarket.json",
     "brief_id": "2026-12-14T06-00-pt-premarket",
     "generated_at_pt": "2026-12-14T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-14T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-14T05-00-pt-premarket.json",
     "brief_id": "2026-12-14T05-00-pt-premarket",
     "generated_at_pt": "2026-12-14T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-14T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-14T04-00-pt-premarket.json",
     "brief_id": "2026-12-14T04-00-pt-premarket",
     "generated_at_pt": "2026-12-14T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-11T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-11T09-00-pt-post-open.json",
     "brief_id": "2026-12-11T09-00-pt-post-open",
     "generated_at_pt": "2026-12-11T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-11T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-11T08-00-pt-post-open.json",
     "brief_id": "2026-12-11T08-00-pt-post-open",
     "generated_at_pt": "2026-12-11T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-11T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-11T07-00-pt-post-open.json",
     "brief_id": "2026-12-11T07-00-pt-post-open",
     "generated_at_pt": "2026-12-11T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-11T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-11T06-00-pt-premarket.json",
     "brief_id": "2026-12-11T06-00-pt-premarket",
     "generated_at_pt": "2026-12-11T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-11T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-11T05-00-pt-premarket.json",
     "brief_id": "2026-12-11T05-00-pt-premarket",
     "generated_at_pt": "2026-12-11T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-11T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-11T04-00-pt-premarket.json",
     "brief_id": "2026-12-11T04-00-pt-premarket",
     "generated_at_pt": "2026-12-11T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-10T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-10T09-00-pt-post-open.json",
     "brief_id": "2026-12-10T09-00-pt-post-open",
     "generated_at_pt": "2026-12-10T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-10T09-00-pt-post-open.v1.json",
+    "file": "briefs/2026-12-10T09-00-pt-post-open.v1.json",
     "brief_id": "2026-12-10T09-00-pt-post-open",
     "generated_at_pt": "2026-12-10T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-10T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-10T08-00-pt-post-open.json",
     "brief_id": "2026-12-10T08-00-pt-post-open",
     "generated_at_pt": "2026-12-10T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-10T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-10T07-00-pt-post-open.json",
     "brief_id": "2026-12-10T07-00-pt-post-open",
     "generated_at_pt": "2026-12-10T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-10T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-10T06-00-pt-premarket.json",
     "brief_id": "2026-12-10T06-00-pt-premarket",
     "generated_at_pt": "2026-12-10T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-10T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-10T05-00-pt-premarket.json",
     "brief_id": "2026-12-10T05-00-pt-premarket",
     "generated_at_pt": "2026-12-10T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-10T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-10T04-00-pt-premarket.json",
     "brief_id": "2026-12-10T04-00-pt-premarket",
     "generated_at_pt": "2026-12-10T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-09T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-09T09-00-pt-post-open.json",
     "brief_id": "2026-12-09T09-00-pt-post-open",
     "generated_at_pt": "2026-12-09T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-09T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-09T08-00-pt-post-open.json",
     "brief_id": "2026-12-09T08-00-pt-post-open",
     "generated_at_pt": "2026-12-09T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-09T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-09T07-00-pt-post-open.json",
     "brief_id": "2026-12-09T07-00-pt-post-open",
     "generated_at_pt": "2026-12-09T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-09T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-09T06-00-pt-premarket.json",
     "brief_id": "2026-12-09T06-00-pt-premarket",
     "generated_at_pt": "2026-12-09T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-09T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-09T05-00-pt-premarket.json",
     "brief_id": "2026-12-09T05-00-pt-premarket",
     "generated_at_pt": "2026-12-09T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-09T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-09T04-00-pt-premarket.json",
     "brief_id": "2026-12-09T04-00-pt-premarket",
     "generated_at_pt": "2026-12-09T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-08T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-08T09-00-pt-post-open.json",
     "brief_id": "2026-12-08T09-00-pt-post-open",
     "generated_at_pt": "2026-12-08T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-08T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-08T08-00-pt-post-open.json",
     "brief_id": "2026-12-08T08-00-pt-post-open",
     "generated_at_pt": "2026-12-08T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-08T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-08T07-00-pt-post-open.json",
     "brief_id": "2026-12-08T07-00-pt-post-open",
     "generated_at_pt": "2026-12-08T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-08T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-08T06-00-pt-premarket.json",
     "brief_id": "2026-12-08T06-00-pt-premarket",
     "generated_at_pt": "2026-12-08T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-08T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-08T05-00-pt-premarket.json",
     "brief_id": "2026-12-08T05-00-pt-premarket",
     "generated_at_pt": "2026-12-08T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-08T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-08T04-00-pt-premarket.json",
     "brief_id": "2026-12-08T04-00-pt-premarket",
     "generated_at_pt": "2026-12-08T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-07T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-07T09-00-pt-post-open.json",
     "brief_id": "2026-12-07T09-00-pt-post-open",
     "generated_at_pt": "2026-12-07T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-07T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-07T08-00-pt-post-open.json",
     "brief_id": "2026-12-07T08-00-pt-post-open",
     "generated_at_pt": "2026-12-07T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-07T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-07T07-00-pt-post-open.json",
     "brief_id": "2026-12-07T07-00-pt-post-open",
     "generated_at_pt": "2026-12-07T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-07T06-00-pt-premarket.json",
+    "file": "briefs/2026-12-07T06-00-pt-premarket.json",
     "brief_id": "2026-12-07T06-00-pt-premarket",
     "generated_at_pt": "2026-12-07T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-07T06-00-pt-premarket.v1.json",
+    "file": "briefs/2026-12-07T06-00-pt-premarket.v1.json",
     "brief_id": "2026-12-07T06-00-pt-premarket",
     "generated_at_pt": "2026-12-07T06:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-07T05-00-pt-premarket.json",
+    "file": "briefs/2026-12-07T05-00-pt-premarket.json",
     "brief_id": "2026-12-07T05-00-pt-premarket",
     "generated_at_pt": "2026-12-07T05:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-07T04-00-pt-premarket.json",
+    "file": "briefs/2026-12-07T04-00-pt-premarket.json",
     "brief_id": "2026-12-07T04-00-pt-premarket",
     "generated_at_pt": "2026-12-07T04:00:00-08:00",
     "type": "premarket"
   },
   {
-    "file": "2026-12-04T09-00-pt-post-open.json",
+    "file": "briefs/2026-12-04T09-00-pt-post-open.json",
     "brief_id": "2026-12-04T09-00-pt-post-open",
     "generated_at_pt": "2026-12-04T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T09-00-pt-post-open.v1.json",
+    "file": "briefs/2026-12-04T09-00-pt-post-open.v1.json",
     "brief_id": "2026-12-04T09-00-pt-post-open",
     "generated_at_pt": "2026-12-04T09:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T08-00-pt-post-open.json",
+    "file": "briefs/2026-12-04T08-00-pt-post-open.json",
     "brief_id": "2026-12-04T08-00-pt-post-open",
     "generated_at_pt": "2026-12-04T08:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T07-00-pt-post-open.json",
+    "file": "briefs/2026-12-04T07-00-pt-post-open.json",
     "brief_id": "2026-12-04T07-00-pt-post-open",
     "generated_at_pt": "2026-12-04T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T07-00-pt-post-open.v1.json",
+    "file": "briefs/2026-12-04T07-00-pt-post-open.v1.json",
     "brief_id": "2026-12-04T07-00-pt-post-open",
     "generated_at_pt": "2026-12-04T07:00:00-08:00",
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T06-00-pt-premarket.json",
-    "brief_id": "2026-12-04T06-00-pt-premarket",
-    "generated_at_pt": "2026-12-04T06:00:00-08:00",
-    "type": "premarket"
-  },
-  {
-    "file": "2026-12-04T06-00-pt-premarket.v1.json",
+    "file": "briefs/2026-12-04T06-00-pt-premarket.json",
     "brief_id": "2026-12-04T06-00-pt-premarket",
     "generated_at_pt": "2026-12-04T06:00:00-08:00",
     "type": "premarket"
