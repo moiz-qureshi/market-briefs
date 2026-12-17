@@ -1,0 +1,91 @@
+{
+  "brief_id": "2026-12-17T09-00-pt-post-open",
+  "generated_at_pt": "2026-12-17T09:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.5,
+    "sp500_futures_pct": 1.1,
+    "nasdaq100_futures_pct": 1.6,
+    "sp500_vs_record_pct": null,
+    "vix": 21.24,
+    "vix_change": -2.53,
+    "treasury_10y_pct": 4.97,
+    "treasury_10y_change_bps": 0.0,
+    "sp500_advance_decline": "1.5:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "11:54 a.m. ET: SPY $715.78 +2.82% (high $715.99), NVDA $136.38 +10.63%. Latest index print ~11:13 a.m. ET: S&P +2.23% to 7,129.47, Nasdaq +2.97% to 24,145.17, Dow +1.29% to 48,536. Sector breadth ~10:55 a.m. ET: every S&P sector up except staples, tech +3.92%, communication +3.01%. Last sourced A/D 9:45 a.m. ET 304 advancers vs 198 decliners (~1.5:1); no fresher sourced A/D or volume vs 20d. VIX/10Y/WTI/gold/BTC are 10:43 a.m. ET prints, no fresher sourced cross-asset update found. Futures fields are ~9:05 a.m. ET pre-open prints; cash extended well beyond them.",
+    "wti_usd": 80.51,
+    "wti_day_pct": 2.77,
+    "gold_usd": 3687.0,
+    "gold_day_pct": 1.32,
+    "btc_usd": 45492.0,
+    "notes": "Thu 9am PT post-open (2.5h after open). Rally made new intraday highs late morning. KC Fed Dec composite 14 (Nov 18). Lutnick hearing: resignation call, stricter-controls push, investigate-Huang remarks, no new license revocation. Micron after close; BoJ/triple witching Fri."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Rally extended to new intraday highs late morning: SPY $715.78 +2.82% at 11:54 a.m. ET (high $715.99), up from $712.19 +2.30% at 10:56; ~11:13 a.m. ET S&P 500 +2.23% to 7,129.47, Nasdaq Composite +2.97% to 24,145.17, Dow +1.29% to 48,536.00. Sector breadth ~10:55 a.m. ET: all sectors up except staples, tech +3.92%, communication services +3.01%.",
+      "why_it_matters": "Third-hour follow-through with sector breadth improving says relief is not just a chip gap; staples lagging is classic risk-on rotation.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22SPY%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA $136.38 +10.63% at 11:54 a.m. ET (high $136.40), accelerating from +8.79% at 10:56, even as hearing heated up: 11:22 a.m. ET Sen. Kim called for Lutnick resignation, 11:28 Britt said Nvidia no-sell list vs Commerce blacklist is a 'stark difference', 11:35 Ricketts urged Congress stay until Christmas for stricter export controls; WSJ reported Lutnick said Nvidia/Huang should potentially be investigated ('We should investigate him'). No new license revocation or Entity List action announced. Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17).",
+      "why_it_matters": "Stock making highs through the harshest hearing headlines so far \u2014 market pricing rhetoric/legislation risk, not an immediate restriction; China export scope remains single-source/unconfirmed, treat as fragile.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://www.usatoday.com/story/news/politics/2026/12/17/howard-lutnick-senate-hearing-nvidia-china--live/93276161007/"
+    },
+    {
+      "ticker": "META",
+      "headline": "All seven megacaps green at 11:54 a.m. ET: GOOGL +4.59% $278.22, MSFT +4.52% $441.40, META +3.98% $704.89, TSLA +3.90% $377.75, AMZN +3.37% $258.72, AAPL +0.63% $328.62 (turned green from -0.06% at 10:56). Recent earnings: GOOGL EPS $2.67/rev $127.577B, MSFT $4.89/$92.279B, META $7.40/$64.601B, TSLA $0.48/$28.046B, AMZN $1.89/$201.944B, AAPL $2.10/$114.477B.",
+      "why_it_matters": "AAPL finally joining removes the lone-laggard tell; GOOGL/MSFT now co-lead with NVDA.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22GOOGL%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Kansas City Fed Dec composite 14, down from 18 in Nov (11 in Oct); production 20 vs 23 prior; all month-over-month indexes positive except new orders for exports at -1; year-over-year composite 18 vs 19; 6-month expectations composite 14. Consensus cited varied by source (19 Seeking Alpha/TradingView, 15 WSJ survey via Morningstar, 14 SquawkNews).",
+      "why_it_matters": "Manufacturing still expanding but cooling, export orders the soft spot \u2014 no macro shock to interrupt the rally, indexes held highs after 11am ET release.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.tradingview.com/news/seekingalpha:75f2fdc2e094b:0-kansas-city-fed-manufacturing-index-unexpectedly-falls-in-december/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Denmark central bank raised key rate 25bp to 2.35% Thu, as expected following ECB +25bp to 2.75% earlier; BoE held 4.0% 5-4; Lagarde not pre-committing, 2027 inflation 3.1%. Cross-asset last sourced 10:43 a.m. ET: VIX 21.24 -10.64%, 10Y 4.97%, WTI $80.51 +2.77%, gold $3,687 +1.32%, BTC $45,492 +3.42%.",
+      "why_it_matters": "European tightening follow-through was expected, not a surprise; yields/oil/gold still bid alongside equities keeps inflation-hedge bid alive.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://squawknews.com/news/1089121-kansas-city-fed-composite-index-actual-14-forecast-14-previous-18"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Carried context: Nov pending home sales -0.6% to record-low 62.7; morning claims 181K, permits/starts 1.191M, Philly Fed 2.3, import prices +0.8%. Micron reports after close vs guide $61.5B revenue +/-$1.5B and $38.15 EPS +/-$1, consensus cited ~$62.0-62.2B / ~$38.3-38.4, call 4:30 p.m. ET; Wed $8.5B Apple-Micron Manassas memory deal starts production 2028, does not affect tonight's quarter.",
+      "why_it_matters": "Micron tonight is the next chip-sentiment test after NVDA +10.6%; Apple deal is strategic, not near-term revenue.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://creatingcommoncents.com/micron-earnings-today-apple-deal-ram-prices-what-it-means-401k/"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 17. Stock $24.81 +2.10% at 11:54 a.m. ET (high $24.88, Wed close $24.30), extending gains as WTI holds >$80. Q3 2026 EPS $0.34, revenue $357.2M Nov 3.",
+    "sentiment": "positive",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Lutnick hearing wrap and any export-control legislation/license headline vs NVDA +10.6% near $136.40 high.",
+    "Afternoon hold: SPY above $715 / S&P above 7,129; breadth fresher than 9:45 a.m. 304/198 print.",
+    "Micron after close vs $61.5B/$38.15 guide, consensus above midpoint; implied move cited ~6.8-8.7%.",
+    "BoJ decision and triple witching Fri; 10Y near 4.97%, WTI >$80.",
+    "USAC holding above $24.81 toward $24.88 high; AAPL holding green."
+  ],
+  "analysis": "What changed vs 8am PT brief: rally accelerated again late morning \u2014 SPY +2.30% at 10:56 a.m. ET to +2.82% at 11:54, NVDA +8.79% to +10.63% at a new $136.40 high, AAPL flipped green (+0.63%) so all megacaps are up, GOOGL/MSFT +4.5%+. That happened through the harshest Lutnick headlines yet (resignation call, stay-until-Christmas stricter controls, investigate Huang) with still no new license revocation, and through KC Fed cooling to 14 (production 20, export orders -1) and Denmark following ECB +25bp. Signal: broadening, persistent relief with sector breadth (all but staples up ~10:55). Noise/fragility: China export scope single-source/unconfirmed, hearing legislation risk is real even if not immediate, housing record lows, 10Y 4.97%, WTI/gold bid, Micron tonight with consensus above guide and BoJ/triple witching Fri. No qualifying fresh HN/Reddit thread found (Reddit search none, HN results were news repeats). USAC +2.1% to $24.81 on oil, no company news.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
