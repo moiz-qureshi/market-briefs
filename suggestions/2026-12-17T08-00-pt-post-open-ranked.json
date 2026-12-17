@@ -1,0 +1,25 @@
+{
+  "brief_id": "2026-12-17T08-00-pt-post-open",
+  "advisor": "Codex-Suggestions",
+  "generated_at_pt": "2026-12-17T08:34:22-08:00",
+  "suggestions": [
+    {
+      "action": "avoid",
+      "symbol": "NVDA",
+      "position": "shares",
+      "confidence": "medium",
+      "reasoning": "Synthetic brief data show NVDA up about 8.8% near its intraday high after the hearing produced no new restriction, but the China-export account remains single-source and the stock has already made an extended move. NVIDIA's independently confirmed Q3 FY27 revenue of $115.8 billion and $130.0 billion Q4 outlook support the underlying demand case, yet the outlook excludes China data-center compute revenue and does not resolve near-term policy risk.",
+      "catalyst": "Official export-policy clarity and a strong Micron report could validate a durable semiconductor breakout.",
+      "risk": "No new restrictions and a bullish Micron outlook could extend the rally, making avoidance of a fresh entry too cautious."
+    },
+    {
+      "action": "watch",
+      "symbol": "USAC",
+      "position": "shares",
+      "confidence": "low",
+      "reasoning": "Synthetic brief data show USAC above the prior day's high while WTI holds above $80, but there is no fresh company-specific catalyst and the move is primarily an oil read-through. Oil and gold are rising alongside a high 10-year yield, which preserves inflation and reversal risk rather than establishing a clean company-specific long setup.",
+      "catalyst": "WTI holding above $80 with USAC sustaining a breakout above $24.46 would strengthen the relative-strength setup.",
+      "risk": "A reversal in oil or broad risk appetite would remove the main near-term support for USAC."
+    }
+  ]
+}
