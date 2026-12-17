@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-17T04-00-pt-premarket.json",
+    "brief_id": "2026-12-17T04-00-pt-premarket",
+    "generated_at_pt": "2026-12-17T04:00:00-08:00",
+    "type": "premarket"
+  },
+  {
     "file": "2026-12-16T09-00-pt-post-open.json",
     "brief_id": "2026-12-16T09-00-pt-post-open",
     "generated_at_pt": "2026-12-16T09:00:00-08:00",
@@ -150,12 +156,6 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-10T09-00-pt-post-open.v1.json",
-    "brief_id": "2026-12-10T09-00-pt-post-open",
-    "generated_at_pt": "2026-12-10T09:00:00-08:00",
-    "type": "post-open"
-  },
-  {
     "file": "2026-12-10T08-00-pt-post-open.json",
     "brief_id": "2026-12-10T08-00-pt-post-open",
     "generated_at_pt": "2026-12-10T08:00:00-08:00",
@@ -282,12 +282,6 @@
     "type": "premarket"
   },
   {
-    "file": "2026-12-07T06-00-pt-premarket.v1.json",
-    "brief_id": "2026-12-07T06-00-pt-premarket",
-    "generated_at_pt": "2026-12-07T06:00:00-08:00",
-    "type": "premarket"
-  },
-  {
     "file": "2026-12-07T05-00-pt-premarket.json",
     "brief_id": "2026-12-07T05-00-pt-premarket",
     "generated_at_pt": "2026-12-07T05:00:00-08:00",
@@ -306,12 +300,6 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T09-00-pt-post-open.v1.json",
-    "brief_id": "2026-12-04T09-00-pt-post-open",
-    "generated_at_pt": "2026-12-04T09:00:00-08:00",
-    "type": "post-open"
-  },
-  {
     "file": "2026-12-04T08-00-pt-post-open.json",
     "brief_id": "2026-12-04T08-00-pt-post-open",
     "generated_at_pt": "2026-12-04T08:00:00-08:00",
@@ -324,19 +312,7 @@
     "type": "post-open"
   },
   {
-    "file": "2026-12-04T07-00-pt-post-open.v1.json",
-    "brief_id": "2026-12-04T07-00-pt-post-open",
-    "generated_at_pt": "2026-12-04T07:00:00-08:00",
-    "type": "post-open"
-  },
-  {
     "file": "2026-12-04T06-00-pt-premarket.json",
-    "brief_id": "2026-12-04T06-00-pt-premarket",
-    "generated_at_pt": "2026-12-04T06:00:00-08:00",
-    "type": "premarket"
-  },
-  {
-    "file": "2026-12-04T06-00-pt-premarket.v1.json",
     "brief_id": "2026-12-04T06-00-pt-premarket",
     "generated_at_pt": "2026-12-04T06:00:00-08:00",
     "type": "premarket"
@@ -358,5 +334,29 @@
     "brief_id": "2026-12-03T09-00-pt-post-open",
     "generated_at_pt": "2026-12-03T09:00:00-08:00",
     "type": "post-open"
+  },
+  {
+    "file": "2026-12-03T08-00-pt-post-open.json",
+    "brief_id": "2026-12-03T08-00-pt-post-open",
+    "generated_at_pt": "2026-12-03T08:00:00-08:00",
+    "type": "post-open"
+  },
+  {
+    "file": "2026-12-03T07-00-pt-post-open.json",
+    "brief_id": "2026-12-03T07-00-pt-post-open",
+    "generated_at_pt": "2026-12-03T07:00:00-08:00",
+    "type": "post-open"
+  },
+  {
+    "file": "2026-12-03T06-00-pt-premarket.json",
+    "brief_id": "2026-12-03T06-00-pt-premarket",
+    "generated_at_pt": "2026-12-03T06:00:00-08:00",
+    "type": "premarket"
+  },
+  {
+    "file": "2026-12-03T05-00-pt-premarket.json",
+    "brief_id": "2026-12-03T05-00-pt-premarket",
+    "generated_at_pt": "2026-12-03T05:00:00-08:00",
+    "type": "premarket"
   }
 ]
