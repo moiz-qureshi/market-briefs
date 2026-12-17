@@ -1,0 +1,109 @@
+{
+  "brief_id": "2026-12-17T06-00-pt-premarket",
+  "generated_at_pt": "2026-12-17T06:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.69,
+    "sp500_futures_pct": 1.31,
+    "nasdaq100_futures_pct": 1.95,
+    "sp500_vs_record_pct": null,
+    "vix": 22.12,
+    "vix_change": -1.65,
+    "treasury_10y_pct": 4.958,
+    "treasury_10y_change_bps": 1.7,
+    "sp500_advance_decline": "1.5:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Wed Dec 16): S&P +1.17% to 6,974.08, Nasdaq +1.48%, Dow +0.43%, SOX ~+6%; breadth 304 advancers vs 198 decliners (~1.5:1), 8 of 11 sectors up, only 28.8% of S&P above 50-day. No sourced volume vs 20d. VIX 22.12 early Thu (-6.94% cited, vs 23.77 Wed close). Futures 8:00 a.m. ET Thu ES +1.31%, NQ +1.95%, YM +0.69%. 10Y 4.958% late premarket (+1.7bp vs prior brief 4.941%).",
+    "wti_usd": 80.01,
+    "wti_day_pct": 2.66,
+    "gold_usd": 3700.5,
+    "gold_day_pct": 1.7,
+    "btc_usd": 45780.0,
+    "notes": "Thu 6am PT / 9am ET, 30 min to open. ECB hiked +25bp to 2.75% as expected; BoE held 4% 5-4 earlier. 8:30 ET data: claims 181K, permits/starts 1.191M, Philly Fed 2.3, import prices +0.8%. Lutnick 9am ET now; Micron after close; BoJ/triple witching Fri."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures held strong into the final premarket hour: at 8:00 a.m. ET S&P +1.31% (7,124.75), Nasdaq-100 +1.95% (27,038), Dow +0.69% (48,655), after Wed S&P +1.17% to 6,974.08.",
+      "why_it_matters": "Gap puts cash S&P above 7,000 at open if held, still Nasdaq/chip-led over Dow.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://aipulse24.net/en/news/market-brief-u-s-stocks-pre-market-december-17-2026-nasdaq"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "ECB raised all three key rates 25bp Thu as expected: deposit facility to 2.75%, main refinancing 2.90%, marginal lending 3.15%, effective Dec 23; staff inflation seen averaging 3.1% in 2026 and 2027 on persistent energy shock. Lagarde press conference 14:45 CET. Earlier BoE held at 4.0% 5-4 vs priced hike, Feb hike possible.",
+      "why_it_matters": "In-line ECB removes surprise but confirms global tightening path; BoE delay is the dovish offset.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "8:30 a.m. ET US data split hawkish/weak: initial claims fell 14K to 181K vs ~195K expected (4-wk avg 187K, lowest since 1969 cited); Nov housing starts 1.191M -7.1% and permits 1.191M -8.2% vs ~1.31M expected, lowest permits since Apr 2020; Philly Fed 2.3 vs ~12.3 expected; import prices +0.8% vs -0.4% expected, +9.7% y/y. Fed's Hammack said a few more hikes needed in 2027.",
+      "why_it_matters": "Tight labor + hot import prices argue against relief on rates, while housing/factory weakness shows rate bite \u2014 stagflationary mix into open.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://globaleye24.com/news/us-jobless-claims-fall-to-181k-as-housing-and-philly-fed-disappoint-5831"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA ~+5.0% premarket $129.22 at 8:00 a.m. ET after Wed +3.41% to $123.28; Lutnick Senate Banking testimony on export controls starts 9:00 a.m. ET, saying Commerce shut down unlicensed H20 sales and blocked Megaspeed. Beijing chip readout remains narrowed to non-elite, no US policy change confirmed, Anthropic ~$17B financing reported not finalized. Q3 FY27 EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "China scope is single-source/unconfirmed and contradicted on policy change \u2014 treat as fragile; hearing headlines land right before open.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-17-2026-12385241"
+    },
+    {
+      "ticker": "META",
+      "headline": "All Mag 7 green at 8:00 a.m. ET: NVDA +5.01% $129.22, TSLA +2.94% $374.12, GOOGL +2.17% $271.66, MSFT +1.62% $428.71, AMZN +1.56% $254.00, META +1.48% $688.31, AAPL +0.57% $328.36. Recent earnings: META EPS $7.40 rev $64.601B; MSFT $4.89/$92.279B; AMZN $1.89/$201.944B; AAPL $2.10/$114.477B.",
+      "why_it_matters": "Megacap breadth broad, AAPL still laggard; move is beta/chip-led, not single-name earnings.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://aipulse24.net/en/news/market-brief-u-s-stocks-pre-market-december-17-2026-nasdaq"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Single-stock premarket: Moderna +21.8% at 8:54 a.m. ET ($269) on Merck/Moderna Phase 2 intismeran+Keytruda bladder-cancer trial meeting expansion criteria, no numerical efficacy disclosed, Merck +~3-3.7%; Accenture faded to +1.0% at 8:52 a.m. ET ($223.10) after +6.5% earlier on Q1 FY27 rev $19.44B/EPS $4.06 beat; Lennar -7.6% at 8:54 a.m. ET ($64.64) after Q4 EPS $0.79/rev $7.65B miss.",
+      "why_it_matters": "MRNA is idiosyncratic biotech gap; ACN fade and LEN slide show earnings beats not holding / housing pressure persisting.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22MRNA%22"
+    },
+    {
+      "ticker": "AAPL",
+      "headline": "Apple-Micron ~$8.5B US-made LPDDR5X deal carried forward (production 2028); Micron reports after Thu close, Visible Alpha consensus cited $62.29B revenue vs company guide $61.5B +/-$1.5B, non-GAAP EPS $38.15 +/-$1.00, prior quarter $54.23B/$33.42; MU +>2% premarket, +~180% YTD cited.",
+      "why_it_matters": "Micron print/guide tonight is hard test for two-day chip rally; Apple deal is sentiment, not near-term revenue.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-17-2026-12385241"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset into open: 10Y 4.958%, WTI >$80 +~3% (table $80.01 +2.66%), Brent ~$87.83-88, gold >$3,700 +~1.7-2%, BTC ~$45,780 +~4% 24h, VIX ~22.12. Jan Fed hike odds cited 85.8-88.2% earlier this morning.",
+      "why_it_matters": "Equities gapping up into rising yields, oil and gold \u2014 relief rally, not a rates all-clear.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-17-2026-12385241"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 17. Wed close $24.30 +1.50% (range $23.83-24.46). Q3 2026 EPS $0.33 vs 26c est, revenue $357.2M (Nov 3), 2026 adj. EBITDA guide narrowed $770-780M. WTI >$80/Hormuz risk is near-term read-through; weak housing/permits is demand headwind context.",
+    "sentiment": "positive",
+    "source": "https://nexqual.com/USAC"
+  },
+  "watch_next": [
+    "Lutnick testimony from 9:00 a.m. ET \u2014 any license-revocation/export headline vs NVDA +~5%.",
+    "Cash open: S&P holding above 7,000, Dow/Russell participation vs Nasdaq, AAPL lag.",
+    "Lagarde 14:45 CET guidance on early-2027 ECB hikes; 10Y near 4.96%.",
+    "Pending home sales 10:00 a.m. ET after permits/starts miss; Lennar/housing reaction.",
+    "ACN holding any gain after fading +6.5% to +1.0% premarket; MRNA gap hold.",
+    "Micron after close vs $61.5B/$38.15 guide and $62.29B consensus cited.",
+    "WTI >$80/Brent ~$88; USAC vs Wed $24.46 high. BoJ and triple witching Fri."
+  ],
+  "analysis": "What changed vs 5am PT brief: ECB delivered expected +25bp to 2.75% with 3.1% inflation forecasts, and 8:30 ET data landed stagflationary \u2014 claims 181K (tight), import prices +0.8%/+9.7% y/y (hot), but permits/starts both 1.191M and Philly Fed 2.3 (weak), plus Hammack hawkish. Futures barely blinked (ES +1.31%, NQ +1.95% at 8am ET), all Mag 7 green, NVDA +5% into Lutnick at 9am ET. Signal: chip/megacap bid broadening and BoE delay; ACN fade from +6.5% to +1.0% warns earnings enthusiasm is selective. Noise/fragility: NVDA China scope single-source/unconfirmed, Anthropic financing unfinalized, MRNA +22% on no numerical efficacy, 10Y 4.958%, WTI >$80, gold >$3,700, prior breadth only 304/198 with 28.8% above 50-day. No qualifying fresh HN/Reddit thread found this hour beyond prior brief's HN framing. USAC quiet, oil read-through positive.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
