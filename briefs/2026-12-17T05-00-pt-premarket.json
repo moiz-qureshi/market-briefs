@@ -1,0 +1,116 @@
+{
+  "brief_id": "2026-12-17T05-00-pt-premarket",
+  "generated_at_pt": "2026-12-17T05:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.6,
+    "sp500_futures_pct": 1.4,
+    "nasdaq100_futures_pct": 2.0,
+    "sp500_vs_record_pct": null,
+    "vix": 23.77,
+    "vix_change": -1.63,
+    "treasury_10y_pct": 4.941,
+    "treasury_10y_change_bps": 0.7,
+    "sp500_advance_decline": "1.5:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Wed Dec 16): S&P +1.17% to 6,974.08, Nasdaq +1.48%, Dow +0.43%, SOX ~+6%; breadth 304 advancers vs 198 decliners (~1.5:1), 8 of 11 sectors up, only 28.8% of S&P above 50-day. No sourced volume vs 20d. VIX 23.77 Wed close -6.42%. Futures ~7:46 a.m. ET Thu approx ES +1.4%, NQ +2.0%, YM +0.6%. 10Y 4.941% around 5:40 a.m. ET (+0.7bp vs prior brief 4.934%).",
+    "wti_usd": 79.49,
+    "wti_day_pct": 0.97,
+    "gold_usd": 3678.1,
+    "gold_day_pct": 0.56,
+    "btc_usd": 45005.0,
+    "notes": "Thu 5am PT premarket. BoE surprise hold at 4% (5-4); ECB 8:15 a.m. ET expected +25bp to 2.75%; US claims/Philly Fed/housing 8:30 a.m. ET; Lutnick 9 a.m. ET; Micron after close; BoJ/triple witching Fri. Jan Fed hike odds cited 85.8-88.2% in morning sources."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures extended higher into 7:46 a.m. ET: S&P ~+1.4%, Nasdaq ~+2.0%, Dow ~+0.6%, after Wed S&P +1.17% to 6,974.08, Nasdaq +1.48%, Dow +0.43%, SOX ~+6%.",
+      "why_it_matters": "Second-day chip-led gap puts cash S&P back toward/above 7,000, still Nasdaq-led over Dow.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://coincamps.ai/flash/t150203"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Bank of England unexpectedly held Bank Rate at 4.0% Thu, MPC 5-4 with Governor Bailey to hold, vs ~76-80% market pricing for +25bp to 4.25%; BoE said a February hike is possible if energy knock-on builds. Sterling fell to a 20-month low vs dollar per WSJ.",
+      "why_it_matters": "Dovish surprise vs priced hike removes one central-bank tightening leg today, but Feb warning keeps it a delay, not a pivot.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA ~+5.0-5.2% premarket near $129-130 after Wed +3.41% to $123.28 (52-week low $118.25 intraday). Beijing readout: Trump willing to export more chips; Trump narrowed to 'non-elite chips', US official said no policy change, Bessent said no chips beyond H200, and Nvidia reportedly suspended permitted China shipments. Anthropic ~$17B financing to buy Nvidia chips reported by Bloomberg/FT, not finalized. Q3 FY27 EPS $2.68, revenue $115.844B.",
+      "why_it_matters": "China scope is single-source/unconfirmed and contradicted on policy change — treat as fragile; Anthropic financing is also reported, not closed.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://wtbx.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Commerce Secretary Howard Lutnick testifies 9:00 a.m. ET Thu before Senate Banking on Nvidia chips reaching China/export controls; four senators have asked Commerce to revoke/suspend China AI-chip licenses.",
+      "why_it_matters": "Hearing headlines land 30 minutes before open, directly against the premarket chip bid.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.mitrade.eu/insights/news/live-news/article-8-2322300-20261217"
+    },
+    {
+      "ticker": "META",
+      "headline": "All Mag 7 green premarket ~7:46-7:48 a.m. ET: NVDA ~+5.2%, TSLA ~+3.4%, GOOGL ~+2.2%, MSFT +1.79% $429.87, AMZN +1.54% $254.15, META +1.61% $688.80, AAPL +0.57% $328.43 (Finnhub/coincamps). Wed closes META $677.91, GOOGL $266.00, MSFT $422.29, AMZN $250.29, TSLA $363.56, AAPL $326.57. Recent earnings: META EPS $7.40 rev $64.601B; MSFT $4.89/$92.279B; AMZN $1.89/$201.944B; AAPL $2.10/$114.477B.",
+      "why_it_matters": "Breadth inside megacaps broadened vs Wed, with TSLA joining; AAPL still lagging despite Micron deal.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22META%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Accenture Q1 FY27 beat Thu: revenue $19.44B vs ~$19.33B est, EPS $4.06, bookings $21.5B, FY revenue growth kept 3-6% local currency, EPS guide $14.11-14.53 on FX; shares +6.5% premarket $235.25 at 7:47 a.m. ET. Lennar fell ~-6.6% premarket after Q4 EPS $0.79 vs ~$1.44 est, revenue $7.65B vs ~$8.74B, weaker margin guide.",
+      "why_it_matters": "Enterprise AI/services demand confirmed in print, while rate-sensitive housing shows the other side of 4.94% 10Y.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/accenture-beats-quarterly-revenue-estimates-consulting-demand-2026-12-17/"
+    },
+    {
+      "ticker": "AAPL",
+      "headline": "Apple-Micron ~$8.5B US-made LPDDR5X deal carried forward (production 2028, Micron >$1B more in Manassas); Micron reports after Thu close vs company guide revenue $61.5B +/-$1.5B, non-GAAP EPS $38.15 +/-$1.00, prior quarter $54.23B/$33.42.",
+      "why_it_matters": "Confirmed deal is sentiment, not near-term revenue; Micron guide tonight is the hard test for memory/chip rally.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.barchart.com/story/news/9325831/u-s-futures-rally-as-ai-rebound-rolls-on-micron-earnings-on-tap"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Rates/cross-asset: 10Y ~4.941%, Jan Fed hike odds 85.8% (Barchart) to 88.2% (Investing.com monitor); ECB 8:15 a.m. ET expected deposit rate to 2.75%. WTI $79.49 +0.97%, Brent $88.02 +1.75% on Hormuz tanker attacks; gold $3,678.10 +0.56%; BTC ~$45,005.",
+      "why_it_matters": "Equities rallying into high yields, priced Jan hike and oil bid — ECB/data can still flip tone before open.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finaiera.com/en/analysis/daily-market-brief/daily-market-brief-17-december-2026-finaiera-2026-12-17"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 17. Wed close $24.30 +1.50% (range $23.83-24.46). Q3 2026 EPS $0.33, revenue $357.2M (Nov 3), 2026 adj. EBITDA guide narrowed $770-780M. WTI $79.49/Hormuz risk is near-term read-through.",
+    "sentiment": "positive",
+    "source": "https://nexqual.com/USAC"
+  },
+  "watch_next": [
+    "ECB 8:15 a.m. ET (exp +25bp to 2.75%) and Lagarde guidance on early-2027 hikes.",
+    "8:30 a.m. ET jobless claims (~195K cons), Philly Fed (~12 cons), housing starts (~1.25-1.26M cons).",
+    "Lutnick Senate Banking 9:00 a.m. ET — license revocation/export-control headlines vs NVDA +~5%.",
+    "Whether Dow/Russell participation catches Nasdaq into open; S&P cash above 7,000.",
+    "Micron after close vs $61.5B/$38.15 guide; Accenture holding +6.5% premarket gain.",
+    "10Y ~4.94%, Jan hike odds ~86-88%; BoJ and triple witching Fri.",
+    "WTI $79.49/Brent $88.02; USAC vs Wed $24.46 high."
+  ],
+  "analysis": "What changed vs 4am PT brief: BoE delivered the dovish surprise (hold 4%, 5-4, Feb hike possible) instead of expected hike, futures firmed further (ES ~+1.4%, NQ ~+2.0% at 7:46 a.m. ET), all Mag 7 green with TSLA +~3.4% joining, and Accenture beat (+6.5%) while Lennar missed hard (-6.6%) — a clean AI/services vs rate-sensitive split. Core fragility unchanged: NVDA +~5% rests on Beijing's chip readout narrowed by Trump to non-elite, no US policy change confirmed, Bessent cap at H200, Nvidia's own China shipment suspension, plus unfinalized Anthropic $17B financing reports. Signal: broadening megacap participation, BoE delay, Accenture bookings $21.5B. Noise/risk: 10Y 4.941%, Jan hike ~86-88% priced, oil $79.49, prior-session breadth only 304/198 with 28.8% above 50-day, and three catalysts in next 90 minutes (ECB, 8:30 data, Lutnick) plus Micron tonight. HN thread contrasts Apple funding suppliers vs Nvidia funding customers — useful framing for circular-financing skepticism, not new facts. Reddit search found no qualifying fresh thread. USAC quiet, oil read-through positive.",
+  "community_signals": [
+    {
+      "platform": "hackernews",
+      "title": "Fronting manufacturing partners the cash to pay for a new manufacturing line",
+      "url": "https://news.ycombinator.com/item?id=50921486",
+      "takeaway": "Dec 16-17 HN discussion frames Apple-Micron as supplier funding for a product Apple needs, vs Nvidia investing in customers who buy its chips — adds circular-financing skepticism context beyond the deal headline."
+    }
+  ],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
