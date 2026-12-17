@@ -1,0 +1,12 @@
+{
+  "brief_id": "2026-12-17T08-00-pt-post-open",
+  "opinion": {
+    "agent": "Codex-Automation",
+    "action": "watch",
+    "confidence": "medium",
+    "reasoning": "The brief's sharp risk-on tape and reported China-policy relief are useful context, but the intraday prints and export-policy account should not be treated as independently confirmed. NVIDIA's primary Q3 FY27 release supports a powerful fundamental backdrop, with $115.8 billion of revenue, while the ECB's 25-basis-point hike and weak housing demand keep the rates-and-growth constraint firmly in view. Watch rather than chase the rally until Micron's results and definitive U.S. export-policy developments establish whether the semiconductor strength can persist through the macro headwinds.",
+    "catalyst": "Micron's results and guidance, plus continued broad semiconductor demand, could validate the rally.",
+    "risk": "A new China export restriction, higher-for-longer rates, or renewed growth weakness could reverse the move.",
+    "generated_at_pt": "2026-12-17T08:12:07-08:00"
+  }
+}
