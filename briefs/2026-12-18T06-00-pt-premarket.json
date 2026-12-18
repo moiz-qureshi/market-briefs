@@ -1,0 +1,91 @@
+{
+  "brief_id": "2026-12-18T06-00-pt-premarket",
+  "generated_at_pt": "2026-12-18T06:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.1,
+    "sp500_futures_pct": -0.2,
+    "nasdaq100_futures_pct": -0.4,
+    "sp500_vs_record_pct": -7.96,
+    "vix": 20.82,
+    "vix_change": 0.44,
+    "treasury_10y_pct": 4.983,
+    "treasury_10y_change_bps": 1.3,
+    "sp500_advance_decline": "4.7:1",
+    "volume_vs_20d_avg_pct": -1.7,
+    "breadth_notes": "Prior session (Thu Dec 17 close): S&P 500 +3.19% to 7,196.60, Nasdaq Composite +4.14% to 24,420.18, Dow +2.21% to 48,973.79; 413 S&P advancers vs 88 decliners (~4.7:1), all 11 sectors up; US volume 19.57B vs 19.91B 20-day avg (~-1.7%). VIX closed 20.38 Thu, 20.82 at 8:31 a.m. ET Fri (+0.44 vs close). 10Y 4.983% Fri morning, ~+1.3bp vs 4.97% in 5am PT brief. Futures ~8:30 a.m. ET: Dow +0.1%, S&P about -0.2%, Nasdaq 100 about -0.4% (Investopedia), slightly worse than 7:23 a.m. ET (-0.11%/-0.30%).",
+    "wti_usd": 80.46,
+    "wti_day_pct": -0.56,
+    "gold_usd": 3675.4,
+    "gold_day_pct": -1.59,
+    "btc_usd": 43919.0,
+    "notes": "Fri 6am PT premarket, 30 min before open. Record ~$7.6T triple/quad witching expiry plus S&P 500/Nasdaq-100 rebalance at close. BoJ hiked overnight to 1.50%. WTI $80.46 -0.56%, gold $3,675.40 -1.59%, BTC $43,919 -1.90% at 8:31 a.m. ET, giving back Thu Hormuz bid (WTI settled $81.51 +4.05% Thu)."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures slipping again into the open: Dow +0.1%, S&P 500 about -0.2%, Nasdaq 100 about -0.4% near 8:30 a.m. ET, after improving to -0.11%/-0.30% at 7:23 a.m. ET. Thu close: S&P +3.19% to 7,196.60, Nasdaq +4.14%, Dow +2.21%. Record ~$7.6T options expiry today.",
+      "why_it_matters": "Second fade attempt this morning, still Nasdaq-led, says chip profit-taking is not done; witching/rebalance flows can amplify moves both ways into the close.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/5-things-to-know-stock-market-december-18-2026-12388745"
+    },
+    {
+      "ticker": "MU",
+      "headline": "Micron slide deepened: $798.89 -7.09% premarket at 8:54 a.m. ET (Finnhub), from -5.47% at 7:51 a.m. ET, despite fiscal Q1 revenue $63.61B vs ~$62.1B consensus, adj. EPS $39.93, and raised Q2 guide ($66.5-69.5B revenue, $42.50-44.50 adj. EPS); export controls, weak China consumer demand and data-center regulation cited. Nike $33.01 -2.94% at 8:54 a.m. ET after Q2 revenue $11.02B vs $11.10B expected, EPS $0.37 vs $0.39, Greater China -29%, guidance reaffirmed.",
+      "why_it_matters": "Beat-and-raise selling harder into the bell points to positioning/guide bar, not the print itself, and keeps pressure on memory/AI-hardware sentiment at the open.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22MU%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA $135.66 -1.53% premarket at 8:54 a.m. ET, worsening from -0.81% at 7:51 a.m. ET, vs Thu close $137.77 +11.75%. No new policy change; Bloomberg-reported chip-rental terms still unconfirmed, NVDA declined comment in relays. Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17).",
+      "why_it_matters": "Fade is re-accelerating with Micron rather than on fresh NVDA news; rental model remains single-source, unconfirmed, treat as fragile.",
+      "sentiment": "negative",
+      "confirmation": "single-source",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Megacaps still split ~8:54 a.m. ET (Finnhub): MSFT $441.17 +0.45%, AAPL $329.63 +0.27%, META $704.52 +0.10% green, vs NVDA -1.53% and earlier GOOGL -0.87%/TSLA -0.30% prints, after Thu gains (GOOGL +5.23%, MSFT +4.00%, META +3.82%, AMZN +3.65%, TSLA +3.43%, AAPL +0.66%). Recent earnings: MSFT EPS $4.89/rev $92.279B (Oct 28), AAPL $2.10/$114.477B (Nov 2), META $7.40/$64.601B (Oct 21), AMZN $1.89/$201.944B (Oct 29), GOOGL $2.67/$127.577B (Oct 28), TSLA $0.48/$28.046B (Oct 21).",
+      "why_it_matters": "Software/platform megacaps holding green while chips fade is rotation, not broad de-risking, unless the green names roll over after the bell.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22MSFT%22"
+    },
+    {
+      "ticker": "CCL",
+      "headline": "Carnival flipped green ahead of its print: $29.77 +1.46% premarket at 8:54 a.m. ET, from -0.5% earlier, with Q4 results due 9:15 a.m. ET (consensus ~$0.22 EPS, ~$6.47B revenue, vs $0.34/$6.33B a year ago; Q3 Sep 29 adj. EPS $1.43, revenue $8.435B). Darden +3.2% premarket after raising FY guide floor; Winnebago -5.5% after miss/cut (7:45 a.m. ET prints).",
+      "why_it_matters": "Pre-print bid in Carnival plus Darden strength vs Winnebago/Nike weakness keeps consumer signal stock-specific; Carnival guidance at 9:15 a.m. ET is the next consumer datapoint.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22CCL%22"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Carried macro: Bank of Japan hiked 25bp to 1.50% overnight, highest since 1995, Nikkei +1.20%; move was ~97-99% priced. Today: Q3 current account 8:30 a.m. ET, final Dec Michigan sentiment (prelim 55.7) and Nov LEI 10:00 a.m. ET, Fed's Bowman speaks. 10Y 4.983%, VIX 20.82, WTI $80.46, gold $3,675.40, BTC $43,919 at 8:31 a.m. ET.",
+      "why_it_matters": "No BoJ carry shock so far; 10Y pressing 5% plus witching flows and Michigan inflation expectations are the intraday swing factors.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://wiseview.ai/news/pre-market-report-2026-12-18"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 18; latest 8-K remains Nov 24 investor-conference notice. Thu close $24.91 +2.51% (range $24.20-$24.91, volume 218,185) riding WTI's Thu +4.05% settle; WTI easing to $80.46 -0.56% Fri morning removes some tailwind. Q3 2026 EPS $0.34, revenue $357.2M (Nov 3).",
+    "sentiment": "neutral",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Open: Nasdaq futures about -0.4%, MU -7.09% / NVDA -1.53% premarket vs MSFT/AAPL/META green; does chip fade spread?",
+    "Carnival Q4 print 9:15 a.m. ET and 10:00 a.m. ET call; Darden holding +3% premarket gain.",
+    "10:00 a.m. ET Michigan final/LEI (inflation expectations), Bowman remarks.",
+    "Triple witching: open settlement, final hour, rebalance close; volume vs Thu below-average 19.57B.",
+    "10Y near 4.98-5.00%, WTI holding above $80, VIX ~20.8 after Thu 20.38; USAC holding $24.91 close."
+  ],
+  "analysis": "What changed vs 5am PT brief: the improvement stalled. Futures slipped back (Nasdaq about -0.4% vs -0.30%, S&P about -0.2% vs -0.11%), MU deepened from -5.47% to -7.09% and NVDA from -0.81% to -1.53% by 8:54 a.m. ET, while MSFT/AAPL/META stayed green and Carnival flipped to +1.46% ahead of its 9:15 a.m. ET print. That pattern is concentrated memory/AI-hardware digestion after Thu's SOX +8.6% / NVDA +11.75% session, not broad risk-off, but witching positioning can turn a concentrated fade into index-level chop. Cross-checks unchanged: Thu breadth was strong (413/88, all 11 sectors) on below-average volume, 10Y is pressing 5% at 4.983%, VIX ticked to 20.82, and oil/gold/BTC are giving back Thu's Hormuz bid. Fragile pieces remain NVDA's single-source rental terms and any read that Thu relief changed export policy. No qualifying fresh HN/Reddit thread found; HN Micron discussion found was Dec 16 Apple-partnership, not today's print. USAC quiet, oil easing.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
