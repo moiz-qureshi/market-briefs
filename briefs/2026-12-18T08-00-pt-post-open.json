@@ -1,0 +1,91 @@
+{
+  "brief_id": "2026-12-18T08-00-pt-post-open",
+  "generated_at_pt": "2026-12-18T08:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.1,
+    "sp500_futures_pct": -0.2,
+    "nasdaq100_futures_pct": -0.4,
+    "sp500_vs_record_pct": -7.5,
+    "vix": 20.65,
+    "vix_change": 0.27,
+    "treasury_10y_pct": 4.993,
+    "treasury_10y_change_bps": 0.0,
+    "sp500_advance_decline": "3.1:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "10:19 a.m. ET: Dow +0.78% to 49,356.47, S&P 500 +0.49% to 7,231.64, Nasdaq +0.34% to 24,503.26. Breadth last sourced 9:45 a.m. ET: 380 advancers vs 123 decliners (~3.1:1), 10 of 11 sectors up, energy +1.36%, health care -0.83%. No sourced intraday volume vs 20-day avg. VIX 20.65 at ~9:05 a.m. ET (+0.27 vs Thu 20.38 close). 10Y 4.993% at 9:45 a.m. ET, unchanged vs 7am PT brief. Futures fields are ~8:30 a.m. ET pre-open prints; cash extended green after Michigan.",
+    "wti_usd": 80.75,
+    "wti_day_pct": -0.2,
+    "gold_usd": 3657.0,
+    "gold_day_pct": -2.08,
+    "btc_usd": 43979.0,
+    "notes": "Fri 8am PT post-open, ~90 min in. Record ~$7.6T quadruple witching expiry plus S&P 500/Nasdaq-100 rebalance at close; Anthropic slated to join Nasdaq-100 after close. WTI/gold/BTC/VIX are ~9:05 a.m. ET prints. BoJ hiked overnight to 1.50%."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Gains extended into late morning: 10:19 a.m. ET Dow +0.78% to 49,356.47, S&P 500 +0.49% to 7,231.64, Nasdaq +0.34% to 24,503.26, up from +0.37%/+0.25%/+0.18% at 9:45 a.m. ET. Indexes on track for a winning week and third straight gain.",
+      "why_it_matters": "Index absorbing a ~10% Micron drop and extending after 10 a.m. ET data says rotation, not de-risking, is still the tape; witching/rebalance flows remain the late-day swing factor.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://prod.chosunbiz.com/en/en-international/2026/12/19/P6BNWWKRPNHQBAYZ6LUSATM74Q/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Michigan final December sentiment 56.4 vs 55.7 prelim/consensus and 51.5 in November, highest since February; current conditions 52.9, expectations 58.7. 1-year inflation expectations unchanged at 3.5% (3.7% in Nov), 5-year steady at 3.2% (3.3% in Nov). Interviews Nov 17-Dec 14; at least 65% expect rates to rise in year ahead for fourth straight month.",
+      "why_it_matters": "Better sentiment with no upside surprise in inflation expectations removed the morning macro tail risk, helping indexes extend; 3.5% still above Feb 3.4%, so it does not argue against a hike on its own.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/"
+    },
+    {
+      "ticker": "MU",
+      "headline": "Micron deepened to $776.48 -9.69% at 10:57 a.m. ET (low $764.38), from -9.18% at 9:55 a.m. ET; Barron's/WSJ put slide near 10%/9.7% on growth-slowing and AI memory-peak concerns despite fiscal Q1 revenue $63.61B vs ~$62.1B consensus, adj. EPS $39.93 and raised Q2 guide. Sandisk/Nike also weak, Nike -4.7%.",
+      "why_it_matters": "Beat-and-raise selling toward -10% keeps the whisper-bar/positioning story intact and caps Nasdaq vs Dow, even as megacap platforms offset it.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22MU%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA recovered part of early fade: $136.73 -0.75% at 10:57 a.m. ET, from $135.53 -1.63% at 9:55 a.m. ET, vs Thu close $137.77 +11.75%. No new policy change this morning; carried Lutnick 'worthy of investigation' remarks and Bloomberg chip-rental terms remain unconfirmed. Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17).",
+      "why_it_matters": "Shrinking NVDA loss while MU stays near -10% separates memory digestion from broad AI de-risking; rental model remains single-source, unconfirmed, treat as fragile.",
+      "sentiment": "neutral",
+      "confirmation": "single-source",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "Megacaps broadly green ~10:57-10:58 a.m. ET (Finnhub): TSLA $387.50 +3.05%, MSFT $449.42 +2.33%, AAPL $335.91 +2.18%, AMZN $264.95 +2.13%, META $713.99 +1.45%, GOOGL $280.96 +0.37% (flipped green from -0.63% early), vs NVDA -0.75%. Recent earnings: MSFT EPS $4.89/rev $92.279B (Oct 28), AAPL $2.10/$114.477B (Nov 2), AMZN $1.89/$201.944B (Oct 29), META $7.40/$64.601B (Oct 21), TSLA $0.48/$28.046B (Oct 21), GOOGL $2.67/$127.577B (Oct 28).",
+      "why_it_matters": "All non-NVDA megacaps green, led by MSFT/TSLA/AAPL/AMZN, is the offset keeping SPY green; GOOGL flipping positive removes the early second drag.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22MSFT%22"
+    },
+    {
+      "ticker": "CCL",
+      "headline": "Carnival extended to +5.4% (Barron's) after record Q4 revenue $6.5B, adj. EPS $0.24 vs ~$0.22, FY27 guide ~$2.50, dividend +33% to $0.20; Royal Caribbean +4.6%, Norwegian +5.7%. Nike -4.7% after Q2 revenue $11.02B vs $11.10B, EPS $0.37 vs $0.39, Greater China -29%. Darden was +4.04% early on raised guide.",
+      "why_it_matters": "Consumer remains stock-specific: travel/dining strength vs Nike China weakness, consistent with Michigan sentiment improving but not booming.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.barrons.com/articles/stock-movers-3e361d68"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 18; latest earnings Q3 2026 EPS $0.34, revenue $357.2M (Nov 3). USAC $25.14 +0.92% at 10:57 a.m. ET (range $24.94-$25.28) vs Thu close $24.91 +2.51%, easing from $25.21 +1.20% early but holding above $25 with energy leading early.",
+    "sentiment": "positive",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Witching/rebalance close: final-hour volume and whether Dow-led gains hold; Anthropic Nasdaq-100 inclusion after close.",
+    "MU near -10%: stabilization or spillover to NVDA/Sandisk into afternoon.",
+    "10Y at 4.993% vs 5.00% line, VIX 20.65, WTI ~$80.75, gold $3,657.",
+    "Fed Bowman remarks; any follow-through from Michigan 56.4 print.",
+    "USAC holding above $25 after Thu $24.91 close."
+  ],
+  "analysis": "What changed vs 7am PT brief: Michigan final beat at 56.4 with inflation expectations steady (1y 3.5%, 5y 3.2%), and indexes extended by 10:19 a.m. ET (Dow +0.78%, S&P +0.49%, Nasdaq +0.34%). MU deepened to -9.69% at 10:57 a.m. ET, but NVDA loss shrank to -0.75% and every other covered megacap turned green, GOOGL included, so signal remains concentrated memory digestion after Thu SOX +8.6%/NVDA +11.75%, not broad risk-off. Carnival +5.4% vs Nike -4.7% keeps consumer stock-specific. Fragile pieces: NVDA rental terms single-source/unconfirmed, 10Y pressing 5%, and record witching/rebalance flows into the close. No qualifying fresh HN/Reddit thread found; Reddit search returned none and other community results were repeats/hype. USAC held above $25 with no company news.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
