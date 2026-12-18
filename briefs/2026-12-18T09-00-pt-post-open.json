@@ -1,0 +1,91 @@
+{
+  "brief_id": "2026-12-18T09-00-pt-post-open",
+  "generated_at_pt": "2026-12-18T09:00:00-08:00",
+  "type": "post-open",
+  "market_snapshot": {
+    "dow_futures_pct": 0.1,
+    "sp500_futures_pct": -0.2,
+    "nasdaq100_futures_pct": -0.4,
+    "sp500_vs_record_pct": -6.9,
+    "vix": 19.65,
+    "vix_change": -0.73,
+    "treasury_10y_pct": 4.99,
+    "treasury_10y_change_bps": 0.0,
+    "sp500_advance_decline": "3.1:1",
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Late morning: Investopedia (crawled 16:49 UTC) Dow +1.4% (~700 pts), S&P 500 +1.2%, Nasdaq +1.2%; SPY $727.61 +1.18% at 11:54 a.m. ET (Finnhub). Breadth last sourced 9:45 a.m. ET: 380 advancers vs 123 decliners (~3.1:1), 10 of 11 sectors up — stale vs late-morning extension, no fresher sourced breadth/volume vs 20-day avg. VIX 19.65 at ~10:14 a.m. ET (low 19.54), below 20 first time since Dec 10, -0.73 vs Thu 20.38 close. 10Y 4.99% unchanged vs Thu close / 8am PT brief. Futures fields are ~8:30 a.m. ET pre-open prints; cash surged after.",
+    "wti_usd": 82.05,
+    "wti_day_pct": 0.7,
+    "gold_usd": 3655.0,
+    "gold_day_pct": -2.2,
+    "btc_usd": 45200.0,
+    "notes": "Fri 9am PT post-open, 2.5h in. Record ~$7.6T quadruple witching expiry plus S&P 500/Nasdaq-100 rebalance at close; Anthropic to join Nasdaq-100 Monday/after close per reports. WTI/gold/BTC/10Y from Investopedia late-morning update."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Rally extended sharply late morning: Dow +1.4% (~700 points), S&P 500 +1.2%, Nasdaq Composite +1.2% (Investopedia, crawled 16:49 UTC), up from Dow +0.78%/S&P +0.49%/Nasdaq +0.34% at 10:19 a.m. ET. SPY $727.61 +1.18% at 11:54 a.m. ET. Indexes erasing early-week losses; Nasdaq was +3.5% for week coming into Friday, S&P +1.9%.",
+      "why_it_matters": "A +1.2% S&P/Nasdaq tape absorbing Micron -8%+ is broad risk-on/oversold buying, not just rotation; witching/rebalance close is now the main reversal risk.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12182026-12392245"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "NY Fed President Williams said Friday AI investment is a 'pretty significant and more persistent demand shock' pushing up prices and implying somewhat higher rates; markets priced ~85% chance of January hike (CME FedWatch via CNBC relays). Nov LEI fell 0.5% to 98.8 (Oct -0.2% rev.), 6-month change -0.6%. Carried: Michigan final Dec sentiment 56.4, 1y inflation expectations 3.5%, 5y 3.2%. VIX broke below 20 (19.65 ~10:14 a.m. ET) first time since Dec 10.",
+      "why_it_matters": "Hawkish Williams + soft LEI did not dent the rally and VIX fell below 20, so positioning/oversold flow is dominating rates fear intraday — fragile if 10Y pushes through 5%.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://globaleye24.com/news/ny-feds-williams-says-rates-will-likely-have-to-rise-as-ai-spending-lifts-5962"
+    },
+    {
+      "ticker": "MU",
+      "headline": "Micron recovered off lows but still deep red: $788.03 -8.35% at 11:54 a.m. ET (low $764.38), from -9.69% at 10:57 a.m. ET, despite fiscal Q1 revenue $63.61B vs ~$62.1B consensus, adj. EPS $39.93 and raised Q2 guide. Sandisk -10%, SK Hynix nearly -6%, memory ETF -7% (Investopedia).",
+      "why_it_matters": "Memory still the isolated drag; MU lifting from -10% toward -8% helps Nasdaq extend, but beat-and-raise selling keeps the whisper-bar story intact.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22MU%22"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA flipped green late morning: $138.20 +0.31% at 11:54 a.m. ET, from $136.73 -0.75% at 10:57 a.m. ET and Thu close $137.77 +11.75%. No new policy change this morning; carried Lutnick 'worthy of investigation' remarks and Bloomberg chip-rental terms remain unconfirmed. Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17). Anthropic +3%+ ahead of Nasdaq-100 inclusion.",
+      "why_it_matters": "NVDA green while MU stays -8% separates memory digestion from broad AI de-risking; rental model remains single-source, unconfirmed, treat as fragile.",
+      "sentiment": "positive",
+      "confirmation": "single-source",
+      "source": "https://finnhub.io/?q=%22NVDA%22"
+    },
+    {
+      "ticker": "MSFT",
+      "headline": "All covered megacaps green ~11:54 a.m. ET (Finnhub): TSLA $391.12 +4.01%, AAPL $338.29 +2.91%, AMZN $266.04 +2.55%, MSFT $449.85 +2.42%, META $712.00 +1.17%, GOOGL $281.67 +0.62%, NVDA +0.31%. Recent earnings: MSFT EPS $4.89/rev $92.279B (Oct 28), AAPL $2.10/$114.477B (Nov 2), AMZN $1.89/$201.944B (Oct 29), META $7.40/$64.601B (Oct 21), TSLA $0.48/$28.046B (Oct 21), GOOGL $2.67/$127.577B (Oct 28).",
+      "why_it_matters": "Uniform megacap green, led by TSLA/AAPL/AMZN/MSFT, is the engine of the +1.2% index move; no single-name drag left ex-memory.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://finnhub.io/?q=%22MSFT%22"
+    },
+    {
+      "ticker": "CRWD",
+      "headline": "Cybersecurity led S&P gainers: CrowdStrike/Fortinet roughly +9% and Palo Alto +7% late morning (Investopedia; CRWD $258.31 +7.14% at 11:54 a.m. ET Finnhub), Cisco/IBM +4% leading Dow. Relays cite BofA reinstating Buy ratings, Wells Fargo/Wedbush 2027 outlooks naming cyber a winner on AI-threat demand. Nike -4% leading Dow decliners after disappointing results.",
+      "why_it_matters": "Rotation inside tech toward AI-defense software, not out of tech, explains Dow/S&P strength while chips lag; analyst-note driven, so follow-through depends on 2027 orders.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12182026-12392245"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 18; latest earnings Q3 2026 EPS $0.34, revenue $357.2M (Nov 3). USAC $25.16 +1.00% at 11:51 a.m. ET (range $24.94-$25.28) vs Thu close $24.91 +2.51%, holding above $25 as WTI rose to $82.05 +0.7%.",
+    "sentiment": "positive",
+    "source": "https://finnhub.io/?q=%22USAC%22"
+  },
+  "watch_next": [
+    "Witching/rebalance close: final-hour volume and whether +1.2% S&P/Nasdaq gains hold; Anthropic Nasdaq-100 inclusion.",
+    "MU stabilization from -8.35% and NVDA holding green into afternoon.",
+    "10Y at 4.99% vs 5.00% line, VIX below 20, WTI $82.05, gold $3,655 -2.2%, BTC $45,200.",
+    "Williams hawkish AI-inflation framing vs PCE/GDP Wed Dec 23; January hike pricing ~85%.",
+    "USAC holding above $25 after Thu $24.91 close."
+  ],
+  "analysis": "What changed vs 8am PT brief: the tape accelerated from Dow +0.78%/S&P +0.49% at 10:19 a.m. ET to Dow +1.4%/S&P and Nasdaq +1.2% late morning, SPY +1.18% at 11:54 a.m. ET, even as NY Fed's Williams tied AI spending to persistent inflation/higher rates and Nov LEI fell 0.5%. VIX breaking below 20 (19.65) confirms hedges coming off. MU recovered to -8.35% from near -10% and NVDA flipped to +0.31%, with every covered megacap green and cybersecurity (CRWD/FTNT ~+9%, PANW +7% on BofA/Wells/Wedbush 2027 notes) leading — signal is rotation within tech plus oversold buying, not broad de-risking. Fragile pieces: NVDA rental terms single-source/unconfirmed, 10Y at 4.99%, Michigan inflation expectations still 3.5%, and record witching/rebalance flows into the close. No qualifying fresh HN/Reddit thread found; Reddit search returned none, HN results were Dec 16 or older. USAC held above $25 with no company news.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
