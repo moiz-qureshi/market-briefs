@@ -1,0 +1,92 @@
+{
+  "brief_id": "2026-12-21T05-00-pt-premarket",
+  "generated_at_pt": "2026-12-21T05:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.39,
+    "sp500_futures_pct": 0.51,
+    "nasdaq100_futures_pct": 0.42,
+    "sp500_vs_record_pct": null,
+    "vix": 17.6,
+    "vix_change": 0.21,
+    "treasury_10y_pct": 4.995,
+    "treasury_10y_change_bps": 1.0,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Fri Dec 18): S&P 500 +1.46% to 7,301.33, Nasdaq +1.92% to 24,888.18, Dow +1.23% to 49,574.63, best 3-day run since April 2025, all 11 sectors higher Thu/Fri, VIX closed 17.39 (-2.99). No sourced Fri advance/decline or volume vs 20-day avg. Premarket breadth 7:31 a.m. ET Mon: 69 of 118 large US stocks higher, 48 lower (Swingfolio). Futures 7:22 a.m. ET; VIX/10Y/commodities 7:22-7:40 a.m. ET.",
+    "wti_usd": 81.09,
+    "wti_day_pct": 0.5,
+    "gold_usd": 3656.2,
+    "gold_day_pct": -0.59,
+    "btc_usd": 45080.0,
+    "notes": "Holiday-shortened week, early close Thu, closed Fri Christmas. 10Y touched 5.005% intraday, 4.995% at 7:40 a.m. ET. Kospi +2.72%, Nikkei +1.58%, Taiex +2.82% Mon; Europe green. Chicago Fed Activity Index 8:30 a.m. ET today."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures firmer into open: S&P 500 +0.51%, Dow +0.39%, Nasdaq-100 +0.42% at 7:22 a.m. ET (Swingfolio), vs Reuters 5:20 a.m. ET S&P +0.41%/Nasdaq +0.65%/Dow +0.12%, extending Friday's third straight gain. S&P still on pace for fourth straight monthly decline, first year-end streak since 1941 (Reuters).",
+      "why_it_matters": "Gap-up holding and broadening to Dow futures signals year-end rally attempt is intact, but monthly downtrend means it is still repair, not a clean breakout.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://swingfolio.com/daily/us/2026-12-21/morning"
+    },
+    {
+      "ticker": "AMZN",
+      "headline": "Amazon signs 20-year PPA for nearly 1,900 MW existing Beaver Valley nuclear (Vistra, PA) and co-funds feasibility for 12-unit Xe-100 SMR project up to 960 MW with X-energy/Vistra, announced Dec 21 (GlobeNewswire/PRNewswire/Reuters); Vistra +6.11%, X-energy +14.41% premarket ~6:48 a.m. ET, AMZN +1.49% at $268.32 at 7:22 a.m. ET. Recent earnings: AMZN EPS $1.89, revenue $201.944B (Oct 29, carried).",
+      "why_it_matters": "Fresh company catalyst (new since 4am brief): long-dated baseload power de-risks AI data-center capacity, though SMR has no final investment decision, cost, or timeline yet.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.morningstar.com/news/globe-newswire/9899638/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Alphabet +3.72% to $293.00 premarket leading megacaps after Friday Gemini Helium launch (replaces Gemini 4 Hydrogen, $1.50/$7.50 per M input/output tokens); META +2.42% to $729.70, TSLA +1.85%, MSFT +1.45% to $458.70, AAPL flat at $337.76 (7:22 a.m. ET). Recent earnings carried: GOOGL $2.67/$127.577B Oct 28, META $7.40/$64.601B Oct 21, TSLA $0.48/$28.046B Oct 21, MSFT $4.89/$92.279B Oct 28, AAPL $2.10/$114.477B Nov 2.",
+      "why_it_matters": "GOOGL-led breadth (69 advancers vs 48 decliners premarket) carries futures; AAPL flat is the lagging covered name, not a broad megacap fade.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://swingfolio.com/daily/us/2026-12-21/morning"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA +1.44% to $143.26 at 7:22 a.m. ET (was +3.1% early, Reuters), AMD -0.93%, SMH -0.56%, chip equipment soft (AMAT -1.53%), as House may vote today in brief session on Senate-passed Sunday export-control package (AI OVERWATCH/MATCH/Chip Security Acts). ORCL +3.31% on FT report Broadcom to backstop OpenAI Jalapeno chip financing. Recent earnings: NVDA Q3 FY27 EPS $2.68, revenue $115.844B Nov 17.",
+      "why_it_matters": "NVDA gain fading and semis diverging into House vote shows export-control headline risk is live intraday, not fully priced in; FT/OpenAI financing is single-source via Stocktwits summary, unconfirmed - treat as fragile.",
+      "sentiment": "neutral",
+      "confirmation": "single-source",
+      "source": "https://swingfolio.com/daily/us/2026-12-21/morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic -2.65% to $150.96 premarket on first Nasdaq-100 day after Friday +12.78% to record $155.07; CoreWeave leaves index +1.78% premarket after +36.22% week. Other Nasdaq-100/S&P 500 index changes effective at open.",
+      "why_it_matters": "Sell-the-inclusion deepening vs GOOGL/AMZN gains shows AI trade divergence and index-flow volume, not uniform chasing.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://swingfolio.com/daily/us/2026-12-21/morning"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Rates/oil/crypto headwinds persist: 10Y 4.995% at 7:40 a.m. ET (+1bp, touched 5.005%), VIX 17.60 (+1.21% vs Fri 17.39), WTI +0.50% to $81.09 / Brent +0.20% to $90.20 on Hormuz tanker reports, gold -0.59% to $3,656.20, BTC -2.93% to $45,080. Wed Dec 23 8:30 a.m. ET Nov PCE (core forecast +0.2% m/m, 3.3% y/y; headline flat, 3.7% y/y) + final Q3 GDP; ~83% January 25bp Fed hike priced (CME FedWatch).",
+      "why_it_matters": "Equities green while VIX, yields and oil rise and BTC/gold fall is a fragile mix into Wednesday PCE; a hot core print validates hike pricing against a 5% 10Y.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://capitalistlabs.com/2026/12/21/market-movers-december-21-2026/"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news Dec 21; premarket $25.12, -0.12% vs Fri close $25.15 (Finnhub 7:01 a.m. ET bar). Dec 21 13F roundup: Morgan Stanley cut stake 14.7% in Q3 to 2,419,725 shares (stale disclosure). Latest earnings Q3 2026 EPS $0.34, revenue $357.191M (Nov 3). Holding above $25 as WTI holds $81.",
+    "sentiment": "neutral",
+    "source": "https://www.defenseworld.net/2026/12/21/usa-compression-partners-lp-usac-stock-morgan-stanley-decreases-holdings.html"
+  },
+  "watch_next": [
+    "Chicago Fed National Activity Index 8:30 a.m. ET today; House brief session / possible chip export-control vote, NVDA holding premarket gain.",
+    "AMZN/Vistra/X-energy follow-through at open; no SMR cost/timeline/FID disclosed.",
+    "Anthropic first Nasdaq-100 session (-2.65% premarket) and index-change flow volume.",
+    "10Y vs 5.00% (touched 5.005%), VIX 17.60, WTI $81.09/Brent $90.20 on Hormuz reports.",
+    "Wed Dec 23 8:30 a.m. ET Nov PCE + final Q3 GDP; January hike odds ~83%.",
+    "Holiday liquidity: early close Thu, closed Fri; AAPL flat vs megacap gains; USAC above $25 with no catalyst."
+  ],
+  "analysis": "What changed vs 4am PT brief: futures firmed/broadened (S&P +0.51%, Dow +0.39% at 7:22 a.m. ET vs +0.41%/+0.12% at 5:20), a fresh AMZN nuclear PPA/SMR deal landed (VST +6.11%, XE +14.41%, AMZN +1.49%), and GOOGL +3.72% on Gemini Helium is the clear megacap leader with 69/48 premarket breadth. Counter-signals intensified: NVDA faded from +3.1% to +1.44% with AMD/SMH/equipment red into today's possible House export vote, Anthropic deepened to -2.65% on Nasdaq-100 inclusion, 10Y touched 5.005% (4.995% at 7:40), VIX ticked up to 17.60, BTC fell to $45,080 and gold slipped. Signal is AI-power/model leadership (GOOGL, AMZN) plus Asia tech follow-through; noise/fragile is the single-source FT OpenAI/Broadcom financing summary and stale USAC 13F. Wed PCE remains the binary test. No qualifying HN/Reddit thread found (Reddit search returned none).",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice — for informational purposes only."
+}
