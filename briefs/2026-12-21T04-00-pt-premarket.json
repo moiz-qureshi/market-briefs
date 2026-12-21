@@ -1,0 +1,92 @@
+{
+  "brief_id": "2026-12-21T04-00-pt-premarket",
+  "generated_at_pt": "2026-12-21T04:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.12,
+    "sp500_futures_pct": 0.41,
+    "nasdaq100_futures_pct": 0.65,
+    "sp500_vs_record_pct": null,
+    "vix": 17.39,
+    "vix_change": -2.99,
+    "treasury_10y_pct": 4.978,
+    "treasury_10y_change_bps": -1.2,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Fri Dec 18): S&P 500 +1.46% to 7,301.33, Nasdaq +1.92% to 24,888.18, Dow +1.23% to 49,574.63; all 11 S&P sectors closed higher Thu and Fri per weekly recap; VIX closed Fri 17.39, -14.67% on day / -2.99 vs Thu 20.38. No sourced Fri advance/decline ratio or volume vs 20-day avg found. Futures at 5:20 a.m. ET Mon (Reuters).",
+    "wti_usd": 81.74,
+    "wti_day_pct": 0.6,
+    "gold_usd": 3624.0,
+    "gold_day_pct": null,
+    "btc_usd": 45884.0,
+    "notes": "Mon holiday-shortened week, market closed Fri for Christmas. Kospi +2.7%, Taiex +2.8% Mon; Stoxx 600 +0.5% early. WTI/gold/BTC/10Y from Dow Jones via Morningstar 4:30 a.m. ET update."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures green into holiday-shortened week: at 5:20 a.m. ET Dow +0.12%, S&P 500 +0.41%, Nasdaq-100 +0.65% (Reuters), extending Friday's third straight gain (S&P +1.46%, Nasdaq +1.92%, Dow +1.23%). S&P still on pace for fourth straight monthly decline, first year-end streak since 1941 (Reuters).",
+      "why_it_matters": "Tech-led gap-up after best 3-day run since April 2025 signals year-end rally hopes, but monthly downtrend shows recovery is still repair, not a clean breakout.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA +3.1% premarket, Micron +1.4%, AMD +0.7% (Reuters) even as Senate passed export-control legislation early Sunday; House consideration expected Monday, would give Congress power over advanced chip exports and impose chip-tracking requirements. More NVDA executives incl. board chair Harvey Jones expected to testify. Recent earnings: Q3 FY27 EPS $2.68, revenue $115.844B (Nov 17, carried).",
+      "why_it_matters": "Chips rising despite unanimous Senate passage suggests legislation was priced in / relief it is not an immediate sales ban, but House vote today is a live headline risk.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Megacaps mostly green premarket: Alphabet +3.6%, Tesla +2.1%, Meta +1.9% (Reuters); separate snapshot had MSFT/META +1.7%, AMZN >+1%, AAPL -0.5%. Recent earnings carried: GOOGL EPS $2.67/rev $127.577B (Oct 28), META $7.40/$64.601B (Oct 21), TSLA $0.48/$28.046B (Oct 21), MSFT $4.89/$92.279B (Oct 28), AAPL $2.10/$114.477B (Nov 2), AMZN $1.89/$201.944B (Oct 29).",
+      "why_it_matters": "Alphabet-led megacap breadth is carrying Nasdaq futures; AAPL lagging in one snapshot is the only covered-name soft spot to verify at open.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic -1.79% to $152.30 premarket on first day in Nasdaq-100, replacing CoreWeave, despite projected 2.78% index weight and ~$12.8B passive demand (J.P. Morgan via Reuters), after six-day winning streak / Friday high since debut.",
+      "why_it_matters": "Sell-the-inclusion in the newest AI index heavyweight vs NVDA/GOOGL gains shows divergence inside AI trade, not uniform chasing.",
+      "sentiment": "negative",
+      "confirmation": "confirmed",
+      "source": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Macro carried forward: Nov PCE + final Q3 GDP Wed Dec 23 8:30 a.m. ET; core PCE forecast +0.2% m/m holding 3.3% y/y, headline flat / 3.7% y/y, GDP expected 4.3%. Markets price ~83% chance of 25bp Fed hike in January (CME FedWatch via Reuters). 10Y stable 4.978%, 2Y -1bp to 4.806% (Tradeweb via Dow Jones).",
+      "why_it_matters": "Wednesday PCE is the week's binary test: a hot core print would validate January hike pricing against a 4.98% 10Y, a cool print relieves the main rally headwind.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.morningstar.com/news/dow-jones/20261221963/stock-futures-edge-higher-ahead-of-holiday-shortened-week"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Oil firmer on Hormuz reports: UKMTO said Monday a bulk carrier was struck by unknown projectile in Strait of Hormuz, after Sunday tanker distress report; WTI +0.6% to $81.74, Brent +0.7% to $90.66. Gold fell to $3,624, BTC -1.7% to $45,884 (Dow Jones).",
+      "why_it_matters": "Energy supply-risk premium supports oil/energy names but adds inflation tail risk into PCE; BTC/gold softness shows risk-on is equity-specific, not cross-asset.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.morningstar.com/news/dow-jones/20261221963/stock-futures-edge-higher-ahead-of-holiday-shortened-week"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news found Dec 21; a Dec 21 13F roundup said Morgan Stanley cut its stake 14.7% in Q3 to 2,419,725 shares (stale disclosure, not a company event). Latest earnings Q3 2026 EPS $0.33, revenue $357.2M (Nov 3), guidance narrowed to adj. EBITDA $770-780M. Prior brief: USAC $25.16 +1.00% late Fri morning, holding above $25 as WTI rose.",
+    "sentiment": "neutral",
+    "source": "https://www.defenseworld.net/2026/12/21/usa-compression-partners-lp-usac-stock-morgan-stanley-decreases-holdings.html"
+  },
+  "watch_next": [
+    "House consideration Monday of Senate export-control package; NVDA holding +3.1% premarket gain.",
+    "Anthropic first Nasdaq-100 session vs ~$12.8B expected passive demand; CoreWeave removal flows.",
+    "Wed Dec 23 8:30 a.m. ET Nov PCE (core forecast +0.2% m/m, 3.3% y/y) + final Q3 GDP 4.3% expected; January hike odds ~83%.",
+    "10Y at 4.978% vs 5% line, VIX Fri close 17.39, WTI $81.74 / Brent $90.66 on Hormuz reports.",
+    "Holiday-shortened week liquidity, market closed Friday; AAPL premarket softness vs megacap gains.",
+    "USAC above $25 with no company catalyst; WTI direction."
+  ],
+  "analysis": "What changed vs Fri 9am PT brief: Friday closed much stronger than late morning (S&P +1.46% to 7,301.33, Nasdaq +1.92%, Dow +1.23%, VIX 17.39) and Monday futures extend it (Nasdaq-100 +0.65%, S&P +0.41% at 5:20 a.m. ET), led by GOOGL +3.6% and NVDA +3.1%. Signal: chips/megacaps shrugging off Sunday Senate export-control passage and Asia tech (Kospi +2.7%, Taiex +2.8%) confirms oversold/year-end positioning, not a single headline. Counter-signals: Anthropic -1.79% on Nasdaq-100 inclusion despite expected passive buying, AAPL soft in one snapshot, BTC/gold down, and S&P still pacing a fourth monthly decline. Fragile pieces: House export vote today, Hormuz oil premium (WTI $81.74), 10Y 4.978%, and Wed PCE with ~83% January hike priced. No qualifying fresh HN/Reddit thread found (Reddit search returned none). USAC no company news, only stale Q3 13F disclosure.",
+  "community_signals": [],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
