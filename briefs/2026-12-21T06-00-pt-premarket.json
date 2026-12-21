@@ -1,0 +1,106 @@
+{
+  "brief_id": "2026-12-21T06-00-pt-premarket",
+  "generated_at_pt": "2026-12-21T06:00:00-08:00",
+  "type": "premarket",
+  "market_snapshot": {
+    "dow_futures_pct": 0.4,
+    "sp500_futures_pct": 0.5,
+    "nasdaq100_futures_pct": 0.4,
+    "sp500_vs_record_pct": null,
+    "vix": 17.34,
+    "vix_change": -0.05,
+    "treasury_10y_pct": 5.01,
+    "treasury_10y_change_bps": 1.5,
+    "sp500_advance_decline": null,
+    "volume_vs_20d_avg_pct": null,
+    "breadth_notes": "Prior session (Fri Dec 18): S&P 500 +1.46% to 7,301.33, Nasdaq +1.92% to 24,888.18, Dow +1.23% to 49,574.63, all 11 sectors higher Thu/Fri, VIX closed 17.39 (-2.99). No sourced Fri advance/decline or volume vs 20-day avg. Premarket breadth earlier Mon: 69 of 118 large US stocks higher, 48 lower (7:31 a.m. ET). Futures 8:11 a.m. ET Dow Jones (S&P +0.56% at 8:31 a.m. ET in another snapshot); VIX 17.34 at 8:31 a.m. ET.",
+    "wti_usd": 81.98,
+    "wti_day_pct": 0.9,
+    "gold_usd": 3660.0,
+    "gold_day_pct": -0.5,
+    "btc_usd": 45016.0,
+    "notes": "Holiday-shortened week, early close Thu, closed Fri Christmas. Chicago Fed Nov activity index -0.15 released 8:30 a.m. ET. 10Y 5.01% recently (Investopedia, up from 4.98% Fri close); Dow Jones 8:11 a.m. ET update still showed 4.978% Tradeweb, so yield prints conflict by timestamp/source."
+  },
+  "headlines": [
+    {
+      "ticker": "SPY",
+      "headline": "Futures holding gap-up into open: S&P 500 +0.5%, Dow +0.4%, Nasdaq +0.4% at 8:11 a.m. ET (Dow Jones), S&P +0.56% at 8:31 a.m. ET in another snapshot, extending Friday's third straight gain; VIX eased to 17.34 (-0.29%) at 8:31 a.m. ET after earlier uptick. Nasdaq Composite up 7% for 2026 after slipping negative early last week (Investopedia).",
+      "why_it_matters": "Gap holding with VIX now slipping (vs rising at 5am brief) signals calmer open setup, though 10Y at 5.01% keeps rate headwind live.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.morningstar.com/news/dow-jones/202612212804/stock-futures-edge-higher-ahead-of-holiday-shortened-week-update"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Fresh data 8:30 a.m. ET: Chicago Fed National Activity Index fell to -0.15 in November from revised 0.00 in October; production/income -0.12 and employment -0.02 were drags, 39 of 85 indicators improved vs 45 worse. Forecast had been +0.2 in some calendars.",
+      "why_it_matters": "Soft activity print argues against overheating, but it is a lagging composite and does not settle Wed PCE / January hike pricing on its own.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://stockanalysis.com/news/chicago-fed-national-activity-index-november-2026/"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Megacaps still led by Alphabet: GOOGL +3.72% to $293.00 at 8:54 a.m. ET bar (Finnhub) after Friday Gemini Helium launch; META +2.05% to $727.05, AMZN +1.57% to $268.53, MSFT/TSLA >+1%, AAPL ticked higher after flat earlier (Investopedia/Finnhub). Recent earnings carried: GOOGL $2.67/$127.577B Oct 28, META $7.40/$64.601B Oct 21, AMZN $1.89/$201.944B Oct 29, MSFT $4.89/$92.279B Oct 28, TSLA $0.48/$28.046B Oct 21, AAPL $2.10/$114.477B Nov 2.",
+      "why_it_matters": "GOOGL-led breadth intact into open and AAPL no longer flat is broadening, not narrowing, versus 5am brief.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099"
+    },
+    {
+      "ticker": "AMZN",
+      "headline": "Amazon/Vistra/X-energy nuclear deal confirmed in primary releases Dec 21: 20-year PPA for nearly 1,900 MW existing Beaver Valley capacity, plus co-funded feasibility for 12-unit Xe-100 SMR up to 960 MW toward final investment decision, no timeline/cost disclosed; Vistra +4.3% premarket in Reuters update (was +6.11% earlier), AMZN +1.57% at 8:53 a.m. ET.",
+      "why_it_matters": "Long-dated baseload power de-risks AI data-center capacity; SMR leg remains feasibility-stage, so near-term earnings impact is the PPA, not new reactors.",
+      "sentiment": "positive",
+      "confirmation": "confirmed",
+      "source": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "NVDA +1.05% to $142.71 at 8:54 a.m. ET bar (Finnhub), ~+2% in Investopedia recent premarket, fading from +3.1% early, as House chip export-control votes loom today under suspension (two-thirds needed; reports differ on Senate package vs five separate House bills and exact timing). AMD/AVGO/INTC/MU lost ground premarket (Investopedia); ORCL +3.40% to $124.55, CRWV >+2%. Recent earnings: NVDA Q3 FY27 EPS $2.68, revenue $115.844B Nov 17; ORCL Q2 FY27 EPS $2.04, revenue $22.089B Dec 14.",
+      "why_it_matters": "NVDA holding green but semis diverging into House vote shows export headline risk still live; vote procedure/timing reports conflict, treat timing as unconfirmed.",
+      "sentiment": "neutral",
+      "confirmation": "unconfirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Anthropic -2.35% to $151.42 at 8:53 a.m. ET on first Nasdaq-100 day after Friday +12.78% to $155.07; index changes effective at open. Fresh M&A elsewhere: Capital One agreed $17/share cash, ~$993M, for Cars.com in 8:00 a.m. ET release, CARS +32.27% to $16.97 at 8:54 a.m. ET. XPeng +8.79% on reported Turing chip spin-off.",
+      "why_it_matters": "Sell-the-inclusion in Anthropic vs GOOGL/AMZN gains keeps AI divergence theme; Cars.com deal is idiosyncratic M&A, not broad risk signal. XPeng spin-off is reported, single-source in summaries, unconfirmed.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://wallstreetnavigator.com/news/cars-com-jumps-31-pre-market-as-capital-one-agrees-to-17-cash-buyout"
+    },
+    {
+      "ticker": "NONE",
+      "headline": "Cross-asset: 10Y 5.01% recently (Investopedia) vs 4.978% in 8:11 a.m. ET Dow Jones update, WTI +0.9% to $81.98 / Brent +0.3% to $90.27 on Hormuz projectile reports, gold -0.5% to $3,660, BTC -3% to $45,016. Wed Dec 23 8:30 a.m. ET Nov PCE + final Q3 GDP remain key; ~83% January 25bp hike priced in earlier briefs.",
+      "why_it_matters": "Oil/yields up and BTC/gold down against green futures is still a fragile mix into Wednesday PCE; conflicting 10Y prints need open confirmation.",
+      "sentiment": "neutral",
+      "confirmation": "confirmed",
+      "source": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099"
+    }
+  ],
+  "usac": {
+    "headline": null,
+    "why_it_matters": "No fresh USAC company news Dec 21; last premarket print $25.12, -0.12% vs Fri close $25.15 (Finnhub 7:30 a.m. ET bar, no later bar shown). Dec 21 13F roundup: Morgan Stanley cut stake 14.7% in Q3 to 2,419,725 shares (stale disclosure). Latest earnings Q3 2026 EPS $0.34, revenue $357.191M (Nov 3). Holding above $25 as WTI near $82.",
+    "sentiment": "neutral",
+    "source": "https://www.defenseworld.net/2026/12/21/usa-compression-partners-lp-usac-stock-morgan-stanley-decreases-holdings.html"
+  },
+  "watch_next": [
+    "Open follow-through: GOOGL +3.72%, AMZN nuclear deal, Anthropic Nasdaq-100 debut -2.35%, index-change flow.",
+    "House chip export-control vote(s) today: procedure, timing and Senate-package vs separate-bills path; NVDA/semis reaction.",
+    "10Y confirmation above/below 5.00% (prints conflict 4.978% vs 5.01%), VIX 17.34, WTI $81.98/Brent $90.27 on Hormuz reports.",
+    "Wed Dec 23 8:30 a.m. ET Nov PCE + final Q3 GDP; January hike odds.",
+    "Holiday liquidity: early close Thu, closed Fri; USAC above $25 with no catalyst."
+  ],
+  "analysis": "What changed vs 5am PT brief: Chicago Fed Nov activity came in soft at -0.15 (vs revised 0.00 Oct, +0.2 forecast in some calendars), VIX flipped from uptick to 17.34 (-0.29% at 8:31 a.m. ET), futures held S&P +0.5%/Dow +0.4%/Nasdaq +0.4%, AAPL ticked higher after flat, and a fresh Cars.com/Capital One $17 cash deal landed at 8:00 a.m. ET. GOOGL +3.72% on Gemini Helium and AMZN nuclear PPA remain the signal leaders; NVDA faded to +1.05% at 8:54 a.m. ET with other semis red into House export votes, and Anthropic stayed -2.35% on inclusion. Fragile/noise: conflicting 10Y prints (4.978% vs 5.01%), conflicting House vote timing/procedure reports, reported XPeng spin-off, stale USAC 13F. HN Gemini Helium thread adds developer cost/naming debate beyond headline. Wed PCE is still the binary test.",
+  "community_signals": [
+    {
+      "platform": "hackernews",
+      "title": "Gemini Helium",
+      "url": "https://news.ycombinator.com/item?id=50953462",
+      "takeaway": "Large developer thread (~800 points on Dec 18 front page) focused on model naming confusion and Helium as cheaper/faster Hydrogen replacement with fewer output tokens, suggesting adoption debate is about cost/latency and lineup clarity, not just benchmark claims."
+    }
+  ],
+  "opinion": null,
+  "disclaimer": "Not financial advice \u2014 for informational purposes only."
+}
